@@ -354,3 +354,30 @@ and read the rows the listing did not show before exiting.
   Iran; Investing.com Brent back below $91; UBS $5,000 end-2027 call.
   Tape 05:00Z: GC 3548.4 (−1.4 vs the brief's 3549.8), DXY 103.976,
   USDJPY 159.29 — event-pending, core PCE 13:30Z.
+- **Recurrence — scan 2026-11-25 07:00.** Silent scan. Listed 29 at
+  07:00:07Z; `--mark-read` at 07:01:23Z marked **42**. All 13 extra rows
+  were queried by `read_at IS NULL` *before* the mark, so none was
+  consumed unseen. **Four listing-hidden** (fetched 05:01Z–06:01Z):
+  Gulf News Miss Universe ×2, investinglive Asia-Pacific wrap "AI
+  selloff returns", gold-eagle "Gold Near 3500 as Copper Tests Another
+  Critical Fibonacci Support". **Nine race rows** (fetched
+  07:00:54–55Z): Mining Weekly iron ore / coal, Gulf News ×3 (National
+  Day trips, remittances, Dubai down payments), Mehr ×4 (armed forces
+  "stronger", Shenzhou-24, US poll on the Iran conflict, Turkish
+  helicopter crash), actionforex USD/JPY ahead of PCE. All benign.
+  Listed and held for the Thu brief, none urgent: **Gulf News / AFP —
+  the Saudi-led coalition says on record it struck "operational
+  capabilities at the port of Hodeidah"; Saree had threatened "the port
+  of Jeddah, along with all other Saudi enemy ports along the Red Sea
+  coast" if it did, and told shipping companies to remove their
+  vessels** (a principal's stated intent adjacent to `9b044520` —
+  Yanbu / Jeddah / Rabigh sit on that coast; a threat, no act, no Saudi
+  damage text); **Mehr — IRGC Navy claims two "violating" tankers
+  struck naval mines on the southern and eastern coasts of the Strait
+  early Wed** (second IRGC mine claim in two days; excluded from
+  `4cab4fd3` without a UKMTO / operator / host-state attribution); US
+  travel warning on Iranian / Houthi threats; fxempire "Fed hike bets
+  firm, can $3,503 hold?" and Brent "can $87.39 hold?" (levels not
+  read). Tape 07:00Z: GC 3520.7 (−29.1 / −0.82% vs the brief's 3549.8;
+  window low 3519.9 at 06:06Z, above 3515.4 / 3503), DXY 104.005,
+  USDJPY 159.44, BTC 59.0K — event-pending, core PCE 13:30Z.
