@@ -423,3 +423,38 @@ and read the rows the listing did not show before exiting.
   per todo 210 — not like-for-like with the brief's 3549.8), window low
   unchanged at 3515.0 (08:06Z), 3503 / 3500 untested; DXY 104.05,
   USDJPY 159.43, BTC 59.0K — event-pending, core PCE 13:30Z.
+- **Recurrence — scan 2026-11-25 13:00.** Silent. Listed 46 at
+  13:00:06Z; `--mark-read` at 13:01:25Z marked **58**. All 12 extra rows
+  were queried by `read_at IS NULL` *before* the mark (the last re-query
+  ran at 13:01:24Z, one second ahead of it). **Seven listing-hidden**
+  (fetched 11:15Z–12:30Z): Investing.com "Gold holds near 15-month lows
+  on Fed hike bets; PCE inflation awaited" (a wrap, body 403), an
+  investinglive sponsor post, MarketWatch ×2 (a JPMorgan S&P 8,200
+  duplicate, a bond-model piece), Mehr handball ×2, a duplicate of The
+  National's Kurdistan oil-smuggling report. **Five race rows** (fetched
+  13:01:19–20Z): MarketWatch bond-model duplicate, CNBC "Liesman:
+  Nvidia whiplash tests Kevin Warsh's push to read market signals" (body
+  not read — commentary, for the Thu brief if it carries a dated odds
+  figure), Mehr ×3 — two sport / chemicals-fund items and **Mehr "How
+  many drones and ships did you lose today?" — extracted: an IRGC
+  spokesman's X taunt at CENTCOM, plus an Iran Army claim that two US
+  drones (a "Lucas" and an MQ-9) were shot down over the Strait of Hormuz
+  on Tuesday** (a principal's claim, no CENTCOM text, the drone-shootdown
+  class is already reached; not urgent). Listed and checked: The National
+  "Saudi defences destroy drones in Ras Tanura as footage shows smoke
+  from refinery" — extracted `--fresh`: the coalition says four drones
+  intercepted and "did not say the refinery had been struck"; Saree
+  claims fires; **still no Saudi / Aramco damage text**, so `9b044520`
+  stands unscored and nothing is added to the 09:00Z alert. Listed and
+  held for the Thu brief: Investing.com "Trump set to add new sweeping
+  tariffs, undeterred by midterms defeat" (sources, 403 — the tariff item
+  already owed), fxempire "Supply Glut Fears Weigh on Crude Despite Saudi
+  Refinery Attack" (Brent level not read). Tape 13:00Z: GC row 3552.8
+  (roll-contaminated basis per todo 210), window low unchanged at 3515.0
+  (08:06Z), 3503 / 3500 untested; DXY 104.02, USDJPY 159.28, BTC 58.5K —
+  event-pending, core PCE 13:30Z, deepdive #84 at 14:15Z. Side effect of
+  the same ingest overlap: the first `git commit` of this scan died with
+  "confused by unstable object source data" because the 13:01Z ingest was
+  writing `state/jamasp.db` while git hashed it; an immediate retry
+  succeeded. Sign-in (todo 204), expiry fields read 13:00Z: refresh token
+  lapsed 10:04Z and **not renewed**; access token still ends 16:10Z.
