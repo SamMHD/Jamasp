@@ -381,3 +381,19 @@ and read the rows the listing did not show before exiting.
   read). Tape 07:00Z: GC 3520.7 (−29.1 / −0.82% vs the brief's 3549.8;
   window low 3519.9 at 06:06Z, above 3515.4 / 3503), DXY 104.005,
   USDJPY 159.44, BTC 59.0K — event-pending, core PCE 13:30Z.
+- **Recurrence — scan 2026-11-25 09:00.** Alert scan (Ras Tanura). Listed
+  29 at 09:00:06Z; `--mark-read` at 09:04:35Z marked **47**. All 18 extra
+  rows were queried by `read_at IS NULL` *before* the mark. **Four
+  listing-hidden** (fetched 07:15Z–08:16Z): investinglive FX option
+  expiries, France consumer confidence 82 vs 82, "What are the main
+  events for today?", actionforex Sunrise Market Commentary. **Fourteen
+  race rows** (fetched 09:01:12–13Z): Mining Weekly Botswana 5% free
+  stake, Gulf News ×9 (sport / entertainment / DXB 5G / IUX licence),
+  The National "Aramco opens $7bn Shaheen chemicals project in Seoul",
+  Mehr ×3 (Cuba blockade, "exports show Iran's ability to resist sea
+  blockade", 26 tugboats on the non-compliance list — already in the
+  stance). All benign. The one listed item that mattered — Maritime
+  Executive "Riyadh, Hodeidah and Ras Tanura Hit", published 04:32Z but
+  **fetched 08:01Z** (3.5 h feed lag, so two scans could not see it) —
+  went to the desk as the 09:00Z alert and into the stance's delta-owed
+  line. New item filed from this scan: todo 210 (GC row contract roll).
