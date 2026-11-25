@@ -397,3 +397,29 @@ and read the rows the listing did not show before exiting.
   **fetched 08:01Z** (3.5 h feed lag, so two scans could not see it) —
   went to the desk as the 09:00Z alert and into the stance's delta-owed
   line. New item filed from this scan: todo 210 (GC row contract roll).
+- **Recurrence — scan 2026-11-25 11:00.** Silent. Listed 41 at
+  11:00:08Z; `--mark-read` at 11:01:09Z marked **55**. All 14 extra rows
+  were queried by `read_at IS NULL` *before* the mark, and a re-query
+  immediately before the mark found none newer. **Twelve
+  listing-hidden** (fetched 09:16Z–10:16Z): investinglive France
+  consumer confidence, actionforex FX-pair Daily Outlooks ×11. **Two
+  race rows** (fetched 11:00:46Z): Mehr "Population growth key to
+  achieve stronger Iran" and **Mehr "Iran Army to impose stricter
+  control over Hormuz Strait" — extracted: Army spokesman Akraminia
+  says vessels transiting "without coordination with the Armed Forces
+  have faced heightened risks and exploded while hitting the naval
+  mines", and that passage requires coordination with Iran's armed
+  forces** (third Iranian mine statement in two days, now from the Army
+  as well as the IRGC Navy; a principal's claim, excluded from
+  `4cab4fd3` without a UKMTO / operator / host-state attribution; no
+  new class, not urgent). Listed and held for the Thu brief, none
+  urgent: investinglive "Gold erases gains as Nvidia optimism fades and
+  US moves to restore tariffs to 2025 levels" (body not read — the
+  tariff item owed to the Thu brief); Gulf News "Trump says Iran regime
+  change 'probably doable'" (statement, no act); Investing.com "Oil
+  extends losses amid supply surplus expectations" (Brent level not
+  read; the ≤89.5 settle line is a brief test); Mehr PIF video (already
+  in the stance). Tape 11:00Z: GC row 3557.2 (roll-contaminated basis
+  per todo 210 — not like-for-like with the brief's 3549.8), window low
+  unchanged at 3515.0 (08:06Z), 3503 / 3500 untested; DXY 104.05,
+  USDJPY 159.43, BTC 59.0K — event-pending, core PCE 13:30Z.
