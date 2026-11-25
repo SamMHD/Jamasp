@@ -341,3 +341,16 @@ and read the rows the listing did not show before exiting.
   holiday spending, actionforex ×3 (eco data, CADJPY, Australia CPI
   quick take — the print itself was listed), investinglive PBoC
   estimate (the fix was listed). Nothing that changes the brief.
+- **Recurrence — scan 2026-11-25 05:00.** Silent scan. Listed 15 at
+  05:00:07Z; `--mark-read` at 05:00:24Z marked **16**. The one row
+  outside the listing — fxempire_forecasts "Gold and Silver Price
+  Forecast: AI Selloff Puts Key Support at Risk", published 04:19Z,
+  fetched 04:31Z — predates the listing, so listing-hidden rather than
+  a race arrival. Benign (a forecast piece, no level or event the
+  stance lacks). Listed and held for the Thu brief, none urgent: Mehr
+  claim that Iran destroyed US "Lucas" and MQ-9 drones over southern
+  waters (Iranian claim, no US text); Gulf News "Trump says Iran war
+  funded through January"; Maritime Executive on Caspian routes into
+  Iran; Investing.com Brent back below $91; UBS $5,000 end-2027 call.
+  Tape 05:00Z: GC 3548.4 (−1.4 vs the brief's 3549.8), DXY 103.976,
+  USDJPY 159.29 — event-pending, core PCE 13:30Z.
