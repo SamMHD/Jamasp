@@ -458,3 +458,17 @@ and read the rows the listing did not show before exiting.
   writing `state/jamasp.db` while git hashed it; an immediate retry
   succeeded. Sign-in (todo 204), expiry fields read 13:00Z: refresh token
   lapsed 10:04Z and **not renewed**; access token still ends 16:10Z.
+- **Recurrence — scan 2026-11-25 15:00.** Alert scan (gold through 3500).
+  Listed 61 at 15:00:06Z; a re-list at 15:02:22Z showed 62 with 73 unread
+  in the DB; `--mark-read` at 15:02:43Z marked 73. One race row (gcaptain
+  "Most Large Fuel Tankers Now Ship 'Dirty' Crude", fetched 15:01:15Z) and
+  eleven listing-hidden rows, all read before the mark, none urgent. The
+  hidden Gulf News "7 things… tonight, November 25" roundup was the only
+  carrier in this delta of the coalition strike on Hodeidah port and the
+  Houthi threat to Jeddah / Red Sea ports (the listing showed only Mehr's
+  one-line warning) — traced into `state/stance.md` for the Thu brief;
+  Riyadh still has not confirmed Ras Tanura struck. Other hidden rows:
+  duplicate-cluster members (Iraq court, tariffs, CNBC PCE, National on
+  Kurdistan oil smuggling ×2) and noise. Sign-in (todo 204), expiry fields
+  read 15:01Z: refresh token lapsed 10:04Z, **not renewed**; access token
+  ends 16:10Z — said again in the 15:00Z desk alert.
