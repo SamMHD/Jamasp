@@ -162,3 +162,11 @@ of any session. supply_mining swung −0.0278 (17 Nov) → −0.0155 (19 Nov) �
 −0.0256 (20 Nov) on ~24 new hours per fit. One liquidation week is moving
 pooled columns by 0.7–1.4σ; a windowed fit (or a per-regime split) would
 show whether any of it is signal. No scoring change taken on it.
+
+## Update 2026-12-01 (retro)
+
+Theme fit 30 Nov (n=1404) against 21 Nov: `geopolitics` multiplier 1.54 →
+1.62 (β +0.0428 → +0.0384), `rates_dollar` 1.07 → 0.99 (β +0.0296 →
++0.0237), over nine days in which the stance records neither channel
+setting a session. `supply_mining` crossed −2σ (−2.09); that one is read
+as a rubric fault, not a window effect — todo-212.

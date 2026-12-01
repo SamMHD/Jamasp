@@ -93,3 +93,14 @@ path is alive (todo-012).
 ## Update 2026-11-08 (retro)
 
 `d5d5d159` (Brent Jan reopen ABOVE 113.43, MISS) and `6d0e9898` (Brent Jan settle BELOW 109.4, HIT) were both written and scored on hand-read CNBC `@LCO.1 --fresh` quotes; a Brent series with an ATR would have sized the reopen claim's room (3.3 to the drain line, under half a daily range) and rule 20 would have refused it.
+
+## Update 2026-12-01 (retro)
+
+The stance's kinetic +5 line carried a Brent tape leg ("settle UP ≥0.5% at
+the first close after the first print"). For the Jazan refinery fire
+(26 Nov) it could not be applied on the day: Thu 26 / Fri 27 Nov Brent
+settles are in no table and no relay wrap ran over the US holiday. Catch-up
+#85 judged the leg from endpoints across the Jan→Feb roll and got the sign
+wrong; the backlog read corrected it from intraday levels in press copy
+(91.41 → 94.61 → 95.3–97). Playbook rules 18 and 23 now say "not applied"
+and "name both contracts"; a series would remove the need.

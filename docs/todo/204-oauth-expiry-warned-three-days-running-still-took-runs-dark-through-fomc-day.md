@@ -106,3 +106,19 @@ from a phone. The next lapse falls on whatever the token's lifetime is from
   ok / 19 failed, briefs 5 / 2, deepdives 2 / 2, retro 1 / 0. All 23
   failures sit in 17 Nov 09:00Z → 19 Nov 13:00Z and each died in 3–4 s.
 - Stance and the retro's desk summary both carry the dated figure.
+
+## Update 2026-12-01 (retro, make-up for 29 Nov)
+
+Third outage. `agent_runs`: last good scan 2026-11-25T15:00Z, first good
+scan 2026-12-01T15:00Z — 144 hours; 54 failed runs between them (47 scans,
+6 briefs, the 29 Nov retro), from 25 Nov 17:00Z to 1 Dec 13:00Z. The 22 Nov
+update above named the expiry (25 Nov 10:04Z) and the first runs at risk.
+Inside the gap: gold's low (~3,427 spot, 25 Nov), the Jazan refinery fire
+(26 Nov), the Thanksgiving tape; eleven predictions were scored five to
+six days late.
+
+Credentials as read in this run (expiry fields only):
+`refreshTokenExpiresAt` = **2026-12-31T07:31Z**; access-token `expiresAt`
+2026-12-01T21:04Z. Without a human sign-in before 31 Dec 07:31Z the next
+lapse starts on New Year's Eve. The desk summary of this retro carries the
+date.

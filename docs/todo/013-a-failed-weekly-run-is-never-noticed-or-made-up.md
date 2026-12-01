@@ -220,3 +220,11 @@ first VIOLATION since the 11 Oct fix, and a real one.
 ## Update 2026-11-08 (retro)
 
 8 Nov retro started on the slot (16:00Z, `jamasp-retro.timer`), the fourth consecutive on-slot run. Record: 9 of the last 11 Sundays on the slot. The retro cap is 1200 s (`config/settings.yaml`); this run's load phase alone took ~14 min — a retro that reads the week's ledger, the fits and the todos is close to its own cap, and a cut at 1200 s would be a failed weekly slot of exactly this item's kind.
+
+## Update 2026-12-01 (retro, make-up for 29 Nov)
+
+The Sun 29 Nov retro failed inside the credential outage (todo-204). The
+first run back (deepdive #85, 1 Dec 15:45Z) saw it and booked make-up
+wakeup #86 for Wed 2 Dec 16:10Z; the retro was then run by hand on Tue
+1 Dec 19:53Z and #86 cancelled. Noticed and made up this time, by a run
+following playbook rule 13 rather than by any code path.

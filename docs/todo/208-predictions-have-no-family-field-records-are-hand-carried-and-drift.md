@@ -46,3 +46,11 @@ re-reading every claim text.
 Rows quoted above are in `state/predictions.jsonl` as of commit
 `jamasp: retro 2026-11-22`. Playbook rule 13 now tells runs to count from
 the file until this exists.
+
+## Update 2026-12-01 (retro)
+
+The 1 Dec retro again had no way to count families from the file: its
+report and playbook state "class negatives 45/48", "skeptic's edge
+120/126", "GC bands 32/32" and "reopen 11/12" as the 22 Nov figures plus
+this period's rows counted by hand from `predictions.jsonl` (labelled
+"carried base" where used).

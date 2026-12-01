@@ -18,7 +18,7 @@
 
 ## Delta owed
 
-Wed 2 Dec brief: Tue closes on both bases; count the two lines in progress and register the one nearest to firing for Wed (the kinetic setter-failure line if Tue counts); the Thu 26 / Fri 27 Brent SETTLES (levels are intraday — The National, Saxo, fxempire); a dated 12-month level; UKMTO / operator text on the 1 Dec mine claims; the bank failure (name, size, FDIC text); the Kuwait facility's name; the Qatari naval death (26 Nov, cause unstated); the 50nm-off-Dubai projectile (source); Iraq's OPEC membership. Make-up retro #86 Wed 16:10Z: rule on a tape clause across an exchange holiday (lessons-inbox).
+Wed 2 Dec brief: Tue closes on both bases; count the two lines in progress and register the one nearest to firing for Wed (the kinetic setter-failure line if Tue counts); the Thu 26 / Fri 27 Brent SETTLES (levels are intraday — The National, Saxo, fxempire); a dated 12-month level; UKMTO / operator text on the 1 Dec mine claims; the bank failure (name, size, FDIC text); the Kuwait facility's name; the Qatari naval death (26 Nov, cause unstated); the 50nm-off-Dubai projectile (source); Iraq's OPEC membership. Retro made up Tue 1 Dec 20:00Z (#86 cancelled; playbook rules 19 and 24 are now pointers to 20 and 16). From it — rule 23: a holiday tape clause names its close, unsaid the earlier one rules (Jazan: the Globex halt, gold −10, no step); rule 21: base at 35 (joint plurality) is owed a setter-failure line, and a registration is written on the side the tape is on; Sat brief: the MoF monthly intervention figure for `f4ec4ffb` (unread).
 
 ## Wakeups and scan markers
 

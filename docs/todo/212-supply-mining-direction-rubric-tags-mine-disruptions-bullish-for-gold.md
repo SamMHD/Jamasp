@@ -1,0 +1,54 @@
+---
+id: 212
+title: "The `supply_mining` direction rubric tags single-mine disruptions, silver-deficit and miner-equity stories bullish for gold — the theme fit's `negative:supply_mining` flag is now past 2σ"
+status: open
+opened: 2026-12-01
+owner: unassigned
+closed:
+---
+
+## What happened
+
+The retro of 1 Dec 2026 (make-up for 29 Nov) read the theme fit's
+`negative:supply_mining` flag as the retro skill §4.6 directs. The flag has
+been carried since October under a condition — "≥2σ negative with gold not
+down ≥2% on the week" — and that condition fired this period.
+
+## Evidence
+
+- `weight_fits`, fit `theme`, key `supply_mining`: β/se −1.78 (22 Nov),
+  −2.02 (24 Nov), −1.93 (25 Nov), −2.09 (27–30 Nov; β −0.0294, se 0.0140,
+  n=1404). Multiplier 0.25 (floor) throughout.
+- Gold over the same week was up: GC row 3539.0 (20 Nov 21:59Z) → 3668.5
+  (27 Nov 19:44Z), across the Dec→Feb roll (~16–30 pts, todo-210).
+- `item_scores` where `theme='supply_mining'`: 971 rows — direction 0: 876,
+  +1: 71, −1: 24. By month (+1 / −1 / all): Aug 12/2/95, Sep 22/6/266,
+  Oct 17/8/299, Nov 20/8/293.
+- The twelve most recent +1 rows (13–25 Nov): "Guinea gold mining crackdown
+  leaves 10 dead" (×2 sources), "Pakistan halts gold mining…", "Barrick
+  furloughs … Congo mine … Ebola" (×2), "Harmony reports a loss-of-life
+  incident at Mponeng", "Silver poised for sixth consecutive yearly market
+  deficit", "Silver miners struggle to close persistent supply gap" (×2),
+  "Franco-Nevada's Record YTD Results Keeps Shares Flying High", "Miners
+  drill more, but raise 28% less money", "US military pause clouds
+  Ecuador's illegal mining fight".
+
+## Reading
+
+The sign is not inverted; the tag is non-neutral where it should be
+neutral. A single-mine or single-country disruption has no 24-hour path to
+the gold price, silver-deficit pieces are not gold supply, and miner-equity
+or financing stories are not supply at all. A column that is neutral nine
+times in ten and +1 three times in four when it speaks will fit negative in
+any falling market.
+
+## Suggested fix
+
+In the scoring prompt that sets `item_scores.direction` (not located in
+this run — grep `direction` under `jamasp/`): for `supply_mining`, default
+to 0 unless the item reports an aggregate supply figure (WGC / USGS /
+national output) or a disruption at a named top-tier producer large enough
+to be quoted against annual mine supply; route silver-only and
+miner-equity items to `other` or score them 0. Then re-fit and check the
+flag. Related: todo-190 (the pooled, unwindowed fit), todo-004 (theme
+vocabularies).
