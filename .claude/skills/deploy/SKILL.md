@@ -298,7 +298,7 @@ the repack OOM-killed agent runs in Nov 2026. `jamasp-backup.timer` runs
 pass `PRAGMA quick_check`, gzipped (~17 MB) into `~/backups/jamasp-db/`, keeping
 the newest 14 (`backup:` in `config/settings.yaml`). The watchdog reports a
 backup that never ran or is older than 36h. These copies sit on the same disk
-as the database, so they don't survive losing the box. See `docs/todo/207`.
+as the database, so they don't survive losing the box. See `docs/todo/212`.
 
 To restore, stop **every** writer first. Stopping a timer doesn't stop a run
 already in progress, and the panel and bot are always on. The DB runs

@@ -1,5 +1,5 @@
 ---
-id: 207
+id: 212
 title: The daily DB snapshots live on the same disk as the DB — losing the host loses every copy
 status: open
 opened: 2026-11-17
