@@ -157,7 +157,7 @@ def test_backup_inside_the_window_is_silent(tmp_path):
 
 **Files:**
 - Remove from index: `state/jamasp.db`, using `git rm --cached` (the file stays on disk)
-- Create: `ops/systemd/jamasp-backup.service`, `ops/systemd/jamasp-backup.timer`, `docs/todo/206-db-backups-are-on-box-only.md`
+- Create: `ops/systemd/jamasp-backup.service`, `ops/systemd/jamasp-backup.timer`, `docs/todo/212-db-backups-are-on-box-only.md`
 - Modify: `.gitignore` (append at the end, which keeps the merge with `live`'s `*.passlock` line clean), `CLAUDE.md` (rule 4 at line 20, a toolbox row after line 40, the timer sentence at line 57), `.claude/skills/deploy/SKILL.md` (lines 100–101, 139, 280–282, 936–939), `jamasp/ingest/bars.py:290-293` (docstring clause), `docs/todo/024-…md` (a dated note: the tracked-seed half is gone, the parallel race remains)
 
 - [ ] **Step 1: Untrack and ignore.** Run `git rm --cached state/jamasp.db`, then append to `.gitignore`:
@@ -175,9 +175,9 @@ state/jamasp.db*
   - CLAUDE.md rule 4 becomes: commit reports and state files with message `jamasp: <run-type> <date>`; `state/jamasp.db` is **not** committed, because it is gitignored and snapshotted daily by `jamasp backup`.
   - CLAUDE.md toolbox row: `uv run jamasp backup` | snapshot `state/jamasp.db` to `~/backups/jamasp-db` (own timer, daily).
   - CLAUDE.md: "nine systemd timers" becomes "ten", and the list gains "a daily DB backup".
-  - Deploy skill: the unit count/list goes to 20 files / 10 + 10 including `backup`. Add `jamasp-backup.timer` to the line-139 enable list. Replace the line 280–282 sentence with how the box pushes now: the `jamasp-brief.service.d/push.conf` drop-in, and that it pushes reports/state but not the DB. Lines 936–939 drop the ` M state/jamasp.db` expectation. Add a short **Backups** paragraph: where snapshots live, restore = stop timers, then `gunzip -c <snap> > state/jamasp.db`, then start timers; and that the copies are on-box only (todo 206).
+  - Deploy skill: the unit count/list goes to 20 files / 10 + 10 including `backup`. Add `jamasp-backup.timer` to the line-139 enable list. Replace the line 280–282 sentence with how the box pushes now: the `jamasp-brief.service.d/push.conf` drop-in, and that it pushes reports/state but not the DB. Lines 936–939 drop the ` M state/jamasp.db` expectation. Add a short **Backups** paragraph: where snapshots live, restore = stop timers, then `gunzip -c <snap> > state/jamasp.db`, then start timers; and that the copies are on-box only (todo 212).
   - `bars.py`: replace "`state/jamasp.db` is git-tracked and committed at the end of every run … every day forever" with the reason that still holds: an unchanged row must not rewrite pages.
-  - Todo 206, following `docs/todo/README.md`'s template: snapshots share the host's disk; options are Hetzner's server Backups toggle (console, no code) or R2/Storage Box via a sync step; status open.
+  - Todo 212 (planned as 206), following `docs/todo/README.md`'s template: snapshots share the host's disk; options are Hetzner's server Backups toggle (console, no code) or R2/Storage Box via a sync step; status open.
 
 - [ ] **Step 4: Verify.** `git check-ignore -v state/jamasp.db` prints the new `.gitignore` rule. `git ls-files state/ | grep -c jamasp.db` prints `0`. `uv run pytest -q` passes in full. `cd panel && npx vitest run` passes too, because the fixture builder recreates the now-ignored file.
 
