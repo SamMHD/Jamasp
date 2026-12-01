@@ -472,3 +472,12 @@ and read the rows the listing did not show before exiting.
   Kurdistan oil smuggling ×2) and noise. Sign-in (todo 204), expiry fields
   read 15:01Z: refresh token lapsed 10:04Z, **not renewed**; access token
   ends 16:10Z — said again in the 15:00Z desk alert.
+
+- **Recurrence — scan 2026-12-01 17:00.** Silent. Listed 43 at
+  17:00:06Z; `--mark-read` reported **55**. The 12 unlisted rows were read
+  from `items` after the mark (race vs listing-hidden not split): Northern
+  Miner ×3 (Galiano/Lac Gold, uranium licence, Pan American sales), The
+  National "Oil up nearly 5% on supply concerns" and Investing "Oil gains as
+  Mideast attacks offset surplus" (both already in the 15:48Z stance: Brent
+  +4.4%), fxempire ×2, actionforex Sunset commentary, noise ×4. Nothing on
+  the scan markers (no UKMTO / operator / CENTCOM mine-hull text).
