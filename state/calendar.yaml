@@ -13,6 +13,47 @@
 # (wakeup #30 cancelled → #32 at 19 Aug 18:45Z). Trust-but-verify the
 # hand-built entries below against the feed for another week.
 events:
+  - date: 2026-12-09
+    time_dubai: "Wed 9 Dec 23:00 (19:00Z) - FOMC statement + projections; chair's presser 23:30 (19:30Z)"
+    title: FOMC - a 25bp hike is fully priced; the January sentence and the dots carry the information
+    why: >
+      Added 1 Dec (deepdive, outage backlog full read). Operative figures: December fully priced, 1.9% for 50bp,
+      January ~67% (actionforex 30 Nov 13:44Z); no dated 12-month level since 13 Nov's 86bp - the first dated
+      level after the decision is the comparator for lines (a')/(b'). The backlog shows a synchronized cycle
+      (BoK hiked 26 Nov; ECB accounts 'many members ready to hike'; BoE December 'practically nailed on') with
+      DXY at a 52-week high and USDJPY through 160. Gold has not traded off rates on any session since
+      mid-November; the decision tests whether the 2y regains the wheel (re-earn line) or the long end moves
+      alone (rule 22). Date from the Board's 2026 schedule as carried in the stance - the Sat 5 Dec brief
+      re-verifies date and times (rule 16).
+    action: >
+      Deepdive #87 at 20:30Z: investinglive decision post body + the between-decision-and-presser piece ->
+      federalreserve.gov statement -> CNBC --fresh -> actionforex front; move, vote, dots, January odds in both
+      units, the 12-month figure; flip lines as of the run with a 10y co-trigger; tape from 19:00Z to the
+      21:59Z row and Thursday's CNBC field.
+  - date: 2026-12-03
+    time_dubai: "Thu 3 Dec 19:00 (15:00Z) - ISM services (Nov); Lagarde 13:00 (09:00Z)"
+    title: ISM services - the last activity print before payrolls; read by the 17:00Z scan (rule 13)
+    why: >
+      Added 1 Dec (deepdive, outage backlog full read). Events feed row 'ISM Services PMI' 15:00Z, read 1 Dec.
+      ISM manufacturing printed 55.4 with prices paid 70.2 (from 75.2) on Tue; a services prices-paid reading
+      is the inflation-broadening check the Fed flagged entering blackout. Lands the session before NFP - a
+      positioning session (rule 20): band and structural negatives only, no level claim.
+    action: >
+      17:00Z scan reads the print post (headline, prices paid, employment) and marks the 2y's sign with gold
+      on the CNBC field; no deepdive. Fri 4 Dec NFP is #83 at 14:15Z.
+  - date: 2026-12-17
+    time_dubai: "Thu 17 Dec - ECB and BoE decisions (dates UNVERIFIED at primary); BoJ 18-19 Dec"
+    title: Three foreign decisions in three days after the FOMC - the dollar leg's next gate
+    why: >
+      Added 1 Dec (deepdive, outage backlog full read). actionforex 27 Nov: 'hawkish ECB minutes reinforce
+      expectations of a December rate hike'; 1 Dec: a BoE December hike 'practically nailed on'; BoJ - Tamura
+      'soon', Ueda 'not a signal for December'. A foreign-CB leg must state the DXY move it requires (>=0.3 or
+      a level, rule 22); DXY is at a 52-week high (104.72) with all three priced to tighten. The ECB / BoE
+      dates are from memory of the published calendars, not read this run - the Sat 12 Dec brief verifies on
+      the ECB and BoE pages (rule 16) before any wakeup is booked.
+    action: >
+      No wakeup yet. Sat 12 Dec brief: verify dates and times, book one deepdive per decision that lands
+      outside a scan slot, and write the yen line's comparator (USDJPY Friday close) beside it.
   - date: 2026-11-25
     time_dubai: "Wed 25 Nov 17:30 (13:30Z) - core PCE (Oct), Q3 GDP second estimate, durable goods, jobless claims; Beige Book 23:00 (19:00Z)"
     title: Core PCE - the last tier-1 inflation print before Thanksgiving and the Sat 28 Nov blackout
