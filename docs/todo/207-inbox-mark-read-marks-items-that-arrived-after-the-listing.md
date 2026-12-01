@@ -481,3 +481,13 @@ and read the rows the listing did not show before exiting.
   Mideast attacks offset surplus" (both already in the 15:48Z stance: Brent
   +4.4%), fxempire ×2, actionforex Sunset commentary, noise ×4. Nothing on
   the scan markers (no UKMTO / operator / CENTCOM mine-hull text).
+
+- **Recurrence — scan 2026-12-01 19:00.** Silent. Listed 32 at
+  19:00:06Z; `--mark-read` at 19:00:23Z reported **38**. The 6 unlisted
+  rows were read from `items` after the mark (race vs listing-hidden not
+  split; newest published 18:48:40Z): Investing "Western allies to weigh
+  more ship boardings to disrupt Russia's shadow fleet", fxempire ×2 (gold
+  retreats as dollar tests new highs; dollar / JOLTS — both already in the
+  15:48Z stance), The National on Nvidia, mining.com Galiano / Lac Gold,
+  Northern Miner on the US-China minerals race. Nothing on the scan
+  markers.
