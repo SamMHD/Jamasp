@@ -526,3 +526,16 @@ and read the rows the listing did not show before exiting.
   `c7d6fb17c127ecab` "Nvidia's Jensen Huang believes he did not share
   sensitive information". Nothing on the scan markers or the stance
   lines.
+- **Recurrence — scan 2026-12-02 13:00.** Silent. Listed 42 at
+  13:00:07Z, `--mark-read` marked 56 at 13:01:18Z. Thirteen unlisted
+  rows were fetched BEFORE the listing (11:00Z–12:01Z; cluster-hidden
+  rows, not late arrivals): ten actionforex daily-outlook rows (cluster
+  `e657333134914b01` ×9, `7e18d630e75ce225` ×1), gulf_news
+  `1311ffa1e19e0b52` (Abu Dhabi GP workers) and `4f5bff72778aca7a`
+  ("Rewind to 1986", twin of the listed row), investing_commodities
+  `ce139473f5e02c6c` "Oil rises as tanker attacks threaten to disrupt
+  Gulf crude exports" (press repeat of the IRGC claim; the listed
+  gcaptain and Investing.com rows carry the story). The fourteenth is a
+  true late arrival: marketwatch_top `689d4ec2e91151f6` (Domino's,
+  fetched 13:01:18Z by the ingest running under the mark, twin of a
+  listed row). Nothing on the scan markers or the stance lines.
