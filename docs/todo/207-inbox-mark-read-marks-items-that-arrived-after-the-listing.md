@@ -491,3 +491,14 @@ and read the rows the listing did not show before exiting.
   15:48Z stance), The National on Nvidia, mining.com Galiano / Lac Gold,
   Northern Miner on the US-China minerals race. Nothing on the scan
   markers.
+- **Recurrence — brief 2026-12-02.** Listed 120 item lines at 03:30:19Z
+  (header said 123 unread); `--mark-read` at 03:36Z marked 134. The
+  fourteen unlisted rows were all fetched BEFORE the listing (19:30Z Tue –
+  02:46Z Wed), so this instance is listing-side suppression (clustered
+  near-duplicates), not late arrivals: investing_commodities ×4 on the US
+  House energy-permitting bill and "Oil rises nearly 5% as demand rebounds,
+  Middle East supply disrupted" (the listed oil stories carry it),
+  mining.com ×5 (incl. "Gold price rebound faces a test of investor
+  faith"), fxempire on the Nasdaq / AMD, Northern Miner on Vale,
+  MarketWatch on Cerebras, The National on Nvidia, actionforex "Eco Data
+  12/2/26". Nothing on the scan markers or the stance lines.
