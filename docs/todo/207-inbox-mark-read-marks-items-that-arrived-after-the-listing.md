@@ -502,3 +502,8 @@ and read the rows the listing did not show before exiting.
   faith"), fxempire on the Nasdaq / AMD, Northern Miner on Vale,
   MarketWatch on Cerebras, The National on Nvidia, actionforex "Eco Data
   12/2/26". Nothing on the scan markers or the stance lines.
+- **Recurrence — scan 2026-12-02 07:00.** Silent. Listed 26 at
+  07:00:06Z, `--mark-read` marked 27 at 07:00:21Z. The one unlisted row:
+  forexlive `45686a4adc11078b` "FX option expiries for 2 December 10am
+  New York cut" (published 05:44:01Z, so fetched between the listing and
+  the mark). Nothing on the scan markers or the stance lines.
