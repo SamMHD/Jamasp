@@ -518,3 +518,11 @@ and read the rows the listing did not show before exiting.
   shipping attacks in Strait of Hormuz" (press repeat of the IRGC claim;
   the listed Mehr and Saxo rows carry the story). Nothing on the scan
   markers or the stance lines.
+- **Recurrence — scan 2026-12-02 11:00.** Silent. Listed 31 at
+  11:00:07Z, `--mark-read` marked 33 at 11:00:42Z. The two unlisted rows
+  were both fetched BEFORE the listing (10:31:14Z; cluster-hidden rows,
+  not late arrivals): gulf_news `7775f10a2d646c20` "UAE 55th Eid Al
+  Etihad: Watch official ceremony live" and national_business
+  `c7d6fb17c127ecab` "Nvidia's Jensen Huang believes he did not share
+  sensitive information". Nothing on the scan markers or the stance
+  lines.
