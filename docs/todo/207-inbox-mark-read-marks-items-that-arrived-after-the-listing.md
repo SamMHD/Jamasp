@@ -507,3 +507,14 @@ and read the rows the listing did not show before exiting.
   forexlive `45686a4adc11078b` "FX option expiries for 2 December 10am
   New York cut" (published 05:44:01Z, so fetched between the listing and
   the mark). Nothing on the scan markers or the stance lines.
+- **Recurrence — scan 2026-12-02 09:00.** Silent. Listed 39 at
+  09:00:07Z, `--mark-read` marked 44 at 09:00:39Z. The five unlisted
+  rows were all fetched BEFORE the listing (07:16Z–08:30Z; cluster-hidden
+  rows, not late arrivals): fxempire `7749b74636e94dcd` "DXY Eyes 104.78
+  at 21-Month High", gulf_news `62095469fb30b00b` (Umm Al Quwain inmate
+  release), actionforex `1dff344fee1d26e1` "Sunrise Market Commentary",
+  forexlive `97009848ceb4f2b2` "What are the main events for today?",
+  investing_commodities `5006e47aa4f3b57f` "Oil prices rise about 1% on
+  shipping attacks in Strait of Hormuz" (press repeat of the IRGC claim;
+  the listed Mehr and Saxo rows carry the story). Nothing on the scan
+  markers or the stance lines.
