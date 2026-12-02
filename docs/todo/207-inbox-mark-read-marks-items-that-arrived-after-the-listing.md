@@ -553,3 +553,16 @@ and read the rows the listing did not show before exiting.
   Liberia-flagged) and is the second outlet for Trump's "no longer
   seeking an agreement" that the stance had owed since Tue. First
   recurrence where an unlisted marked row carried stance-relevant text.
+- **Recurrence — scan 2026-12-02 17:00.** Silent run. Listed 24 at
+  17:00:07Z, `--mark-read` marked 29 at 17:00:35Z. All five unlisted
+  rows were fetched BEFORE the listing (15:16Z–16:45Z; cluster-hidden,
+  no late arrival this time): investing_commodities `7a05aff0c26165d6`
+  "Gold extends gains as traders look ahead to U.S. jobs report" and
+  `0bad9d8322c34fb4` "Oil extends rally as mounting attacks on Gulf
+  shipping raise supply concerns" (press repeat of the tanker-attack
+  cluster read at 15:00Z; a headline query of rows fetched since 15:00Z
+  shows no UKMTO / CENTCOM / operator text), actionforex
+  `0d9276cd488bcf4e` "Sunset Market Commmentary", and two
+  marketwatch_top Berkshire twins (`8edc8f500ad72eeb`,
+  `780d2be016c6105f`) that the listed row does show under `also`.
+  Nothing on the scan markers or the stance lines.
