@@ -566,3 +566,17 @@ and read the rows the listing did not show before exiting.
   marketwatch_top Berkshire twins (`8edc8f500ad72eeb`,
   `780d2be016c6105f`) that the listed row does show under `also`.
   Nothing on the scan markers or the stance lines.
+- **Recurrence — scan 2026-12-02 19:00.** Silent run. Listed 19 at
+  19:00:06Z, `--mark-read` marked 27 at 19:00:31Z. Eight unlisted rows:
+  six fetched BEFORE the listing (17:31Z–18:31Z; cluster-hidden) —
+  gold_eagle `b0f1255d447e538c` "Gold Holds Up as the Dollar's Breakout
+  Waits for Confirmation", fxempire_forecasts `b16edbef887f560d` "U.S.
+  Dollar Tests New Highs As Traders Bet On Hawkish Fed" and
+  `a5221b7c1d034694` "Gold Tests The $3650 Level", mining_com
+  `d76feacb4c6d221c`, national_business `56513aa927f6c906` (Nvidia),
+  gulf_news `880383c6fde71bef` (Eid Al Etihad) — and two late arrivals
+  under the 19:00Z ingest (fetched 19:00:08Z, two seconds after the
+  listing): gulf_news `cb93c5e855de4444` (fireworks) and
+  national_business `8fa4f1b70bc82345` "IMF flags inflation risks to
+  Syria's 'solidifying' economic recovery". Nothing on the scan markers
+  or the stance lines.
