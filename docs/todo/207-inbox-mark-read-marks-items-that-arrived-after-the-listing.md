@@ -539,3 +539,17 @@ and read the rows the listing did not show before exiting.
   true late arrival: marketwatch_top `689d4ec2e91151f6` (Domino's,
   fetched 13:01:18Z by the ingest running under the mark, twin of a
   listed row). Nothing on the scan markers or the stance lines.
+- **Recurrence — scan 2026-12-02 15:00.** ALERT run (gold through the
+  3695 marker, UKMTO-verified LNG hull hit). Listed 42 at 15:00:07Z,
+  `--mark-read` marked 60 at ~15:03Z. Fifteen of the eighteen unlisted
+  rows are true late arrivals, fetched 15:00:55–57Z by the ingest that
+  ran under the scan (mining_weekly ×4, gulf_news ×3, fxempire ×2,
+  actionforex ×2, investing_commodities ×2, mining_com, northern_miner);
+  three are cluster-hidden marketwatch_top twins of listed rows (fetched
+  13:46Z–14:45Z). One late arrival WAS on the stance lines and was read
+  only because the scan diffed the marked set by hand: gulf_news
+  `81af26aef339ca7b` "Middle East war: 9 things UAE residents need to
+  know tonight" — it names the struck hull (*MT Glasgow*,
+  Liberia-flagged) and is the second outlet for Trump's "no longer
+  seeking an agreement" that the stance had owed since Tue. First
+  recurrence where an unlisted marked row carried stance-relevant text.
