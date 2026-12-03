@@ -637,3 +637,20 @@ and read the rows the listing did not show before exiting.
   inside 09:20–10:20Z) with no catalyst headline in the feed; the
   unlisted rows were checked by direct `items` query before marking and
   none carried one.
+- **Recurrence — scan 2026-12-03 13:00.** Listed 36 at 13:00:07Z; a
+  second listing taken immediately before marking (~13:01:10Z) showed 42
+  — six late arrivals from the 13:00 ingest pass (mining_weekly Mali
+  gold output and Zeb nickel, actionforex "Bitcoin Crashes on
+  Cryptography Fears", three gulf_news rows incl. the Binance hack
+  apology), read before marking. Marked 54 at 13:01:13Z: twelve rows
+  were in neither listing — withheld, not late. Ten are actionforex
+  daily-outlook rows (published 10:58–11:36Z); one is gulf_news
+  `3f0fb93ca96dc109` (Riyadh missile-debris story, published 02:52Z,
+  already in the stance from the brief); one is marketwatch_top
+  `0e58595b97faab15` "Cybersecurity stocks jump, bitcoin slumps, after
+  Big Tech warns of encryption dangers" (published 10:48Z) — the
+  catalyst headline the 11:00 alert reported as absent from the feed.
+  Fourth recurrence where a withheld row is plausibly run-relevant. None
+  is on the scan alert list; this scan did not alert. Workaround used:
+  re-list to a file right before `--mark-read`, then diff the marked
+  rows (`read_at >=` the mark time) against the listed ids.
