@@ -591,3 +591,11 @@ and read the rows the listing did not show before exiting.
   (54.5) the brief had just recorded as unavailable. Folded into the
   stance and report after the Telegram note had gone out. Second
   recurrence where an unlisted marked row carried run-relevant content.
+- **Recurrence — scan 2026-12-03 05:00.** Listed 12 at 05:00:06Z, marked
+  14. Both unlisted rows were already unread in the DB before the mark
+  (checked by query between listing and mark) — withheld from the
+  listing, not late arrivals: national_business `8ec3026a6c538741`
+  "Huang makes unscheduled stops at Capitol Hill and GTC as Nvidia vows
+  to 'answer any questions' from Congress" (published Wed 16:12Z) and
+  marketwatch_top `1140d07780248e56` (personal-finance column). Nothing
+  on the scan markers or the stance lines.
