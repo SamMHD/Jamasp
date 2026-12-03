@@ -697,3 +697,17 @@ and read the rows the listing did not show before exiting.
   interception, the unverified IRGC mine claim, CENTCOM's Hawkins). No
   alert this scan; the ISM services rows (the 17:00Z marker) were
   listed. Same workaround (re-list, mark, diff on `read_at`).
+- **Recurrence — scan 2026-12-03 19:00.** Listed 33 at 19:00:07Z; a
+  second listing right before marking (19:01:25Z) showed 34 — one late
+  arrival fetched 19:01:02Z by the 19:00 ingest pass (marketwatch_top
+  `88f91bd298105d5d` "How to invest your retirement account like Warren
+  Buffett"), read by headline before marking. Marked 36: two rows were
+  in neither listing — withheld, not late (fetched 17:15Z and 18:45Z):
+  fxempire_forecasts `59095aa603e743cd` "U.S. Dollar Tests Yearly Highs
+  As ISM Services PMI Beats Estimates: Analysis For EUR/USD, GBP/USD,
+  USD/CAD, USD/JPY" and northern_miner `0c1d8b646c7064a1` "Met coal
+  miners plan 51% capacity boost: report". Both were found by a direct
+  `items` query on `read_at is null` before marking and read by
+  headline; neither is alert-class (the ISM services beat was the
+  17:00Z scan's marker). No alert this scan. Same workaround (re-list,
+  query unread rows, mark, diff on `read_at`).
