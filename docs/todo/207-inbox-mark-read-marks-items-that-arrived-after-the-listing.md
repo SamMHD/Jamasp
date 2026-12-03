@@ -580,3 +580,14 @@ and read the rows the listing did not show before exiting.
   national_business `8fa4f1b70bc82345` "IMF flags inflation risks to
   Syria's 'solidifying' economic recovery". Nothing on the scan markers
   or the stance lines.
+- **Recurrence — brief 2026-12-03.** Listed 98 at 03:30:47Z, marked 106
+  at 03:38Z. All eight unlisted rows were fetched BEFORE the listing
+  (20:00Z Wed – 02:30Z Thu) — withheld from the listing, not late
+  arrivals: northern_miner ×3, fxempire "NASDAQ Retreats As Nvidia Pulls
+  Back", gcaptain "Western Allies to Weigh More Ship Boardings to
+  Disrupt Russia's Shadow Fleet", gulf_news weather, maritime_executive
+  P&I merger, and actionforex `75b29dc7010c3813` "Eco Data 12/3/26" —
+  the day's data calendar, which carried the ISM services consensus
+  (54.5) the brief had just recorded as unavailable. Folded into the
+  stance and report after the Telegram note had gone out. Second
+  recurrence where an unlisted marked row carried run-relevant content.
