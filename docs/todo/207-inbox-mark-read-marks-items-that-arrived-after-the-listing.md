@@ -676,3 +676,24 @@ and read the rows the listing did not show before exiting.
   Investing.com row is the gold-specific catalyst headline — reached
   only by a direct `items` query, which is what the alert cites. Same
   workaround (re-list, mark, diff on `read_at`).
+- **Recurrence — scan 2026-12-03 17:00.** Listed 25 at 17:00:06Z; a
+  second listing right before marking (17:01:26Z) showed 26 — one late
+  arrival fetched 17:00:16Z by the 17:00 ingest pass (marketwatch_top
+  `09d08af8dbe4a60d` "The economy is growing rapidly as the year comes
+  to an end, but high inflation is an Achilles heel"), read by headline
+  before marking. Marked 29: three rows were in neither listing —
+  withheld, not late (fetched 15:31–16:31Z): actionforex
+  `1d00622a5aca1a9c` "Sunset Market Commentary", gulf_news
+  `4ca9bd307b8abd35` "Middle East war: 8 things UAE residents need to
+  know tonight, December 3" and cnbc_finance `113de176460fb1c4` "Gold
+  jumps almost 3% as bitcoin slides on latest encryption panic". The
+  CNBC row shares its URL with the listed row `f2117b175cf9f5c5`
+  ("Gold jumps 2% …", `also: ["cnbc_finance"]`), so
+  that one is a retitled cluster duplicate folded by the listing — an
+  explained withholding. The Gulf News war roundup is not: it is the
+  one row in the pass that could carry an alert-class kinetic item, and
+  it was reached only by a direct `items` query (keyword-read via
+  `extract` before marking — nothing beyond the stance: Riyadh
+  interception, the unverified IRGC mine claim, CENTCOM's Hawkins). No
+  alert this scan; the ISM services rows (the 17:00Z marker) were
+  listed. Same workaround (re-list, mark, diff on `read_at`).
