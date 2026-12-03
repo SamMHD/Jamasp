@@ -599,3 +599,14 @@ and read the rows the listing did not show before exiting.
   to 'answer any questions' from Congress" (published Wed 16:12Z) and
   marketwatch_top `1140d07780248e56` (personal-finance column). Nothing
   on the scan markers or the stance lines.
+- **Recurrence — scan 2026-12-03 07:00.** Listed 18 at 07:00:06Z, marked
+  21. All three unlisted rows were fetched before the listing (05:31Z,
+  06:01Z, 06:30Z) — withheld from the listing, not late arrivals:
+  fxempire_forecasts `74ed38474d39f62a` "Natural Gas and Oil Forecast:
+  Hormuz Attacks Lift Oil a Third Day, Can Brent Clear $96.51?"
+  (published 05:55Z), national_business `366ba6366adfb3ea` "Nvidia vows
+  to 'answer any questions' from Congress" (published Wed 16:12Z, a
+  second row of the story withheld at 05:00) and gulf_news
+  `fe1fefc808f3412d` (music obituary). Nothing on the scan markers; the
+  fxempire row is an oil-level read for the Brent ≥97.24 setter-failure
+  count, which is taken at the settle, not intraday.
