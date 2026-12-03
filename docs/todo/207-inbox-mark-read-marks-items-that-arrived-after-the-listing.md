@@ -625,3 +625,15 @@ and read the rows the listing did not show before exiting.
   unlabelled"); it is now marked read without having been shown, so the
   17:00Z scan or the Fri brief must query `items` by headline to reach
   it. Third recurrence where a withheld row is plausibly run-relevant.
+- **Recurrence — scan 2026-12-03 11:00.** Listed 34 at 11:00:07Z, marked
+  42. Seven of the eight unlisted rows were fetched at 11:00:32Z — late
+  arrivals from the ingest pass that ran 25 s after the listing (the
+  title case): six gulf_news rows (Egypt collision, National Day, museum
+  design, Ajman traffic, cricket, France heat record) and actionforex
+  `407fb6a1aac25f59` "EUR/CHF Daily Outlook". The eighth, gulf_news
+  `1867681058d480bd` (India dowry-death story, published 03:25Z), was
+  fetched 09:30:57Z — withheld from the listing, not late. None is on
+  the scan alert list. This scan alerted (gold +2.0% on the day, +66
+  inside 09:20–10:20Z) with no catalyst headline in the feed; the
+  unlisted rows were checked by direct `items` query before marking and
+  none carried one.
