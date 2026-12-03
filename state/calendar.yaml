@@ -13,6 +13,19 @@
 # (wakeup #30 cancelled → #32 at 19 Aug 18:45Z). Trust-but-verify the
 # hand-built entries below against the feed for another week.
 events:
+  - date: 2026-12-03
+    time_dubai: "Thu 3 Dec ~18:00 (~14:00Z) - Katayama-Bessent online meeting; Nvidia's Huang at a public Senate hearing (time unread)"
+    title: Japan-US finance chiefs talk with USDJPY at 160.9 - the yen line's dated input, one session before payrolls
+    why: >
+      Added 3 Dec (Thu brief). investinglive 00:32Z Thu citing Reuters: Katayama and Bessent 'set to hold an online
+      meeting at around 1400 GMT today'; Katayama declined to comment; the rumour alone pulled USDJPY back under 161.00
+      on Wed. A participant report, not a host-published schedule (rule 16) - timing claims on it cap at 0.5. The
+      stance's yen step (base +5, donor kinetic) needs an intervention text with DXY >=0.3 down and gold UP; 36bd3980
+      (no intervention through Fri 23:59Z, 0.6) is live. Huang's hearing is the equity margin leg's dated input
+      (Composite -2% with gold -57 on both bases = the margin setter).
+    action: >
+      No wakeup - the 15:00Z scan reads any joint statement or readout (investinglive / CNBC), USDJPY's move inside
+      the hour and DXY against 105.0; alert only on an intervention text. The Fri 4 Dec brief records the outcome.
   - date: 2026-12-09
     time_dubai: "Wed 9 Dec 23:00 (19:00Z) - FOMC statement + projections; chair's presser 23:30 (19:30Z)"
     title: FOMC - a 25bp hike is fully priced; the January sentence and the dots carry the information
