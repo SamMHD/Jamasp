@@ -610,3 +610,18 @@ and read the rows the listing did not show before exiting.
   `fe1fefc808f3412d` (music obituary). Nothing on the scan markers; the
   fxempire row is an oil-level read for the Brent ≥97.24 setter-failure
   count, which is taken at the settle, not intraday.
+- **Recurrence — scan 2026-12-03 09:00.** Listed 24 at 09:00:07Z, marked
+  28. All four unlisted rows were fetched before the listing (07:00Z,
+  07:16Z, 08:01Z, 08:16Z) — withheld from the listing, not late arrivals:
+  forexlive `5db897afdebe9e1b` "What are the main events for today?"
+  (published 07:08Z), actionforex `3ec16d044614ea8e` "Sunrise Market
+  Commentary" (07:35Z), forexlive `9d68c9c27e912825` "FX option expiries
+  for 3 December 10am New York cut" (06:14Z) and fxempire_forecasts
+  `c4dca724cddfb4e3` "US Dollar Price Forecast: DXY Eyes 105.17 at
+  21-Month High as EUR/USD, GBP/USD Slide" (06:46Z). None is on the scan
+  alert list. The forexlive main-events post is the likeliest place for
+  the day's consensus figures (claims, ISM services sub-indices — the
+  stance still carries prices paid 73 / employment 51.4 as "column
+  unlabelled"); it is now marked read without having been shown, so the
+  17:00Z scan or the Fri brief must query `items` by headline to reach
+  it. Third recurrence where a withheld row is plausibly run-relevant.
