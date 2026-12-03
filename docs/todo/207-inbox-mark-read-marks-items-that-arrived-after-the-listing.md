@@ -654,3 +654,25 @@ and read the rows the listing did not show before exiting.
   is on the scan alert list; this scan did not alert. Workaround used:
   re-list to a file right before `--mark-read`, then diff the marked
   rows (`read_at >=` the mark time) against the listed ids.
+- **Recurrence — scan 2026-12-03 15:00.** Listed 34 at 15:00:07Z; a
+  second listing right before marking (15:02:31Z) showed 43 — nine late
+  arrivals fetched 15:00:19–21Z by the 15:00 ingest pass (actionforex
+  "Fed Preview: Another Hike with More to Follow in 2027", gulf_news
+  "Democrats reluctant to risk US shutdown over Iran war funding",
+  national_business, northern_miner, mining_com, fxempire and three
+  more gulf_news rows), read by headline before marking. Marked 48: five
+  rows were in neither listing — withheld, not late (fetched
+  13:16–14:31Z, i.e. one to two hours before the listing):
+  investing_commodities `e433cf7a00d327cb` "Gold surges as AI security
+  warnings fuel haven demand; U.S. jobs data ahead" (14:15Z),
+  marketwatch_top `b3bd8aee511afe16` "Cybersecurity stocks jump and
+  bitcoin slumps after Big Tech warns of encryption dangers",
+  marketwatch_top `d78b0c168253e9b7` (AI scare / bonds stressed),
+  marketwatch_top `ab7120e2f9182508` (Citigroup S&P target) and
+  gulf_news `03b35f5256930fdc` "Bitcoin plunges to $52,000 as
+  quantum-security fears rattle crypto markets". Fifth recurrence where
+  a withheld row is run-relevant: this scan alerted (gold Feb'27 day
+  high 3803.6, beyond the stance's 3800 line) and the withheld
+  Investing.com row is the gold-specific catalyst headline — reached
+  only by a direct `items` query, which is what the alert cites. Same
+  workaround (re-list, mark, diff on `read_at`).
