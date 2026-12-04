@@ -736,3 +736,19 @@ and read the rows the listing did not show before exiting.
   on `read_at is null` before marking and read by headline; neither is
   alert-class. No alert this scan. Same workaround (query unread rows,
   mark, diff on `read_at`).
+- **Recurrence — scan 2026-12-04 07:00.** Listed 41 at 07:00:06Z; marked
+  47 at 07:00:20Z. All six extra rows were withheld, not late — fetched
+  05:00:52Z to 06:30:40Z, 30 to 120 minutes before the listing:
+  national_business `e5da25daa6c16780` "UAE unveils long-term digital
+  protection amid global encryption concerns", forexlive
+  `29f93e3999fb22a2` "Gold chart of the day: Buyers lose some shine ahead
+  of the US jobs report", cnbc_economy `0e13d8d8ecb9012d` (the RBI 50bp
+  hike under a rewritten headline — the listed `1bca8aa12b0e8865` is the
+  same story, todo 002), gold_eagle `f76c225fa6832141` "What Japan's Yen
+  Interventions Did to Gold and the Miners" (commentary on past
+  operations, not an intervention text; USDJPY 160.83, flat on the day),
+  forexlive `37f63dad7cc5eded` "FX option expiries for 4 December 10am
+  New York cut", and a gulf_news local feature `587ab8f31e9425e0`. Found
+  this time AFTER marking, by diffing the rows stamped `read_at`
+  07:00:20Z against the listed ids, and read by headline; none is
+  alert-class. No alert this scan.
