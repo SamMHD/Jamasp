@@ -711,3 +711,18 @@ and read the rows the listing did not show before exiting.
   headline; neither is alert-class (the ISM services beat was the
   17:00Z scan's marker). No alert this scan. Same workaround (re-list,
   query unread rows, mark, diff on `read_at`).
+- **Recurrence — brief 2026-12-04.** Listed 95 at 03:30:20Z (ingest ran
+  first: 0 new items); marked 108 at 03:37Z with no ingest in between.
+  All 13 extra rows were withheld, not late — published 15:09Z Thu to
+  01:45Z Fri and found by a direct `items` query on `read_at is null`
+  before marking. Two would have served the brief directly: forexlive
+  `99815324ca9776b4` "WTI crude oil settles at $84.36 as sellers eye the
+  200-hour moving average" and investing_commodities `6ffafa860b9498f6`
+  "Oil settles $2 per barrel lower as market weighs mounting supply and
+  Gulf tanker attacks" (the settle sentences the brief had to take from
+  the wrap), plus forexlive `12ba48000a53f0cb` "Nasdaq leads mixed US
+  stock close as Nvidia slips". The rest: Gulf News Huang hearing and
+  two local items, actionforex "Eco Data 12/4/26", gcaptain Panama
+  Canal, Maritime Executive Libya, mining.com, three northern_miner.
+  Read by headline; none alert-class, none changes the brief. Same
+  workaround (query unread rows, mark, diff).
