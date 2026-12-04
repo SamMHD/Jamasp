@@ -776,3 +776,15 @@ and read the rows the listing did not show before exiting.
   marking, by querying `items` for `read_at IS NULL` and diffing against
   the listed ids; read by headline, none is alert-class. No alert this
   scan.
+- **Recurrence — scan 2026-12-04 13:00.** Listed 38 at 13:00:07Z; marked
+  42 at 13:00:48Z. All four extra rows were withheld, not late — fetched
+  11:01:24Z to 12:16:12Z, 44 to 119 minutes before the listing:
+  investing_commodities `29ee3225f2084e33` "Oil extends decline as
+  rising US inventories offset Middle East disruptions", marketwatch_top
+  `f092380f3d1014e4` (the cybersecurity-stocks piece, a retitled twin of
+  listed `ecaf6c1a4f505ed0`, which carried it under `also`),
+  northern_miner `eb7e9b5292d7a841` "Chile restores permit for $3.5B
+  Collahuasi expansion" and marketwatch_top `bba9a2e3206c7be8` (a 2027
+  real-estate playbook). Found AFTER marking this time, by querying
+  `items` for `read_at >= 13:00Z` and diffing against the listed ids;
+  read by headline, none is alert-class. No alert this scan.
