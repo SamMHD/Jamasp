@@ -726,3 +726,13 @@ and read the rows the listing did not show before exiting.
   Canal, Maritime Executive Libya, mining.com, three northern_miner.
   Read by headline; none alert-class, none changes the brief. Same
   workaround (query unread rows, mark, diff).
+- **Recurrence — scan 2026-12-04 05:00.** Listed 10 at 05:00:07Z; marked
+  12 at 05:00:40Z. Both extra rows were withheld, not late — fetched at
+  03:45:07Z, 75 minutes before the listing: maritime_executive
+  `8a53ac5a54634e74` "Canada Strengthens Arctic Presence with New Arctic
+  Offshore Patrol Ship" (published 2 Dec 23:41Z) and `f0b3d49690afe235`
+  "MAIB: Crew Removed Container Locks Causing Loss Of Boxes While
+  Maneuvering" (published 4 Dec 00:36Z). Found by a direct `items` query
+  on `read_at is null` before marking and read by headline; neither is
+  alert-class. No alert this scan. Same workaround (query unread rows,
+  mark, diff on `read_at`).
