@@ -26,6 +26,11 @@ events:
     action: >
       No wakeup - the 15:00Z scan reads any joint statement or readout (investinglive / CNBC), USDJPY's move inside
       the hour and DXY against 105.0; alert only on an intervention text. The Fri 4 Dec brief records the outcome.
+    outcome: >
+      4 Dec (Fri brief): NO readout, statement or intervention language in any piece read (Americas wrap, Asia posts);
+      USDJPY low 160.20 Thu, 160.87 at the close, 161.00 printed in Asia Fri - words only, 36bd3980 on a hit trajectory.
+      Huang's hearing: he acknowledged AI-chip smuggling to China, denied deliberate involvement; Composite +0.34% -
+      the margin leg did not print Thu.
   - date: 2026-12-09
     time_dubai: "Wed 9 Dec 23:00 (19:00Z) - FOMC statement + projections; chair's presser 23:30 (19:30Z)"
     title: FOMC - a 25bp hike is fully priced; the January sentence and the dots carry the information
@@ -88,6 +93,10 @@ events:
     time_dubai: "Fri 4 Dec 17:30 (13:30Z) - US employment report (Nov)"
     title: November payrolls - the last tier-1 labour print before the 8-9 Dec FOMC (inside the blackout)
     why: >
+      4 Dec (Fri brief, print day): consensus payrolls +86K (Dow Jones via CNBC) / +90K (Reuters via investinglive; private
+      +86K), UR 4.1%, AHE +0.3% m/m / 3.0% y/y, workweek 34.4; prior +165K, 4.1%, +0.4% / 3.1%. Whisper skewed up by claims
+      181K and Trump's 'numbers we've never seen' remarks (the wrap: 'did he leak a strong report?'); ISM services
+      employment 48.9 and Challenger +71% the other way. Operative odds going in: 50bp December 5-8.5%, 12-month 86bp.
       Added 20 Nov (Fri brief). Date from the investinglive Paulson post (Thu 19 Nov 23:49Z: 'the 4 December
       payrolls report') - a relay, not a primary (BLS 403s): the Sat 28 Nov brief re-verifies on Trading
       Economics / MarketWatch (rule 16). Paulson's three triggers for faster hikes - inflation expectations,
