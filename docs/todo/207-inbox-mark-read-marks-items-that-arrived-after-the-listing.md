@@ -752,3 +752,15 @@ and read the rows the listing did not show before exiting.
   this time AFTER marking, by diffing the rows stamped `read_at`
   07:00:20Z against the listed ids, and read by headline; none is
   alert-class. No alert this scan.
+- **Recurrence — scan 2026-12-04 09:00.** Listed 37 at 09:00:06Z; marked
+  46 at 09:00:43Z. All nine extra rows were withheld, not late — fetched
+  07:30:33Z to 08:30:49Z, 30 to 90 minutes before the listing:
+  actionforex `583467a593c473a6` "Sunrise Market Commentary", forexlive
+  `3682475c55fa4b1b` "What are the main events for today?", and seven
+  actionforex daily cross outlooks (AUD/USD `9e18e7269484c3e4`, USD/CAD
+  `140177752cb13a3a`, GBP/JPY `d4ed0ee1088b8cbc`, EUR/JPY
+  `77779c296d2376e9`, EUR/GBP `dccbde3a9cb3fd53`, EUR/AUD
+  `559165bdb31e777a`, EUR/CHF `532340120eba847f`). Found this time
+  BEFORE marking, by querying `items` for `read_at IS NULL` and diffing
+  against the listed ids; read by headline, none is alert-class. No
+  alert this scan.
