@@ -828,3 +828,30 @@ and read the rows the listing did not show before exiting.
   text), so no alert — but this is the first withheld row whose BODY
   carried kinetic content the listing never showed, and it is now marked
   read, so the Sat 5 Dec brief's delta will not carry it either.
+- **Recurrence — scan 2026-12-04 19:00.** Listed 25 at 19:00:06Z; marked
+  36 at 19:01:08Z. Eleven extra rows, both kinds. Seven were late —
+  fetched 19:00:29Z to 19:00:30Z by the ingest that ran 23 seconds after
+  the listing: cnbc_finance `e2394b66bf81d511` "Odds that Jensen Huang
+  departs Nvidia again rise after congressional testimony", mining_com
+  `310a98575f9c5a9c` (Kavango, Zimbabwe gold deal), gulf_news
+  `42a8f9fb173735ea` (ADX 24-hour trading from 2027), national_business
+  `7f56bfc04b77b24f` "Christine Lagarde elected as next World Economic
+  Forum chair", and fxempire_forecasts `70d43e6e563f07c9` (oil retreats
+  ahead of the weekend), `e98338ed634a4c29` "Nasdaq Index: Nvidia Slides
+  8% as Traders Question AI Growth Outlook" and `44ca6408f1c8720c`
+  "Bitcoin Sank Toward $50,000. Gold Jumped $352. Is $5,000 Next for
+  Gold?". Four were withheld — fetched 17:16:31Z to 18:45:50Z, 14 to 104
+  minutes before the listing: investing_commodities `5f8b71449f2b1377`
+  "Gold rebounds after U.S. jobs data shows unexpected employment
+  decline", northern_miner `6bc337451a939238` "London Symposium: Gold to
+  gain from rearmament", marketwatch_top `19b9c093aaf071c7` (the
+  ultraprocessed-foods twin carried under `also` of listed
+  `8f938db2b3495b11`) and marketwatch_top `309b5d69902db268` (a 401(k)
+  tax column). This time the diff was taken BEFORE the mark — unread
+  rows in `items` not among the listed ids, queried at ~19:00:40Z — so
+  all eleven were read by headline before they were marked, and the
+  post-mark query (`read_at` = 19:01:08Z) returned the same eleven. No
+  war roundup among them, nothing needing a body read; none is
+  alert-class. No alert this scan. The pre-mark diff is a workable
+  manual stopgap for the withheld-row half of this item: one read-only
+  query, ~1 second.
