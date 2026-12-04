@@ -764,3 +764,15 @@ and read the rows the listing did not show before exiting.
   BEFORE marking, by querying `items` for `read_at IS NULL` and diffing
   against the listed ids; read by headline, none is alert-class. No
   alert this scan.
+- **Recurrence — scan 2026-12-04 11:00.** Listed 28 at 11:00:07Z; marked
+  34 at 11:00:50Z. All six extra rows were withheld, not late — fetched
+  09:01:34Z to 10:16:10Z, 45 to 120 minutes before the listing: four
+  actionforex daily outlooks (EUR/USD `4efffca5ed52f908`, USD/JPY
+  `81b6779756a5042b`, GBP/USD `53b7a2d43bb0b670`, USD/CHF
+  `062b2aa267e3a59d`) and two national_business rows — `a6b781dfa4753935`
+  "Oil prices edge lower as rising US supply offsets Strait of Hormuz
+  disruption" and `5646f415a3b02be3` "UAE unveils long-term digital
+  protection plan amid global encryption concerns". Found BEFORE
+  marking, by querying `items` for `read_at IS NULL` and diffing against
+  the listed ids; read by headline, none is alert-class. No alert this
+  scan.
