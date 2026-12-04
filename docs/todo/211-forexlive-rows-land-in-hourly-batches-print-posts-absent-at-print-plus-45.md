@@ -47,3 +47,11 @@ blackout then: the print post is the only carrier.
   summary: "20 new items … 0 source errors, 25 within interval")
 
 `config/sources.yaml`: `forexlive` is `interval_minutes: 15`.
+
+## Recurrence — 4 Dec 2026 (NFP, deepdive #83)
+
+At 14:15:06Z (print+45) the 13:30:13Z print post was not in `items`. One
+manual `jamasp ingest` landed it at ~14:15:45Z with the two Canada rows
+(13:30:18Z, 13:32:16Z); ingest summary: "5 new items … 1 source errors, 32
+within interval". Cost ~40 s of the 900 s cap; the workaround carried in the
+wakeup text held.
