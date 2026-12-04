@@ -788,3 +788,20 @@ and read the rows the listing did not show before exiting.
   real-estate playbook). Found AFTER marking this time, by querying
   `items` for `read_at >= 13:00Z` and diffing against the listed ids;
   read by headline, none is alert-class. No alert this scan.
+- **Recurrence — scan 2026-12-04 15:00.** Listed 58 at 15:00:07Z; marked
+  63 at 15:00:20Z. Five extra rows, and this time BOTH kinds. Two were
+  genuinely late — fetched 15:00:17Z by the ingest that ran between the
+  listing and the mark: investing_commodities `eca61a50c55de983` "Gold
+  recoups some losses after U.S. jobs data shows unexpected employment
+  decline" (a retitled twin of listed `cc7cd017c267be21`) and
+  marketwatch_top `1312b985b706024e` (a stock-market 'buy' signals
+  piece). Three were withheld — fetched 13:01:08Z to 14:31:34Z, 29 to
+  119 minutes before the listing: investing_commodities
+  `cf469f2353fdcdfd` "Why are Brent Oil Futures sliding today?" (the
+  twin carried under `also` of listed `4d4aaf1f7266d67c`), northern_miner
+  `94f25710a7e33ddb` "Santacruz keys on Mexico with Southern Silver
+  deal" (a retitled twin of listed `1c2636eb8516536a`) and
+  fxempire_forecasts `48a533af1f1664c6` (a daily FX watch list). Found
+  AFTER marking, by querying `items` for `read_at >= 15:00Z` and diffing
+  against the listed ids; read by headline, none is alert-class. No
+  alert this scan.
