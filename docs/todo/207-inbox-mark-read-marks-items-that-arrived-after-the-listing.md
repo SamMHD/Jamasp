@@ -805,3 +805,26 @@ and read the rows the listing did not show before exiting.
   AFTER marking, by querying `items` for `read_at >= 15:00Z` and diffing
   against the listed ids; read by headline, none is alert-class. No
   alert this scan.
+- **Recurrence — scan 2026-12-04 17:00.** Listed 38 at 17:00:07Z; marked
+  44 at 17:01:02Z. Six extra rows, ALL withheld — fetched 15:16:26Z to
+  16:46:05Z, 14 to 104 minutes before the listing; none was late.
+  cnbc_economy `359a2b14b7c25c4c` "Jobs market hits the brakes with
+  'shocking' 6,000 drop in November, clouding the picture for the Fed"
+  (the print deepdive #83 already read), mining_weekly
+  `18f5322f5430db4d` (the hydrogen-projects twin carried under `also` of
+  listed `42d72a0828d2aada`), northern_miner `db828ce4dea4ea78` "Gold
+  Fields hits back at Northern Star's deal claims", gold_eagle
+  `047c37915d6d9b90` and `a117dc0a9ab680b3` (the twins carried under
+  `also` of listed `3c9b436c8575699f` and `c1ea027a1f00f694`), and —
+  the one that is not a twin and not harmless by construction —
+  gulf_news `728b0d3099dead1c` "Middle East war: 10 things UAE residents
+  need to know tonight, December 4" (fetched 16:46:03Z). A war roundup
+  cannot be cleared by headline, so it was extracted after the mark (874
+  words): IRGC Navy CLAIMS three tankers struck mines in Hormuz since
+  Thursday night ("not independently verified"); UKMTO reports an
+  engine-room fire on a tanker in the Gulf of Oman, cause unknown, crew
+  injured; a second-night Houthi cruise missile at Riyadh intercepted.
+  None is the stance's alert class (UKMTO / operator / CENTCOM mine-hull
+  text), so no alert — but this is the first withheld row whose BODY
+  carried kinetic content the listing never showed, and it is now marked
+  read, so the Sat 5 Dec brief's delta will not carry it either.
