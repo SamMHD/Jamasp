@@ -926,3 +926,18 @@ and read the rows the listing did not show before exiting.
   first race-half row to touch a scan marker: with the scan timer and the
   15-minute ingest both firing on :00, the collision is structural, not a
   coincidence — the fix (mark only the listed ids) covers both halves.
+- **Recurrence, scan 2026-12-05 11:00Z (11:00:08Z listing, 11:00:26Z mark):**
+  15 listed, 23 marked. *Withheld half (eight rows fetched 09:31–10:02Z,
+  unread in `items` but not in the listing):* actionforex weekly
+  cross-rate outlooks — GBP/JPY `f534590032ed4522`, EUR/JPY
+  `be338cc09bf6f072`, EUR/GBP `98fdd3bbef4a4bd9`, EUR/AUD
+  `ca83bcdb1df58169`, EUR/CHF `ba1dfffc73403665`, USD/CHF
+  `d75e7f0adece01b3`, AUD/USD `e71ca6d1d3cc8bc3`, USD/CAD
+  `754dec474b386d5a`. Read by headline before the mark (pre-mark diff of
+  `read_at is null` against the listing: 23 unread vs 15 listed); technical
+  cross outlooks, no gold or marker content, not alert-class. *Race half:*
+  none — the pre-mark count (23) equals the marked count (23); no row
+  fetched after 10:47:04Z carries this scan's `read_at`. Nothing owed to
+  the Sun brief from this scan beyond the stance's existing list (the
+  actionforex weekly REPORT the stance owes is a different row from these
+  cross outlooks).
