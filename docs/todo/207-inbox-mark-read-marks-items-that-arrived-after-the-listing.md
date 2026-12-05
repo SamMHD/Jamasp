@@ -981,3 +981,17 @@ and read the rows the listing did not show before exiting.
   marked count (18); no row fetched after 16:30:39Z carries this scan's
   `read_at` (the top-of-hour ingest had not landed by the mark). Nothing
   owed to the Sun brief from this scan beyond the stance's existing list.
+- **Recurrence, scan 2026-12-05 19:00Z (19:00:06Z listing, 19:00:29Z mark):**
+  11 listed, 13 marked. *Withheld half (two rows unread in `items` but not
+  in the listing):* a Mehr piece, "Iran's Barbat wins gold at IJF Si Hui
+  Asian Open 2026" `b5442c64a3418a58` (fetched 17:16:55Z; a judo medal —
+  "gold" in the sporting sense), and a CNBC piece, "Trump just signed a law
+  to speed up energy projects. What it means for consumers and businesses"
+  `c7145c28acc93504` (fetched 17:01:53Z). Read by headline before the mark
+  (pre-mark diff of `read_at is null` against the listing: 13 unread vs 11
+  listed); a sports result and a consumer explainer of a permitting law, no
+  marker content, not alert-class. *Race half:* none — the pre-mark count
+  (13) equals the marked count (13); the newest row carrying this scan's
+  `read_at` was fetched 18:46:04Z (the top-of-hour ingest had not landed by
+  the mark). Nothing owed to the Sun brief from this scan beyond the
+  stance's existing list.
