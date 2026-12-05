@@ -954,3 +954,17 @@ and read the rows the listing did not show before exiting.
   — the pre-mark count (22) equals the marked count (22); no row fetched
   after 12:31:27Z carries this scan's `read_at`. Nothing owed to the Sun
   brief from this scan beyond the stance's existing list.
+- **Recurrence, scan 2026-12-05 15:00Z (15:00:07Z listing, 15:00:39Z mark):**
+  24 listed, 27 marked. *Withheld half (three rows fetched 13:00:49Z and
+  13:16:33Z, unread in `items` but not in the listing):* a Gulf News piece,
+  "Umrah tragedy: Indian expat family from UAE loses four members in Saudi
+  crash" `f1a785fca7500758`; and two Mehr pieces, "3 EU states among 5
+  permanent UNSC members 'unjustified'" `15c3d34f0a36530b` and "Iran
+  seeking peace, never bows to US sanctions and bullying"
+  `17b6046f99d0b78a`. Read by headline before the mark (pre-mark diff of
+  `read_at is null` against the listing: 27 unread vs 24 listed); a road
+  accident and rhetoric, no Hormuz text, no marker content, not
+  alert-class. *Race half:* none — the pre-mark count (27) equals the
+  marked count (27); no row fetched after 14:30:55Z carries this scan's
+  `read_at` (the top-of-hour ingest had not landed by the mark). Nothing
+  owed to the Sun brief from this scan beyond the stance's existing list.
