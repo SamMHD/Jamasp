@@ -13,6 +13,21 @@
 # (wakeup #30 cancelled → #32 at 19 Aug 18:45Z). Trust-but-verify the
 # hand-built entries below against the feed for another week.
 events:
+  - date: 2026-12-10
+    time_dubai: "Thu 10 Dec 17:30 (13:30Z) - US CPI (Nov); jobless claims; SNB 12:30 (08:30Z)"
+    title: November CPI - the morning after the FOMC; the first print the new dots are tested against
+    why: >
+      Added 5 Dec (Sat brief). Date and time from the actionforex weekly calendar (Summary 12/7-12/11) and its
+      week-ahead ('the next day' after the Fed) - a secondary source; MarketWatch returned 401 and Trading Economics
+      extracted no rows, so the Sun 6 Dec brief re-verifies (rule 16) and cancels/rebooks the wakeup if it moved.
+      Consensus as read: headline 0.0% m/m (prior 0.4), core 0.2% m/m (prior 0.3); y/y prior 3.7 / 2.6, consensus
+      cells blank; the week-ahead quotes the Cleveland nowcast for core y/y at 2.9. Claims 193K (prior 181K). Lands
+      18.5 hours after the decision, so the January odds sentence and the first post-decision 12-month level (#87)
+      are its comparators; the re-earn line names Wed 9 and Thu 10 Dec as its two sessions.
+    action: >
+      Deepdive #88 at print+45 (14:15Z): investinglive print post body -> CNBC CPI article --fresh -> actionforex front;
+      largest component and the ex-that number; odds in both units; the stance's flip lines as of the run on the
+      CNBC @GC.1 field and the 21:59Z row.
   - date: 2026-12-03
     time_dubai: "Thu 3 Dec ~18:00 (~14:00Z) - Katayama-Bessent online meeting; Nvidia's Huang at a public Senate hearing (time unread)"
     title: Japan-US finance chiefs talk with USDJPY at 160.9 - the yen line's dated input, one session before payrolls
@@ -35,6 +50,9 @@ events:
     time_dubai: "Wed 9 Dec 23:00 (19:00Z) - FOMC statement + projections; chair's presser 23:30 (19:30Z)"
     title: FOMC - a 25bp hike is fully priced; the January sentence and the dots carry the information
     why: >
+      VERIFIED 5 Dec (Sat brief; actionforex weekly calendar + week-ahead - MarketWatch 401, Trading Economics no rows):
+      Wed 9 Dec 19:00Z decision / 19:30Z press conference hold; consensus 4.25% from 4.00%, new dot plot; #87 stands.
+      Operative going in: 12-month 75.9bp (investinglive Fri 15:00Z), December a certainty (pre-print 27bp).
       Added 1 Dec (deepdive, outage backlog full read). Operative figures: December fully priced, 1.9% for 50bp,
       January ~67% (actionforex 30 Nov 13:44Z); no dated 12-month level since 13 Nov's 86bp - the first dated
       level after the decision is the comparator for lines (a')/(b'). The backlog shows a synchronized cycle
