@@ -855,3 +855,16 @@ and read the rows the listing did not show before exiting.
   alert-class. No alert this scan. The pre-mark diff is a workable
   manual stopgap for the withheld-row half of this item: one read-only
   query, ~1 second.
+
+- **Recurrence, brief 2026-12-05 (03:30Z listing, 03:36Z mark):** 70 listed,
+  76 marked. All six extra rows were withheld rows fetched 19:30–22:31Z Fri
+  (none arrived between listing and mark): maritime_executive "U.S. Destroys
+  Second Iranian Mine-Laying Sea Drone This Week" (twin of the listed
+  gcaptain piece, which a subagent read in full), gulf_news "Outgoing ECB
+  president Christine Lagarde named next World Economic Forum chair", an
+  fxempire "NASDAQ Retreats As Nvidia Dives 7%" forecast, two northern_miner
+  sponsored-video rows and a marketwatch 401(k) tax column. The diff was
+  taken AFTER the mark this time (post-mark `read_at` query against the
+  listed ids); all six read by headline, none changes the brief, none is
+  alert-class. The pre-mark diff from the 4 Dec 19:00Z scan was not run —
+  the brief's 900 s cap (todo 199) left no slot for it before delivery.
