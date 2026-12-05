@@ -941,3 +941,16 @@ and read the rows the listing did not show before exiting.
   the Sun brief from this scan beyond the stance's existing list (the
   actionforex weekly REPORT the stance owes is a different row from these
   cross outlooks).
+- **Recurrence, scan 2026-12-05 13:00Z (13:00:07Z listing, 13:00:27Z mark):**
+  17 listed, 22 marked. *Withheld half (five rows fetched 12:01–12:16Z,
+  unread in `items` but not in the listing):* actionforex weekly outlooks —
+  EUR/USD `383210a27fb8dca4`, USD/JPY `fd5ffed1f02913d4`, GBP/USD
+  `6dee4a40242ea9bf`; a Mehr piece, "ECO Summit in Tehran sign of defeat
+  of US economic war" `822b441f6d0e2a78`; and the Gulf News Sheikh Rashid
+  Road twin `ea77e03708aaf8ef` (folded into the listed row's `also`). Read
+  by headline before the mark (pre-mark diff of `read_at is null` against
+  the listing: 22 unread vs 17 listed); technical outlooks and rhetoric, no
+  intervention text, no marker content, not alert-class. *Race half:* none
+  — the pre-mark count (22) equals the marked count (22); no row fetched
+  after 12:31:27Z carries this scan's `read_at`. Nothing owed to the Sun
+  brief from this scan beyond the stance's existing list.
