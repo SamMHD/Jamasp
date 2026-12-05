@@ -896,3 +896,33 @@ and read the rows the listing did not show before exiting.
   alert this scan, but this raises the withheld-row half of this item from
   housekeeping to a coverage risk: whatever rule withholds rows is
   dropping marker-class headlines, not only twins and filler.
+
+- **Recurrence, scan 2026-12-05 09:00Z (09:00:07Z listing, 09:00:53Z mark):**
+  17 listed, 21 marked — **both halves of this item in one run.**
+  *Withheld half (two rows, read before the mark; pre-mark diff at
+  09:00:39Z):* mehr_en `7b814c5cce7baaf8` "Regional countries' coop. to
+  strengthen sustainable security" (fetched 07:15Z; same URL as the listed
+  `a3f80f8e204c2255`) and gulf_news `d5005a86b988930e` "Middle East war: 4
+  things UAE residents need to know today" (fetched 07:31Z; read in full —
+  a roundup of Friday's F-16 / Riyadh / mine-drone / Brent 91.63 items,
+  plus AP: UAE and Qatari officials met Vance on Iran, "no new agreement").
+  *Race half (two rows fetched 09:00:52Z — 45 s after the listing, ONE
+  SECOND before the mark; the 09:00 ingest tick collided with the scan;
+  unread count went 19 → 21 between the 09:00:39Z diff and the 09:00:53Z
+  mark):* gulf_news `cb14f92400fc0cb4` "GITEX 2026 … parking" (filler) and
+  gulf_news `a310e564bcdec12b` **"India confirms 33 crew safe after tanker
+  attack near Strait of Hormuz"** — a marker-touching row that was marked
+  read without ever being listed or diffed; caught only by the post-mark
+  `read_at` query and read in full AFTER the mark. Content: India's
+  shipping ministry — Indian-flagged crude tanker MT *Desh Viraat*
+  "targeted by an unknown projectile" on 5 Dec, all 33 crew safe, no damage
+  detail, no attribution; UKMTO (5 Dec update) reclassified a 4 Dec tanker
+  incident near Hormuz as an attack — "unknown projectile" caused an
+  engine-room fire, some crew injured, vessel unnamed, not established as
+  the same hull. Projectile-on-hull class (already reached — JMIC 3 Dec),
+  NOT laid-mine hull text: not alert-class, no alert this scan. **Owed to
+  the Sun 6 Dec brief** (the row is now read, so the brief's inbox will not
+  list it): *Desh Viraat* / UKMTO engine-room-fire incident. This is the
+  first race-half row to touch a scan marker: with the scan timer and the
+  15-minute ingest both firing on :00, the collision is structural, not a
+  coincidence — the fix (mark only the listed ids) covers both halves.
