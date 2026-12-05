@@ -875,3 +875,24 @@ and read the rows the listing did not show before exiting.
   tunnel". Pre-mark diff taken at 05:00:30Z (read by headline before the
   mark); the post-mark `read_at` query returned the same row. Not
   gold-relevant, not alert-class. No alert this scan.
+
+- **Recurrence, scan 2026-12-05 07:00Z (07:00:06Z listing, 07:00:49Z mark):**
+  11 listed, 16 marked. All five extra rows were withheld rows fetched
+  05:01–06:30Z (none arrived between listing and mark; pre-mark diff at
+  07:00:20Z and again at 07:00:48Z, post-mark `read_at` query matched):
+  gulf_news `3ce969fbfbc2878b` "China tunnel fire kills 26 after dozens
+  trapped", gulf_news `dd7f6af1f26d6d9d` "Middle East War: US fighter jet
+  crashes near Iran, Riyadh targeted for third straight night" (the live
+  piece the 03:45Z brief already carried), gulf_news `e4bade3f5f41088b`
+  "Pakistan mine attack: Two Australians among 30 hostages at Reko Diq"
+  and national_business `4309f61c17727084` "Bitcoin nears three-year low
+  as AI encryption fears grow" (both twins of listed rows), and mehr_en
+  `b743b91e3eac8123` "Yet another tanker explodes in east Hormuz as
+  smuggling oil". **The Mehr row is the first withheld row that touched a
+  named scan alert marker** (mine/hull text in Hormuz) and had no listed
+  twin — the listing alone would have closed the delta without it. Read in
+  full before the mark (207 words): an IRGC Navy PR claim, no vessel name,
+  no UKMTO/operator text — joins the held IRGC claims, not alert-class. No
+  alert this scan, but this raises the withheld-row half of this item from
+  housekeeping to a coverage risk: whatever rule withholds rows is
+  dropping marker-class headlines, not only twins and filler.
