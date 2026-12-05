@@ -868,3 +868,10 @@ and read the rows the listing did not show before exiting.
   listed ids); all six read by headline, none changes the brief, none is
   alert-class. The pre-mark diff from the 4 Dec 19:00Z scan was not run —
   the brief's 900 s cap (todo 199) left no slot for it before delivery.
+
+- **Recurrence, scan 2026-12-05 05:00Z (05:00:07Z listing, 05:00:51Z mark):**
+  10 listed, 11 marked. The one extra row was a withheld row fetched
+  04:00:24Z: gulf_news `4a82ee67a44f263f` "China fire kills 26 trapped in
+  tunnel". Pre-mark diff taken at 05:00:30Z (read by headline before the
+  mark); the post-mark `read_at` query returned the same row. Not
+  gold-relevant, not alert-class. No alert this scan.
