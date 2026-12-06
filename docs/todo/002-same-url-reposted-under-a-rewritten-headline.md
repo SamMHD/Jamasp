@@ -126,6 +126,3 @@ FROM (SELECT url, COUNT(*) n FROM flashes
 - PR #12 — tier calibration; demoted driver-free gold price-action recaps to
   tier 3 and retail pricing to tier 1.
 - `ccacaee` — the `mining_weekly` epoch-date fix found in the same investigation.
-
-
-**Recurrence — retro 6 Dec 2026.** `source_errors` holds 471 `treasury_press` rows since 1 Dec 20:00Z, the latest at 6 Dec 16:00:46Z — the feed fails on every ingest tick.
