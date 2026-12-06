@@ -1010,3 +1010,29 @@ and read the rows the listing did not show before exiting.
   not alert-class, nothing changed in the brief. *Race half:* none — both
   rows were fetched seven hours before the listing; the 03:30Z ingest
   landed 0 new items.
+- **Recurrence, scan 2026-12-06 09:00 (09:00:05Z listing, 09:00:15Z mark):**
+  20 listed, 23 marked. *Withheld half (three rows unread in `items` but not
+  in the listing):* two Gulf News rows of one article, "Middle East war: 5
+  things UAE residents need to know today (Nov 6, 2026)" `6405551fdc9f7f3a`
+  (fetched 07:31:31Z, mis-dated headline) and its corrected "(Dec 6, 2026)"
+  re-title `0b406ac466b0fb23` (fetched 08:31:36Z), and a Mehr piece,
+  "Araghchi, Pakistani counterpart discuss region in Doha" `688161184aef1efb`
+  (fetched 08:31:36Z). No pre-mark diff was run, so all three were read
+  AFTER the mark. *New diagnostic — the withheld half is not only
+  re-titles:* the Mehr row is a typo-fix re-title of `1b0ef38a8b06d25a`
+  (read at the 03:36Z brief), a true duplicate; but the Gulf News digest
+  sits in cluster `1c39fe2662d5f444` with EVERY daily "N things UAE
+  residents need to know" digest since 28 Nov (nine rows) — the templated
+  headline clusters each new day's digest onto an already-read cluster, so
+  the daily war roundup carries new content every day and never reaches a
+  listing. Its headline says nothing about that content, so it was
+  extracted (573 words): Riyadh drone interceptions early Sunday, a
+  launch platform destroyed in Sanaa, Farasan pier, the IRGC five-tanker
+  claim, Araghchi–Faisal bin Farhan in Doha, Qatar's PM on mediation
+  "facing serious difficulties", a Houthi warning on Saudi airspace; "No
+  breakthrough or agreement … has been announced". No marker content, not
+  alert-class. Fix candidate: cluster on headline AND publication day (or
+  exempt a cluster whose newest read member is >24h old) so a recurring
+  template is not suppressed as a duplicate. *Race half:* none — all three
+  rows were fetched before the listing (newest row carrying this `read_at`
+  fetched 08:31:36Z); 20 + 3 = 23.
