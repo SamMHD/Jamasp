@@ -78,9 +78,13 @@ events:
       17:00Z scan reads the print post (headline, prices paid, employment) and marks the 2y's sign with gold
       on the CNBC field; no deepdive. Fri 4 Dec NFP is #83 at 14:15Z.
   - date: 2026-12-17
-    time_dubai: "Thu 17 Dec - ECB and BoE decisions (dates UNVERIFIED at primary); BoJ 18-19 Dec"
+    time_dubai: "Thu 17 Dec - ECB decision + press conference (meeting 16-17 Dec) and BoE MPC summary and minutes (dates VERIFIED at primary 6 Dec; times not printed); BoJ 18 Dec (carried)"
     title: Three foreign decisions in three days after the FOMC - the dollar leg's next gate
     why: >
+      VERIFIED 6 Dec (Sun brief, by subagent): the ECB Governing Council calendar lists the monetary-policy meeting
+      Wed 16 - Thu 17 Dec 2026 (day 2 'followed by the press conference'); the BoE upcoming-MPC-dates page lists
+      Thu 17 Dec 2026 'December MPC Summary and minutes' (no Monetary Policy Report). Neither page prints a time -
+      the Sat 12 Dec brief reads the times from the relay previews before booking wakeups.
       Added 1 Dec (deepdive, outage backlog full read). actionforex 27 Nov: 'hawkish ECB minutes reinforce
       expectations of a December rate hike'; 1 Dec: a BoE December hike 'practically nailed on'; BoJ - Tamura
       'soon', Ueda 'not a signal for December'. A foreign-CB leg must state the DXY move it requires (>=0.3 or
