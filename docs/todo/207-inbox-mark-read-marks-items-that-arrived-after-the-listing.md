@@ -1091,3 +1091,16 @@ and read the rows the listing did not show before exiting.
   and had item (2) been a UKMTO text, the scan's one alert marker for
   this class would have been consumed unseen but for the count check.
   18 + 2 = 20.
+- **Recurrence, scan 2026-12-06 19:00 (19:00:06Z listing, 19:00:18Z mark):**
+  15 listed, 18 marked — both halves in one run. *Race half (2):*
+  mining.com "When a test becomes a crisis" (fetched 19:00:15Z, no lede
+  yet) and The National "US stock exchanges move to 23-hour trading"
+  (fetched 19:00:16Z) — the ingest landed in the 12 s between listing
+  and mark. *Withheld half (1):* Mehr "Iran, Norway FMs discuss intl.
+  developments in Doha meeting" (fetched 18:46:35Z, cluster
+  `a8235f54462833c7`, i.e. present at listing time but folded into
+  another cluster and not shown). All three read after the mark from the
+  `items` table; the mining.com piece opened via `extract` — a column on
+  the BLF attack and hostage-taking at Barrick's Reko Diq copper-gold
+  project (development stage, no gold-supply channel). No marker met,
+  not alert-class. 15 + 3 = 18.
