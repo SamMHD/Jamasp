@@ -1036,3 +1036,23 @@ and read the rows the listing did not show before exiting.
   template is not suppressed as a duplicate. *Race half:* none — all three
   rows were fetched before the listing (newest row carrying this `read_at`
   fetched 08:31:36Z); 20 + 3 = 23.
+- **Recurrence, scan 2026-12-06 13:00 (13:00:06Z listing, 13:00:15Z mark):**
+  17 listed, 19 marked. *Withheld half (two rows unread in `items` but not
+  in the listing):* a National re-title, "The 15 job roles expected to
+  incur the biggest losses by 2032" `6e703a35c34cfac4` (fetched 11:30:35Z;
+  a one-word re-title of `98be5ce18c6f1a59`, read at the 11:00Z scan — a
+  true duplicate), and a Mehr piece, "Iran, Qatar FMs discuss ties, recent
+  developments in Doha" `0f1a69ca6a9da0e2` (fetched 12:30:38Z). *Second
+  instance of the template-cluster diagnostic, and this one is not a
+  digest:* the Mehr row sits in cluster `600337df5696eb23` with Saturday's
+  "Iran, Egypt top diplomats discuss ties, developments in Doha" (read
+  5 Dec 11:00Z) — a DIFFERENT meeting with a different counterpart,
+  suppressed as a duplicate because Mehr's bilateral-meeting headlines
+  share a template. With "a co-confirmed Hormuz text out of Doha" a live
+  alert marker, a Doha-dated Araghchi row is exactly the row a scan should
+  list. Extracted after the mark (five lines): views exchanged on
+  bilateral relations and regional developments, forum boilerplate — no
+  Hormuz, proposal or US text; no marker content, not alert-class. The
+  09:00Z fix candidate (cluster on headline AND publication day) would
+  have listed it. *Race half:* none — newest row carrying this `read_at`
+  fetched 12:30:38Z; 17 + 2 = 19.
