@@ -1056,3 +1056,38 @@ and read the rows the listing did not show before exiting.
   09:00Z fix candidate (cluster on headline AND publication day) would
   have listed it. *Race half:* none — newest row carrying this `read_at`
   fetched 12:30:38Z; 17 + 2 = 19.
+- **Recurrence, scan 2026-12-06 15:00 (15:00:07Z listing, 15:00:43Z mark):**
+  18 listed, 20 marked. *Withheld half:* none — a pre-mark query of
+  `items where read_at is null` at ~15:00:36Z returned the same 18 ids
+  as the listing (newest fetched 14:31:25Z). *Race half (two rows, both
+  `fetched_at` 15:00:43Z — the hourly ingest landed in the ~7 s between
+  that re-check and the mark, same second as the mark's `read_at`):*
+  Gulf News "Expired flavouring found at Muttiah Muralitharan-linked
+  factory in India" `ce210be78505a33c`, and Gulf News "Middle East
+  conflict: 10 key developments for UAE residents this evening
+  (December 6, 2026)" `41955ee423c40b0e`. *First race-half row carrying
+  marker-adjacent content:* the digest (extracted after the mark, ~800
+  words) has two tanker items no standalone row has carried yet —
+  (1) UKMTO: a tanker "struck by an unknown projectile while anchored
+  near the Strait of Hormuz", reported 05:56 UTC Sunday by the CSO, crew
+  safe, no environmental impact (a further count in a reached class; no
+  name, no position); (2) IRNA citing the Iranian Navy: "another tanker
+  caught fire after striking a naval mine in the Strait of Hormuz", a
+  "rogue tanker" in a restricted area east of the strait with AIS off,
+  "not independently verified". The alert marker is UKMTO / operator
+  mine-hull text; this is an Iranian-navy claim in a template gcaptain's
+  `?s=mine` index shows used since 14 Nov, and gcaptain's front page and
+  Maritime Executive's carried no Sunday UKMTO mine text at 15:01Z — so
+  no marker met, not alert-class. Also in the digest: Khatibzadeh (Doha
+  Forum) — no US response yet, the proposal "remained on the table" (no
+  co-confirmed text); Fidan — Turkish air-defence assistance to Saudi
+  Arabia; coalition drone interceptions through Sunday incl. toward
+  Riyadh, no damage text; Iran CAA aviation warning over the Gulf of
+  Oman / northern Arabian Sea to 10 Jan 2027; Ratcliffe — the IRGC
+  "calling the shots". The Mon 7 Dec brief's time-late check should pick
+  up (1) and (2) from gcaptain, since this row is now read. *What this
+  instance shows:* the pre-mark re-check workaround narrows the window
+  but cannot close it — only a bounded mark (option 1 or 2 above) does;
+  and had item (2) been a UKMTO text, the scan's one alert marker for
+  this class would have been consumed unseen but for the count check.
+  18 + 2 = 20.
