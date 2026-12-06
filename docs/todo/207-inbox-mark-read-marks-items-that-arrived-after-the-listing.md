@@ -995,3 +995,18 @@ and read the rows the listing did not show before exiting.
   `read_at` was fetched 18:46:04Z (the top-of-hour ingest had not landed by
   the mark). Nothing owed to the Sun brief from this scan beyond the
   stance's existing list.
+- **Recurrence, brief 2026-12-06 (03:30:22Z listing, 03:36:32Z mark):**
+  23 listed, 25 marked. *Withheld half (two rows unread in `items` but not
+  in the listing):* a Northern Miner piece, "Attack on Barrick's Pakistan
+  site leaves at least 8 dead" `ffeac09c7fac4dbb` (fetched 20:17:04Z Sat),
+  and a Gulf News piece, "Manchester United beat Coventry 3-1 after fan
+  protests delay Premier League kick-off" `95f04f40578e1d89` (fetched
+  20:17:04Z Sat). This run's pre-mark check re-ran `jamasp inbox` (23 = 23)
+  rather than diffing `read_at is null`, so the two rows were read by
+  headline AFTER the mark, not before — the listing-level recount cannot
+  see withheld rows; the diff against `items` is the check that does. A
+  mine-site attack (Reko Diq, already carried by the mining.com and Gulf
+  News rows the Sat scans read) and a football result: no marker content,
+  not alert-class, nothing changed in the brief. *Race half:* none — both
+  rows were fetched seven hours before the listing; the 03:30Z ingest
+  landed 0 new items.
