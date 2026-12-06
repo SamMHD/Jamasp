@@ -109,3 +109,6 @@ second: 22 Oct 06:36:14Z and 24 Oct 06:40:09Z (`result: success`,
 timing says a deploy or a `systemctl restart` of both services; the desk
 received four alerts for two deliberate restarts. authd now 10/10 lifetime
 on this shape; the bot 3/3.
+
+
+**Recurrence — retro 6 Dec 2026.** Two more paired alerts reached the desk chat: authd + bot at 2 Dec 06:11:52Z (notify_log 611, 612) and at 5 Dec 06:34:53Z (619, 620), each reading `result: success`, `state: active/running` — both units restarted in the same second, the deliberate-restart shape again. Four alerts for two restarts; authd now 12/12 lifetime on this shape, the bot 5/5 (carried count from this file + 2). All three services `active` at 6 Dec 16:03Z.

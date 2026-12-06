@@ -52,3 +52,6 @@ to be quoted against annual mine supply; route silver-only and
 miner-equity items to `other` or score them 0. Then re-fit and check the
 flag. Related: todo-190 (the pooled, unwindowed fit), todo-004 (theme
 vocabularies).
+
+
+**Recurrence — retro 6 Dec 2026.** The theme fit still carries `negative:supply_mining`. β path from `weight_fits`: −0.0294 (29–30 Nov, se 0.0141, 2.1σ) → −0.0242 (1 Dec) → −0.0198 (2 Dec) → −0.0226 (3 Dec) → −0.0253 (4–5 Dec, se 0.0143, 1.77σ), 490 observations. Under 2σ since 1 Dec but the sign has not moved; multiplier on the 0.25 floor. Rubric unchanged, so nothing to re-test yet.
