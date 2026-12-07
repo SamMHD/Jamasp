@@ -1129,3 +1129,12 @@ and read the rows the listing did not show before exiting.
   commentary), investing_commodities farm bill, Gulf News, The National
   "Is the US Federal Reserve behind the curve?", actionforex EUR/USD.
   No marker met, not alert-class. 17 + 9 = 26.
+
+- **Recurrence, scan 2026-12-07 07:00 (07:00:06Z listing, 07:00:17Z mark):**
+  34 listed, 35 marked — no race row this time. The one extra row was
+  fetched 05:31:56Z, ninety minutes before the listing, and not shown:
+  investing_commodities "Oil prices rise after two-day decline as Gulf
+  tensions persist" (cluster `82ae48ce8b702666`, a different cluster from
+  the listed "Oil rises over $1 a barrel on supply concerns, tanker
+  attacks" fetched in the same second) — cluster-folded, as on 6 Dec and
+  in the brief. Not alert-class, no marker met. 34 + 1 = 35.
