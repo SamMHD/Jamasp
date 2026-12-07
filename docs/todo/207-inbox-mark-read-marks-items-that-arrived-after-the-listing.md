@@ -1183,3 +1183,21 @@ and read the rows the listing did not show before exiting.
   cluster `9748144b4d6d6661`); and mining_com "Op-Ed: When a test becomes
   a crisis" (fetched 12:45:37Z, cluster `59f3c43efdba5298`). Not
   alert-class, no marker met. 88 + 12 = 100.
+
+- **Recurrence, scan 2026-12-07 15:00 (15:00:07Z listing, 15:01:01Z mark):**
+  187 listed, 191 marked — no race row (latest fetch 14:46:58Z). All four
+  extra rows were fetched before the listing and not shown:
+  investing_commodities "Oil rises as tanker attacks add to supply
+  concerns" (fetched 13:15:58Z, cluster `36f59bf6154be197` — the fourth
+  re-headlined update of the 07:00Z oil row; the percentage has now
+  dropped out of the headline altogether, and no listed row carried the
+  oil move); marketwatch_top "Tesla's stock slides as SpaceX merger talks
+  are called off…" (fetched 14:00:35Z, cluster `6de632a06121c59f`);
+  boe_news "FCA and Bank of England set out path to transform UK
+  wholesale markets through tokenisation" (fetched 13:45:40Z, cluster
+  `72240b377635b7a8`); and gulf_news "First look inside Dubai Metro's
+  Blue Line trains…" (fetched 14:16:56Z, cluster `b69237b80d139c84` — a
+  case-variant re-post of the listed 13:45:38Z row). 142 of the 187
+  listed were the national_business 2012 archive page (todo 209). Not
+  alert-class; gold 3787.8 sat inside every gold marker, the Brent level
+  was not read this scan. 187 + 4 = 191.
