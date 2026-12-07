@@ -1112,3 +1112,20 @@ and read the rows the listing did not show before exiting.
   met); the other four were not fetched after the listing, i.e. present
   at listing time and not shown (cluster-folded, as on 6 Dec). 83 + 1 + 4
   = 88.
+
+- **Recurrence, scan 2026-12-07 05:00 (05:00:07Z listing, 05:02:31Z mark):**
+  17 listed, 26 marked — all nine are race rows, fetched 05:00:25–27Z,
+  eighteen seconds after the listing. The gap was wider than usual
+  (2 min 24 s) because the scan repaired prediction scores before the mark
+  (todo 215). Two rows sat on scan markers and were read via `extract`
+  after the mark: Mehr "Explosion hits oil tanker escorted by US in Strait
+  of Hormuz" — the IRGC Navy PR's version of the Army's Sunday mine claim
+  ("escorted by U.S. fighter jets", "struck a naval mine in the eastern
+  Strait of Hormuz", no vessel name, no UKMTO or operator text; claim
+  held) — and Mehr "Iran ready to reopen Strait of Hormuz if US meets
+  demands" (Araghchi to Al Araby: US implements seven demands on day one,
+  Iran reopens on day two; "the ball is in America's court" — one-sided,
+  no US half). The other seven: Mehr ×3 (11th MQM-170 claim, two
+  commentary), investing_commodities farm bill, Gulf News, The National
+  "Is the US Federal Reserve behind the curve?", actionforex EUR/USD.
+  No marker met, not alert-class. 17 + 9 = 26.
