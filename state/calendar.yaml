@@ -2670,3 +2670,14 @@ events:
       15:00Z scan: UMich inflation expectations, any Waller relay line, the Nasdaq open vs gold on the CNBC field (margin
       setter day two or the unwind line). Deepdive 18:15Z: Cook's text + Trump's on-record sentences read by extract,
       the lines (a')/(b') on any dated figure, new-class check with the tape clause. 21:59Z GC row scores 70d52712.
+  - date: 2026-12-11
+    time_dubai: "Fri 11 Dec - Barkin 18:40 and Goolsbee 18:40 (14:40Z); Waller 23:00 (19:00Z); Cook 23:15 (19:15Z) - fxempire week-ahead, UTC, single source; venues unverified"
+    title: First Fed speakers after the FOMC blackout - scan markers only until a venue is read (rule 16)
+    why: >
+      Added 7 Dec by the Mon brief. The first Fed voices after the 9 Dec decision and the 10 Dec CPI; Waller is the
+      named 50bp advocate. The Board index carries no 11 Dec entry yet; the events feed lists Waller only.
+    action: >
+      Thu 10 / Fri 11 Dec briefs probe federalreserve.gov /newsevents/speech/waller20261211a.htm and cook20261211a.htm
+      and the regional pages for venue and title; a policy venue gets a deepdive at speaking time +60, otherwise the
+      15:00Z and 19:00Z scans mark the relay lines. Waller and Cook land at or after the last scan slot (todo-189) -
+      the Sat 12 Dec brief reads them.
