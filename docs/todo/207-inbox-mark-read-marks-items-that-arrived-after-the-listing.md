@@ -1201,3 +1201,26 @@ and read the rows the listing did not show before exiting.
   listed were the national_business 2012 archive page (todo 209). Not
   alert-class; gold 3787.8 sat inside every gold marker, the Brent level
   was not read this scan. 187 + 4 = 191.
+
+- **Recurrence, scan 2026-12-07 17:00 (17:00:10Z listing, 17:00:24Z mark):**
+  32 listed, 36 marked — no race row (all four extras were fetched
+  15:16Z–16:46Z, before the listing). Two were disclosed by the listing's
+  `also` field: fxempire_forecasts "The Dollar Finally Turns Lower, but
+  Gold Lags" (fetched 15:47:10Z, cluster `41acc1fba9044371`) and the
+  gulf_news re-post of "Dubai Police seize 24kg of drugs…" (fetched
+  16:46:13Z, cluster `ec8ee5e44a12c6d2`). Two were hidden behind READ
+  siblings: a third gulf_news copy of "First look inside Dubai Metro's
+  Blue Line trains…" (fetched 15:16:04Z, cluster `b69237b80d139c84`), and
+  gulf_news "Middle East conflict: 10 key developments for UAE residents
+  today, December 7, 2026" (fetched 15:46:04Z, cluster
+  `cd1b4994f888cb12` — folded behind the 5 Dec and 6 Dec evening digests,
+  so the title template clusters three different days' digests and each
+  new day's digest is invisible to the scan). The digest is the one place
+  a Saudi interception / damage text is summarised, so it was extracted
+  by hand: Al Malki interception of a drone toward western Saudi Arabia
+  (no damage text), a Houthi claim of nine killed in Saudi strikes,
+  Eslami "no permission regarding nuclear negotiations", Eisenkot's party
+  backing a joint US–Israeli operation in Iran — none alert-class.
+  Markers at 17:01Z: gold Feb'27 3784.4 (low 3774.5), Brent 90.69
+  (−1.03%, day high 93.50), Composite 23,819.70 (−1.52%, in progress).
+  32 + 4 = 36.
