@@ -1104,3 +1104,11 @@ and read the rows the listing did not show before exiting.
   the BLF attack and hostage-taking at Barrick's Reko Diq copper-gold
   project (development stage, no gold-supply channel). No marker met,
   not alert-class. 15 + 3 = 18.
+
+- **Recurrence, brief 2026-12-07 03:30Z:** 83 listed, 88 marked. One race
+  row fetched 03:30:31Z, eleven seconds after the listing
+  (investing_commodities: "US lawmakers agree on farm bill text, urge
+  legislation to be advanced by year-end" — not alert-class, no marker
+  met); the other four were not fetched after the listing, i.e. present
+  at listing time and not shown (cluster-folded, as on 6 Dec). 83 + 1 + 4
+  = 88.

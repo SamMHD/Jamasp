@@ -77,3 +77,11 @@ per brief). Both are still read whole by every brief.
 ## Update 2026-11-08 (retro)
 
 `state/watchlist.yaml` 194.1 KB and `state/calendar.yaml` 168.7 KB (171.4 / 161.6 on 1 Nov). +23 KB and +7 KB in a week with seven briefs. Still read whole by every brief.
+
+- **Recurrence, brief 2026-12-07:** `state/watchlist.yaml` 256,840 bytes,
+  `state/calendar.yaml` 189,723 bytes. Loading both at step 1 overflowed
+  the tool output (447 KB), so neither was read this run, and the Monday
+  watchlist prune (entries stale 4+ weeks) was skipped and said so in the
+  report and the stance's delta owed. The prune cannot be done inside the
+  brief's 900 s cap at this size; it needs a CLI pass (`jamasp watchlist
+  prune --older-than 28d`, say) or a dedicated dev session.
