@@ -1138,3 +1138,16 @@ and read the rows the listing did not show before exiting.
   the listed "Oil rises over $1 a barrel on supply concerns, tanker
   attacks" fetched in the same second) — cluster-folded, as on 6 Dec and
   in the brief. Not alert-class, no marker met. 34 + 1 = 35.
+
+- **Recurrence, scan 2026-12-07 09:00 (09:00:07Z listing, 09:00:21Z mark):**
+  54 listed, 57 marked — no race row. All three extra rows were fetched
+  before the listing and not shown: maritime_executive "U.S. Forces
+  Disable Iran-Linked LPG Carrier in Gulf of Oman" (fetched 07:00:33Z,
+  cluster `e5832dbf63a7696d` — the M/T Fogas disabling, on record in the
+  stance since the brief), mehr_en "18th National Regional Music Festival
+  wraps up in Kerman" (fetched 07:00:33Z, cluster `4852892c165b3768`),
+  and national_business "EGA's Al Taweelah alumina refinery ramps-up to
+  full production" (fetched 08:31:22Z, cluster `c1e87c1687da046d` — the
+  listed Gulf News row carried it as `also`). Cluster-folded; the first
+  two have no listed sibling in this delta. Not alert-class, no marker
+  met. 54 + 3 = 57.
