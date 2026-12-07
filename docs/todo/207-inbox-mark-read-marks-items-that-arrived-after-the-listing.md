@@ -1224,3 +1224,21 @@ and read the rows the listing did not show before exiting.
   Markers at 17:01Z: gold Feb'27 3784.4 (low 3774.5), Brent 90.69
   (−1.03%, day high 93.50), Composite 23,819.70 (−1.52%, in progress).
   32 + 4 = 36.
+- **Recurrence, scan 2026-12-07 19:00 (19:00:06Z listing, 19:00:37Z mark):**
+  35 listed, 37 marked — no race row (both extras were fetched before the
+  listing). One was disclosed by the listing's `also` field: the mining_com
+  re-headline "Barrick's $8 billion gold dream faces a $136 million final
+  chapter" (fetched 18:16:03Z, cluster `aed17e148db6f2e5`). One was hidden
+  behind a READ sibling: northern_miner "Opinion: Lobito's promise starts
+  with land rights" (fetched 17:15:43Z, cluster `4a03b660c8630b60`).
+  Neither alert-class. Read by hand against the scan's alert list: gcaptain
+  "Six Tankers Attacked in Four Days" carries a Monday UKMTO text — a
+  tanker "struck by an unknown projectile" in the Strait of Hormuz, crew
+  safe, no damage or pollution — a projectile, not a mine-hull text; JMIC
+  raised the Gulf of Oman to SUBSTANTIAL on Sunday and names the
+  Indian-flagged Desh Viraat as the hull struck off Fujairah on Saturday.
+  Mehr: the Iranian Army Navy's Monday-afternoon statement repeats a
+  mine-strike-and-fire claim east of the strait (no name, no UKMTO) —
+  still a claim. Markers at 19:01Z: gold Feb'27 3787.1 (low 3771.6),
+  Brent 90.49 (−1.24%, day high 93.50), Composite 23,763.47 (−1.75%, low
+  23,720.30 vs the 23,703.0 line, in progress). 35 + 2 = 37.
