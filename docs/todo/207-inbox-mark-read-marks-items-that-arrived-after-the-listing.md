@@ -1166,3 +1166,20 @@ and read the rows the listing did not show before exiting.
   delta's only carrier of the Brent marker (+2% = 93.46, settle-based,
   marker-only per the stance) — not alert-class, but it shows the fold
   hiding a headline whose number changed. 41 + 4 = 45.
+
+- **Recurrence, scan 2026-12-07 13:00 (13:00:10Z listing, 13:00:44Z mark):**
+  88 listed, 100 marked — no race row. All twelve extra rows were fetched
+  before the listing and not shown: investing_commodities "Oil rises 1%
+  as tanker attacks add to supply concerns" (fetched 11:15:02Z, cluster
+  `36f59bf6154be197` — the third re-headlined update of the 07:00Z oil
+  row folded behind a read sibling; the number moved from "almost 2%"
+  back to "1%", i.e. Brent off the +2% marker, and no listed row carried
+  it); nine actionforex daily-outlook rows (EUR/USD, USD/JPY, GBP/USD,
+  USD/CHF, USD/CAD, GBP/JPY, EUR/JPY, EUR/GBP, EUR/AUD — all fetched
+  11:45:53Z, one cluster `3c67d28c33cfcf68`, folded behind the listed
+  "EUR/CHF Daily Outlook" row, so distinct pairs share a cluster on the
+  title template); national_business "UAE Investment Minister expects
+  growth in FDI for 2026 despite 'correction'" (fetched 11:45:52Z,
+  cluster `9748144b4d6d6661`); and mining_com "Op-Ed: When a test becomes
+  a crisis" (fetched 12:45:37Z, cluster `59f3c43efdba5298`). Not
+  alert-class, no marker met. 88 + 12 = 100.
