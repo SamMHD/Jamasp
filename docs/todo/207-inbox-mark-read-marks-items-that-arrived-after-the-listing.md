@@ -1151,3 +1151,18 @@ and read the rows the listing did not show before exiting.
   listed Gulf News row carried it as `also`). Cluster-folded; the first
   two have no listed sibling in this delta. Not alert-class, no marker
   met. 54 + 3 = 57.
+
+- **Recurrence, scan 2026-12-07 11:00 (11:00:07Z listing, 11:00:19Z mark):**
+  41 listed, 45 marked — no race row. All four extra rows were fetched
+  before the listing and not shown, two clusters with two rows each and
+  no listed sibling in this delta: investing_commodities "Oil rises as
+  much as $1.50 a barrel on supply concerns, tanker attacks" (fetched
+  09:00:28Z) and "Oil rises almost 2% on supply concerns, tanker attacks"
+  (fetched 09:46:02Z), both cluster `36f59bf6154be197` — the cluster of
+  the "over $1 a barrel" row listed at 07:00Z, so a re-headlined update
+  is folded behind a sibling that is already read; and national_business
+  "Matt Damon: solving global water crisis…" twice (fetched 09:00:30Z and
+  10:01:26Z, cluster `c25f7627cedc412a`). The "almost 2%" row was this
+  delta's only carrier of the Brent marker (+2% = 93.46, settle-based,
+  marker-only per the stance) — not alert-class, but it shows the fold
+  hiding a headline whose number changed. 41 + 4 = 45.
