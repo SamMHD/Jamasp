@@ -1269,3 +1269,16 @@ and read the rows the listing did not show before exiting.
   "US removes Iran-linked tankers from sanctions list" (the OFAC delisting
   the stance already carries as housekeeping). None alert-class.
   96 + 9 = 105. (62 of the 96 listed were todo-209 archive rows.)
+- **Recurrence, scan 2026-12-08 11:00 (11:00:06Z listing, 11:01:07Z mark;
+  no relist):** 78 listed, 89 marked — TEN race rows (fetched
+  11:00:59Z–11:01:03Z, the ingest pass that ran between listing and mark)
+  plus one cluster-folded row (national_business "UAE–US AI Campus: Two
+  completed buildings to generate 200 megawatts", fetched 09:01:23Z).
+  Race rows, read by headline from `items` after the mark:
+  investing_commodities "Oil prices steady as surplus concern outweighs
+  Hormuz shipping risk", gulf_news ×2 (lifestyle; AI decree-law),
+  saxo_research "Broadcom and the next big test for the AI boom",
+  actionforex ×5 (four EUR-cross outlooks, "Crypto Market Stabilises at a
+  Low Level"), bis_press "Basel Committee … Liquidity Risk Management".
+  None alert-class. 78 + 10 + 1 = 89. (39 of the 78 listed were todo-209
+  archive rows.)
