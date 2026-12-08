@@ -1259,3 +1259,13 @@ and read the rows the listing did not show before exiting.
   ahead of the listing; a cluster-folded row): national_business
   "Gramercy gets approval for Abu Dhabi office" (published 7 Dec 14:32Z).
   Noise, not alert-class. 24 + 1 = 25.
+- **Recurrence, scan 2026-12-08 09:00 (09:00:08Z listing, relist 09:01:03Z
+  identical, 09:01:05Z mark):** 96 listed, 105 marked — no race row (the
+  nine extras were fetched 07:01:23Z–08:30:38Z, all ahead of the listing;
+  cluster-folded rows): fxempire "US Dollar Price Forecast: DXY Holds
+  104.56 Before the Fed", gold_eagle ×4 (commentary), forexlive "FX option
+  expiries for 8 December 10am New York cut" and "What are the main events
+  for today?", actionforex "Sunrise Market Commentary", national_business
+  "US removes Iran-linked tankers from sanctions list" (the OFAC delisting
+  the stance already carries as housekeeping). None alert-class.
+  96 + 9 = 105. (62 of the 96 listed were todo-209 archive rows.)
