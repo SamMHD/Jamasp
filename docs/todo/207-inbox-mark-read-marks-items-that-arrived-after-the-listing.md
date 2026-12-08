@@ -1242,3 +1242,15 @@ and read the rows the listing did not show before exiting.
   still a claim. Markers at 19:01Z: gold Feb'27 3787.1 (low 3771.6),
   Brent 90.49 (−1.24%, day high 93.50), Composite 23,763.47 (−1.75%, low
   23,720.30 vs the 23,703.0 line, in progress). 35 + 2 = 37.
+- **Recurrence, brief 2026-12-08 (03:30:34Z listing, 03:36:30Z mark):**
+  108 listed, 122 marked — no race row (all fourteen extras were fetched
+  at or before 03:30:11Z, ahead of the listing; cluster-folded rows).
+  Eleven are noise or re-headlines (mining_com ×3, marketwatch ×2,
+  national ×2, investing.com oil ×2 — "Oil settles down almost 2% on mixed
+  supply outlook" — actionforex "Eco Data 12/8/26", Gulf News weather).
+  Three the brief would have wanted in the listing: forexlive "PBOC sets
+  USD/ CNY central rate at 6.7062 (vs. estimate at 6.6635)" and its
+  estimate post (the second day of a ~400-pip miss, carried into the
+  stance's owed list only because this check surfaced it), and
+  investing.com "Gold prices mixed as investors weigh Fed outlook ahead of
+  policy meeting". None alert-class. 108 + 14 = 122.
