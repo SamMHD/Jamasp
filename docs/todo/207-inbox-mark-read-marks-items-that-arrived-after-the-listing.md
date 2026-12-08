@@ -1338,3 +1338,24 @@ and read the rows the listing did not show before exiting.
   on Saudi gas station", gulf_news (Abu Dhabi Culture Summit rewrite),
   actionforex "Sunset Market Commentary". None alert-class. 40 + 6 + 5 = 51.
   (1 of the 40 listed was a todo-209 archive row.)
+- **Recurrence, scan 2026-12-08 19:00 (19:00:08Z listing, 19:01:3xZ DB
+  relist, 19:01:35Z mark):** 27 listed, 38 marked — SIX race rows (fetched
+  19:01:18Z–19:01:21Z, the ingest pass that started after the listing) plus
+  five cluster-folded rows (fetched 17:30:05Z–18:30:14Z, ahead of the
+  listing). The unlisted rows were read from `items` (`read_at is null`,
+  ids not in the listing) BEFORE the mark. Race rows: marketwatch_top "DOJ
+  charges 3 people with smuggling Nvidia chips into China…", mining_com
+  "Chile tightens oversight of Anglo American's Los Bronces mine",
+  gulf_news ×3 (NAIA recruitment intercept; Children's & Family Emmys; a
+  second row of the listed Guggenheim Abu Dhabi headline),
+  fxempire_forecasts "Natural Gas, WTI Oil, Brent Oil Forecasts – Oil
+  Rebounds Amid Tanker Attacks In The Middle East". Cluster-folded:
+  marketwatch_top (the 401(k) headline rewrite, shown as `also`), and four
+  folded into clusters whose heads earlier scans had already read, so the
+  listing showed nothing for them — national_business "Scott Bessent says
+  Iran economic collapse is in 'acceleration phase'", mining_com (the
+  Canada / EU critical-minerals rewrite), maritime_executive "Q-Max LNG
+  Carrier Burns in Strait of Hormuz" (published 02:29Z, fetched 18:15:36Z,
+  the Umm Slal cluster), fxempire_forecasts "Gold (XAUUSD), Silver,
+  Platinum Forecasts – Gold Pulls Back As Traders Prepare For Fed
+  Decision". None alert-class. 27 + 6 + 5 = 38.
