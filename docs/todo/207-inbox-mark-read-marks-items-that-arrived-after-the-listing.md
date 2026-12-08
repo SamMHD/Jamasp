@@ -1296,3 +1296,25 @@ and read the rows the listing did not show before exiting.
   row, todo 002), marketwatch_top and gulf_news one each (headline
   rewrites of listed rows). None alert-class. 107 + 30 + 10 = 147.
   (67 of the 107 listed were todo-209 archive rows.)
+- **Recurrence, scan 2026-12-08 15:00 (15:00:07Z listing, 15:00:45Z
+  relist, 15:01:02Z mark):** 56 listed, 70 marked — TEN race rows (fetched
+  15:00:09Z–15:00:10Z; this time the ingest pass was mid-flight when the
+  listing ran — rows it fetched at 15:00:03Z–15:00:07Z made the listing,
+  the rest did not) plus four cluster-folded rows (fetched
+  13:16:49Z–14:31:01Z, ahead of the listing). This run relisted and read
+  the unlisted rows from `items` BEFORE the mark rather than after. Race
+  rows: gulf_news ×7 (Gitex AI agents, DHA single health record, the F1
+  title sponsor, a humanoid-robotics ETF on ADX, a Bollywood interview,
+  "EtihadWE secures $400m financing for Fujairah desalination plant", the
+  Abu Dhabi Culture Summit), national_business "Abu Dhabi unveils Tamm
+  5.0…", actionforex "US: Small Business Confidence Falls to Two-Year Low
+  in November", fxempire_forecasts "Oil Price Forecast: WTI and Brent Stay
+  Range-Bound Ahead of EIA Data". Cluster-folded: marketwatch_top
+  (tax-loss harvesting), northern_miner ×2 (Africa / S. America
+  forecasts), gulf_news "Youth leaders tackle water challenges at UN
+  Conference in Abu Dhabi". None alert-class. 56 + 10 + 4 = 70. The relist
+  showed 62, not 64: two rows listed at 15:00:07Z (mining_weekly's Glencore
+  twin, investing_commodities "Oil prices edge higher…") had been folded
+  into clusters by 15:00:45Z, and two of the race rows were folded on
+  arrival — the listing is not stable across a concurrent ingest. (2 of
+  the 56 listed were todo-209 archive rows.)
