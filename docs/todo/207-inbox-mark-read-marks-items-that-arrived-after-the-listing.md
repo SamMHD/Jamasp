@@ -1282,3 +1282,17 @@ and read the rows the listing did not show before exiting.
   Low Level"), bis_press "Basel Committee … Liquidity Risk Management".
   None alert-class. 78 + 10 + 1 = 89. (39 of the 78 listed were todo-209
   archive rows.)
+- **Recurrence, scan 2026-12-08 13:00 (13:00:06Z listing, 13:01:44Z mark;
+  no relist):** 107 listed, 147 marked — THIRTY race rows (fetched
+  13:00:59Z–13:01:01Z, the ingest pass that ran between listing and mark)
+  plus ten cluster-folded rows (fetched 11:31:42Z–12:31:47Z, ahead of the
+  listing). Race rows, read by headline from `items` after the mark: 26
+  todo-209 archive rows (national_business, dated 6–10 Feb 2012),
+  marketwatch_top "Tech stocks are a 'screaming buy' right now…",
+  gulf_news ×3 (UN Water Conference, a hotel promo, a September-dated
+  ASUS advertorial). Cluster-folded: actionforex ×7 (daily FX outlooks),
+  investing_commodities "Oil prices rise as Hormuz shipping risk outweighs
+  surplus concern" (the rewritten-headline twin of the 10:36Z "steady"
+  row, todo 002), marketwatch_top and gulf_news one each (headline
+  rewrites of listed rows). None alert-class. 107 + 30 + 10 = 147.
+  (67 of the 107 listed were todo-209 archive rows.)
