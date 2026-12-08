@@ -1254,3 +1254,8 @@ and read the rows the listing did not show before exiting.
   stance's owed list only because this check surfaced it), and
   investing.com "Gold prices mixed as investors weigh Fed outlook ahead of
   policy meeting". None alert-class. 108 + 14 = 122.
+- **Recurrence, scan 2026-12-08 05:00 (05:00:07Z listing, 05:00:18Z mark):**
+  24 listed, 25 marked — no race row (the extra was fetched 04:00:27Z,
+  ahead of the listing; a cluster-folded row): national_business
+  "Gramercy gets approval for Abu Dhabi office" (published 7 Dec 14:32Z).
+  Noise, not alert-class. 24 + 1 = 25.
