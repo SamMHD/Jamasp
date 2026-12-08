@@ -1318,3 +1318,23 @@ and read the rows the listing did not show before exiting.
   into clusters by 15:00:45Z, and two of the race rows were folded on
   arrival — the listing is not stable across a concurrent ingest. (2 of
   the 56 listed were todo-209 archive rows.)
+- **Recurrence, scan 2026-12-08 17:00 (17:00:06Z listing, 17:01:19Z DB
+  relist, 17:01:34Z mark):** 40 listed, 51 marked — SIX race rows (fetched
+  17:00:42Z–17:00:43Z, the ingest pass that started after the listing) plus
+  five cluster-folded rows (fetched 15:30:58Z–16:00:46Z, ahead of the
+  listing). The unlisted rows were read from `items` (`read_at is null`,
+  ids not in the listing) BEFORE the mark. Race rows: gulf_news ×3 (Salik's
+  expansion; the live blog "Middle East conflict: US unveils new sanctions
+  on Iran; Houthis attack Saudi gas station", published 03:05Z; "Four
+  injured in Houthi drone attack on Saudi gas station; UAE condemns
+  strike", published 11:55Z and folded on arrival into the Khamis Mushait
+  cluster the 13:00 scan read), mining_com "Canada takes centre stage in
+  EU's critical minerals list", national_business "ADX depository joins
+  Euroclear…", fxempire_forecasts "Silver Price Forecast: Rebound Stalls as
+  Dollar Holds Firm". Cluster-folded: marketwatch_top and national_business
+  one each (headline rewrites of listed rows, shown as `also`), and three
+  folded into clusters whose heads earlier scans had already read, so the
+  listing showed nothing for them — gulf_news "UAE condemns Houthi attack
+  on Saudi gas station", gulf_news (Abu Dhabi Culture Summit rewrite),
+  actionforex "Sunset Market Commentary". None alert-class. 40 + 6 + 5 = 51.
+  (1 of the 40 listed was a todo-209 archive row.)
