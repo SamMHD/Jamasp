@@ -1417,3 +1417,14 @@ and read the rows the listing did not show before exiting.
   and a duplicate sports row, fxempire_forecasts "Gold (XAUUSD) & Silver
   Price Forecast: Gold Holds $3,738 After $1.6bn ETF Outflow". None
   alert-class. 120 + 0 + 13 + 28 = 161.
+
+- **Scan 2026-12-09 11:00Z:** 114 listed / 123 marked. Nine unlisted rows,
+  all cluster-folded (every one in a multi-row cluster); the listing stayed
+  under the 120-line cap, so no rows were cut, and there were no race rows
+  (123 unread in `items` before the mark = 123 marked). 73 of the 114
+  listed were `national_business` rows dated 2012 (todo 209). The unlisted
+  rows were read from `items` (`read_at is null`, ids not in the listing)
+  BEFORE the mark: mehr_en "Iran FM meets Iraqi president in Baghdad", six
+  actionforex cross "Daily Outlook" / "Daily Report" rows, and two
+  national_business rows (Abu Dhabi Finance Week; Gitex / du). None
+  alert-class. 114 + 0 + 9 + 0 = 123.
