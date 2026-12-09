@@ -1389,3 +1389,13 @@ and read the rows the listing did not show before exiting.
   two wraps up major investments and deals with fintech next on agenda",
   investing_commodities "Gold prices rise as investors await Fed decision,
   assess rate outlook". None alert-class. 26 + 0 + 4 = 30.
+- **Recurrence, scan 2026-12-09 07:00 (07:00:06Z listing, 07:00:30Z DB
+  relist, 07:00:52Z mark):** 120 listed (the listing cap; header said 146
+  unread, "+26 more"), 148 marked — NO race rows (the mark beat the 07:00
+  ingest pass), two cluster-folded rows (both fetched 05:16:25Z) and 26
+  rows cut by the cap. All 26 capped rows were `national_business` rows
+  dated 2012 (todo 209), as were 77 of the 120 listed. The unlisted rows
+  were read from `items` (`read_at is null`, ids not in the listing) BEFORE
+  the mark: fxempire_forecasts "Gold and Silver Price Forecast: Fed Guidance
+  Could Revive the Rally", gold_eagle "Gold's CPI-Day Rallies Rarely Lasted
+  This Year". None alert-class. 120 + 0 + 2 + 26 = 148.

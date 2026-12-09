@@ -68,3 +68,16 @@ not push real news out — but it fills every listing up to the cap:
 None needed for the decision — the 37 real rows were read normally and the
 unlisted rows were read by headline from `items` before marking. The archive
 rows were marked read with the rest.
+
+## Recurrences
+
+- **Scan 2026-12-09 07:00Z:** still paging. 103 archive rows in the delta
+  (`published_at` 2012-02-09 → 2012-02-20; fetched 05:16Z 18, 05:46Z 50,
+  06:15Z 29, 06:45Z 6) against 45 rows of today's news; the listing hit the
+  120-line cap and cut 26 rows — all archive this time, but the cap does not
+  know that. Archive rows fetched per day since this item opened: 24 Nov
+  179, 26 Nov 682, 27 Nov 28, 28 Nov 61, 29 Nov 89, 30 Nov 57, 4 Dec 12,
+  7 Dec 171, 8 Dec 267, 9 Dec 103 (to 07:00Z) — 1,649 rows, ranging
+  2011-03 → 2013-09, not walking forward in one direction. Flash status for
+  today's rows not re-checked (`flash_items` has no `status` column under
+  that name).
