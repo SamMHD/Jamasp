@@ -81,3 +81,10 @@ rows were marked read with the rest.
   2011-03 → 2013-09, not walking forward in one direction. Flash status for
   today's rows not re-checked (`flash_items` has no `status` column under
   that name).
+
+- **Scan 2026-12-09 09:00Z:** still paging. 98 archive rows in the delta
+  (`published_at` 2012-02-19 → 2012-03-01; fetched 07:46Z 30, 08:16Z 46,
+  08:45Z 22) against 62 rows of today's news plus one stray gulf_news row
+  dated 2025-10-10 (fetched 07:16Z); the listing hit the 120-line cap and
+  cut 28 rows — all archive again, but the cap does not know that. 9 Dec
+  now 201 archive rows (to 09:00Z); running total 1,747.

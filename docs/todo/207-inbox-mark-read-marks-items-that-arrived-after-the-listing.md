@@ -1399,3 +1399,21 @@ and read the rows the listing did not show before exiting.
   the mark: fxempire_forecasts "Gold and Silver Price Forecast: Fed Guidance
   Could Revive the Rally", gold_eagle "Gold's CPI-Day Rallies Rarely Lasted
   This Year". None alert-class. 120 + 0 + 2 + 26 = 148.
+- **Recurrence, scan 2026-12-09 09:00 (09:00:06Z listing, 09:00:30Z DB
+  relist, 09:00:50Z mark):** 120 listed (the listing cap; header said 148
+  unread, "+28 more"), 161 marked — NO race rows (the mark beat the 09:00
+  ingest pass; newest fetch among the marked rows 08:45:19Z), thirteen
+  cluster-folded rows (fetched 07:16Z ×4, 07:46Z ×3, 08:16Z ×1, 08:45Z ×5,
+  every one in a multi-row cluster) and 28 rows cut by the cap. All 28
+  capped rows were `national_business` rows dated 2012 (todo 209), as were
+  70 of the 120 listed. The unlisted rows were read from `items`
+  (`read_at is null`, ids not in the listing) BEFORE the mark: five
+  actionforex cross "Daily Outlook" rows, forexlive "What are the main
+  events for today?" and "FX option expiries for 9 December", actionforex
+  "Sunrise Market Commentary", investing_commodities "Oil prices little
+  changed amid US crude stocks rise, shipping risks" and "Oil dips as
+  traders weigh tanker attacks against supply glut concerns", gulf_news
+  "Middle East war: 7 things UAE residents need to know today, December 9"
+  and a duplicate sports row, fxempire_forecasts "Gold (XAUUSD) & Silver
+  Price Forecast: Gold Holds $3,738 After $1.6bn ETF Outflow". None
+  alert-class. 120 + 0 + 13 + 28 = 161.
