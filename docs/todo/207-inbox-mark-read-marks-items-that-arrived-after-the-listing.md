@@ -1359,3 +1359,22 @@ and read the rows the listing did not show before exiting.
   the Umm Slal cluster), fxempire_forecasts "Gold (XAUUSD), Silver,
   Platinum Forecasts – Gold Pulls Back As Traders Prepare For Fed
   Decision". None alert-class. 27 + 6 + 5 = 38.
+- **Recurrence, brief 2026-12-09 (03:30:19Z listing, 03:36:4xZ mark):**
+  116 listed, 128 marked — NO race rows this time (the 03:30Z ingest pass
+  returned 0 new items and nothing was fetched after the listing); all
+  twelve are cluster-folded rows fetched 19:31Z Tue – 02:16Z Wed, ahead of
+  the listing, which showed nothing for them. Read from `items` AFTER the
+  mark (ids not in the listing, `read_at >= 03:36Z`) — the reverse of the
+  scans' order, because the count only showed at the mark. Rows:
+  northern_miner ×2 (the New Found Gold sponsored video; "Gold Fields
+  drops $26B bid for Australia's top gold miner" — a rewrite of the listed
+  mining_weekly headline), mining_com ×3 (Copperstone; Glencore / Horne
+  smelter; the Fen rare-earths rewrite), marketwatch_top "4 reasons
+  inflation may have peaked" (rewrite of a listed head), gulf_news "UAE
+  President receives President of Belarus", investing_commodities ×2 ("Oil
+  prices rise as tanker attacks revive Middle East supply concerns"; "Oil
+  steadies as traders weigh tanker attacks against supply glut concerns" —
+  both in one cluster with the listed oil heads), cnbc_economy (the Jensen
+  Huang piece, listed under cnbc_finance), actionforex "Eco Data 12/9/26",
+  forexlive "PBOC is expected to set the USD/CNY reference rate at 6.6698
+  – Reuters estimate". None alert-class. 116 + 0 + 12 = 128.
