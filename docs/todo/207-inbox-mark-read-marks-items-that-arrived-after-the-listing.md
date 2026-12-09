@@ -1439,3 +1439,17 @@ and read the rows the listing did not show before exiting.
   BEFORE the mark: the 98 archive rows, and national_business "Work on new
   Etihad Rail connection between ADGM and DIFC already under way" (the
   duplicate of a listed row). None alert-class. 120 + 98 + 1 + 0 = 219.
+
+- **Scan 2026-12-09 15:00Z:** 90 listed / 97 marked. Seven unlisted rows,
+  all cluster-folded (every one in a multi-row cluster); the listing stayed
+  under the 120-line cap, so no rows were cut, and there were no race rows
+  (97 unread in `items` before the mark = 97 marked; nothing fetched after
+  the 15:00:08Z listing). 36 of the 90 listed were `national_business` rows
+  dated 2012 (todo 209). The unlisted rows were read from `items`
+  (`read_at is null`, ids not in the listing) BEFORE the mark: two
+  marketwatch_top "Microsoft security chief…" duplicates, two
+  national_business rows (Tristan Thompson / Riyadh film; Etihad Rail
+  ADGM–DIFC), investing_commodities "Oil turns higher as traders weigh
+  tanker attacks against supply glut concerns" and "Oil climbs on Hormuz
+  shipping risks", and gulf_news "Middle East war: 8 things UAE residents
+  need to know tonight, December 9". None alert-class. 90 + 0 + 7 + 0 = 97.
