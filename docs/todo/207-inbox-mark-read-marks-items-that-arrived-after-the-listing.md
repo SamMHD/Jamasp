@@ -1453,3 +1453,20 @@ and read the rows the listing did not show before exiting.
   tanker attacks against supply glut concerns" and "Oil climbs on Hormuz
   shipping risks", and gulf_news "Middle East war: 8 things UAE residents
   need to know tonight, December 9". None alert-class. 90 + 0 + 7 + 0 = 97.
+
+- **Scan 2026-12-09 17:00Z:** 41 listed / 50 marked — **the race itself this
+  time.** The 17:00:07Z listing showed 41; the hourly ingest landed at
+  17:00:35–36Z and added six rows (marketwatch_top "These inflation numbers
+  will be key to the Fed's interest-rate hikes in 2027" and "AI agents are
+  now communicating…", mehr_en "Araghchi arrives in capital of Iraqi
+  Kurdistan", forexlive "Atlanta Fed GDPNow falls to 1.6% from 3.1% for the
+  fourth quarter", "Prop trading: Gold pulls back to its 100-bar MA" and a
+  prop-trading explainer). They were caught only because the run re-listed
+  at 17:00:46Z (47) and diffed against `items` before the 17:00:56Z mark;
+  nothing was fetched after the second listing. Three further unlisted rows
+  (investing_commodities "Gold prices rise as investors await Fed decision",
+  mining_weekly "Platinum group metals needed by data centres…", actionforex
+  "Sunset Market Commentary"; all fetched 15:15–15:16Z) — under the cap and
+  not race rows, so cluster-folded by elimination; cluster membership not
+  checked this run. All nine read BEFORE the mark; none alert-class. No
+  archive rows in the delta. 41 + 0 + 3 + 6 = 50.
