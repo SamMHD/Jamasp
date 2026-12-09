@@ -96,3 +96,11 @@ rows were marked read with the rest.
   274 archive rows (to 11:00Z); running total 1,820 by this log's tally
   (`items` holds 1,821 `national_business` rows dated before 2020 — one row
   off, not reconciled).
+
+- **Scan 2026-12-09 13:00Z:** still paging, and faster. 167 archive rows in
+  the delta (`published_at` 2012-03-07 → 2012-03-31; fetched 11:15Z 21,
+  11:45Z 61, 12:15Z 30, 12:45Z 55) against 51 listed rows of today's news;
+  the listing hit the 120-line cap and cut 98 rows — all archive again, but
+  the cap does not know that. 9 Dec now 441 archive rows (to 13:00Z);
+  running total 1,987 by this log's tally (`items` holds 1,988
+  `national_business` rows dated before 2020 — still one row off).

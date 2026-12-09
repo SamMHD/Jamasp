@@ -1428,3 +1428,14 @@ and read the rows the listing did not show before exiting.
   actionforex cross "Daily Outlook" / "Daily Report" rows, and two
   national_business rows (Abu Dhabi Finance Week; Gitex / du). None
   alert-class. 114 + 0 + 9 + 0 = 123.
+
+- **Scan 2026-12-09 13:00Z:** 120 listed / 219 marked. 99 unlisted rows:
+  98 cut by the 120-line listing cap (header: "+98 more unread:
+  {"regional": 98}") and one cluster-folded (cluster of two). No race rows
+  (219 unread in `items` before the mark = 219 marked; nothing fetched
+  after the 13:00:07Z listing). 167 of the delta were `national_business`
+  rows dated 2012 (todo 209) — 69 listed, and all 98 cut rows. The unlisted
+  rows were read from `items` (`read_at is null`, ids not in the listing)
+  BEFORE the mark: the 98 archive rows, and national_business "Work on new
+  Etihad Rail connection between ADGM and DIFC already under way" (the
+  duplicate of a listed row). None alert-class. 120 + 98 + 1 + 0 = 219.
