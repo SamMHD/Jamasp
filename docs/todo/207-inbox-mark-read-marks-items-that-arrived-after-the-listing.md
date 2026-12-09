@@ -1470,3 +1470,25 @@ and read the rows the listing did not show before exiting.
   not race rows, so cluster-folded by elimination; cluster membership not
   checked this run. All nine read BEFORE the mark; none alert-class. No
   archive rows in the delta. 41 + 0 + 3 + 6 = 50.
+
+- **Scan 2026-12-09 19:00Z:** 35 listed / 45 marked — **the race again, on
+  the FOMC slot.** The 19:00:07Z listing showed 35; the hourly ingest landed
+  at ~19:00:35Z and added four rows (marketwatch_top "Bank stocks are
+  flashing a warning about consumers…", investing_commodities "Gold prices
+  tick up slightly amid a flat dollar ahead of expected Fed rate hike",
+  mehr_en "Iranian embassy in London rejects UK allegations" and a Tehran
+  photo set). Caught by a second listing at 19:00:49Z (39) diffed against
+  `items` before the 19:01:12Z mark; the ids unread just before the mark
+  were saved and the marked set matched them exactly (0 marked-unseen). Six
+  further unlisted rows (mining_com "Lundin Gold approves $300M Fruta del
+  Norte expansion" and "US permitting overhaul eases mine financing risks",
+  cnbc_economy "Liesman: Amid renewed pressure, Warsh is set to defy Trump
+  on rates…again", fxempire_forecasts "Nasdaq Climbs on Chip Gains…" and
+  "Gold (XAUUSD)… Gold Gains Ground As Traders Prepare For Fed Decision",
+  maritime_executive "Second Vestas 15MW Wind Turbine Blade Breaks…";
+  fetched 17:16–18:16Z) — cluster membership CHECKED this run: each shares a
+  `cluster_id` with an earlier, already-read sibling, so all six are
+  cluster-folded. All ten read BEFORE the mark; none alert-class. No FOMC
+  decision row had landed by the mark (print 19:00Z), so none was marked
+  unread-unseen — deepdive #87 queries `items` ignoring `read_at`. No
+  archive rows in the delta. 35 + 0 + 6 + 4 = 45.

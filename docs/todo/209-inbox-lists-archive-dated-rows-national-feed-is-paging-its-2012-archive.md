@@ -118,3 +118,11 @@ rows were marked read with the rest.
   checked whether the feed has stopped paging or only paused. 9 Dec stays
   at 477 archive rows; running total 2,023 by this log's tally (`items`
   holds 2,024 — still one row off).
+
+- **Scan 2026-12-09 19:00Z:** no archive rows in the delta — second slot
+  running without any (0 `national_business` rows dated before 2020 fetched
+  since 17:00Z; last archive row still 14:46Z). 45 unread, oldest
+  `published_at` 8 Dec 11:21Z; the listing was 35 then 39 lines, far under
+  the cap. Still not established whether the feed has stopped paging or
+  only paused. 9 Dec stays at 477 archive rows; running total 2,023 by this
+  log's tally (`items` holds 2,024 — still one row off).
