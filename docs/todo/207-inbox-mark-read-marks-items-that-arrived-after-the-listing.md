@@ -1378,3 +1378,14 @@ and read the rows the listing did not show before exiting.
   Huang piece, listed under cnbc_finance), actionforex "Eco Data 12/9/26",
   forexlive "PBOC is expected to set the USD/CNY reference rate at 6.6698
   – Reuters estimate". None alert-class. 116 + 0 + 12 = 128.
+- **Recurrence, scan 2026-12-09 05:00 (05:00:05Z listing, 05:00:43Z DB
+  relist, 05:00:43Z mark):** 26 listed, 30 marked — NO race rows (the mark
+  beat the 05:00 ingest pass) and four cluster-folded rows (fetched
+  03:46:03Z–04:46:01Z, ahead of the listing). The unlisted rows were read
+  from `items` (`read_at is null`, ids not in the listing) BEFORE the mark:
+  gulf_news "UAE weather: Rain, sharp drop in temperatures and winds of up
+  to 60km/h forecast", marketwatch_top "How to stop money anxiety from
+  ruining your holidays", national_business "Abu Dhabi Finance Week: Day
+  two wraps up major investments and deals with fintech next on agenda",
+  investing_commodities "Gold prices rise as investors await Fed decision,
+  assess rate outlook". None alert-class. 26 + 0 + 4 = 30.
