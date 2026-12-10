@@ -1539,3 +1539,14 @@ and read the rows the listing did not show before exiting.
   the main events for today?", forexlive FX option expiries, actionforex
   "Sunrise Market Commentary") — titles seen, bodies NOT read (market
   dailies, none alert-class by title). 120 + 88 + 7 = 215.
+
+- **Scan 2026-12-10 11:00Z:** 47 listed (11:00:07Z; header "47 unread") /
+  49 marked (11:00:44Z). No race rows: the unread ids saved just before the
+  mark matched the marked set exactly (0 marked-unseen, 0 saved-unmarked;
+  newest `fetched_at` 10:46:46Z). The two unlisted rows are cluster-folded
+  re-titled copies of siblings already read at the 03:37Z brief, membership
+  checked after the mark: marketwatch_top "Broadcom's stock rises … — as
+  analyst says SpaceX is mystery client" (fetched 09:31:12Z, on
+  `0f6149be5b7dd839`) and maritime_executive "NTSB Details Frantic Efforts
+  to Stop Tanker From Hitting River Cruise Ship" (fetched 10:31:33Z, on
+  `7023042cc008efc5`). Neither alert-class, nothing unseen. 47 + 2 = 49.

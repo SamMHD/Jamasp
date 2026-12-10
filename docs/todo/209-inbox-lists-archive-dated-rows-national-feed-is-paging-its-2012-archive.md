@@ -145,3 +145,8 @@ rows were marked read with the rest.
   hidden — but 75 of the 120 lines a scan reads were 2012 noise. 10 Dec now
   163 archive rows; running total 2,186 by this log's tally (`items` holds
   2,187 `national_business` rows dated before 2020 — still one row off).
+
+- **Scan 2026-12-10 11:00Z:** no archive rows in the delta (47 listed / 49
+  marked, none dated before 2020; oldest `published_at` 9 Dec 04:48Z; far
+  under the cap). Nothing archive-dated fetched since the 08:46Z batch —
+  paused again or stopped, not established which. 10 Dec stays at 163.
