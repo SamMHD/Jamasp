@@ -130,3 +130,6 @@ rows were marked read with the rest.
 - **Scan 2026-12-10 05:00Z:** no archive rows in the delta (19 unread, all
   gulf_news / actionforex / forexlive, oldest `published_at` 8 Dec 03:00Z;
   the listing was 17 lines, far under the cap).
+
+- **Scan 2026-12-10 07:00Z:** no archive rows in the delta (25 listed, oldest
+  `published_at` 10 Dec 03:30Z; far under the cap).

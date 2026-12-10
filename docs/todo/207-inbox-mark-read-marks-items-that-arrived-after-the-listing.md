@@ -1515,3 +1515,11 @@ and read the rows the listing did not show before exiting.
   alert-class). Daily-edition roundups folding onto the previous day's
   cluster is the same shape as the FOMC rows on 9 Dec. No archive rows in
   the delta. 17 + 2 + 0 = 19.
+
+- **Scan 2026-12-10 07:00Z:** 25 listed (07:00:07Z) / 27 marked
+  (07:00:18Z). No race rows: both unlisted rows were fetched before the
+  listing (05:46:01Z and 06:16:00Z) and are the two re-titled copies of the
+  national_business WEF water-security piece, folded onto the listed row
+  `7749aeec46caac87` (its `also` field showed them; same URL, same
+  `published_at`, membership checked after the mark). No gold relevance,
+  nothing unseen. No archive rows in the delta. 25 + 2 + 0 = 27.
