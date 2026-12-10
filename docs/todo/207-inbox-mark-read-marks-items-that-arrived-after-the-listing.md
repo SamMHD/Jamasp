@@ -1550,3 +1550,20 @@ and read the rows the listing did not show before exiting.
   `0f6149be5b7dd839`) and maritime_executive "NTSB Details Frantic Efforts
   to Stop Tanker From Hitting River Cruise Ship" (fetched 10:31:33Z, on
   `7023042cc008efc5`). Neither alert-class, nothing unseen. 47 + 2 = 49.
+
+- **Scan 2026-12-10 13:00Z:** 120 listed (13:00:07Z; header "154 unread",
+  "+34 more unread: {regional: 34}") / 167 marked (13:00:53Z). No race
+  rows: the unread ids saved just before the mark matched the marked set
+  exactly (0 marked-unseen, 0 saved-unmarked; newest `fetched_at`
+  12:30:51Z). The 47 unlisted rows: 34 cut by the listing cap — every one a
+  2012 `national_business` archive row (todo 209), headlines read from the
+  `items` table before the mark — and 13 cluster-folded rows the header
+  does not count, titles read before the mark and membership checked after
+  it: eleven actionforex pair dailies (ten "… Daily Outlook" on the n=40
+  outlook cluster, "AUD/USD Daily Report" on its own n=4 cluster) — NEW
+  daily editions folded onto prior days' clusters, so no member of today's
+  set was listed; titles seen, bodies NOT read (pair technicals, none
+  alert-class by title) — and two gulf_news re-titled copies of siblings
+  already read ("Hafeet Rail passes 60% completion …", sibling read at the
+  11:00Z scan; "Abu Dhabi UN Water Conference: Why safe childbirth …",
+  sibling read at the 03:37Z brief). 120 + 34 + 13 = 167.
