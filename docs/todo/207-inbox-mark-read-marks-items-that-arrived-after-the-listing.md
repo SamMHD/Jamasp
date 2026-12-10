@@ -1580,3 +1580,25 @@ and read the rows the listing did not show before exiting.
   – World Gold Council") and one NEW edition folded onto yesterday's
   cluster (northern_miner "Spotlight: On the cusp in 2027 – Part 2";
   title seen, body NOT read, not alert-class by title). 64 + 4 = 68.
+
+- **Scan 2026-12-10 17:00Z:** 35 listed (17:00:07Z, re-listed 17:01:11Z;
+  header "35 unread" both times) / 45 marked (17:01:30Z). **7 race rows**:
+  the on-the-hour ingest landed at 17:01:12–16Z, one second after the
+  re-listing and 14–18 s before the mark, so all seven were marked without
+  appearing in either listing (38 unread ids saved before the mark; 7
+  marked-unseen, 0 saved-unmarked). Titles read from `items` after the
+  mark, bodies NOT read, none alert-class: investing_commodities "US and
+  Canada made no progress in trade talks since last month, says Carney",
+  fxempire_forecasts "U.S. Dollar Tests Yearly Highs After CPI Report …",
+  mehr_en "Iran, Tajikistan FMs discuss West Asia developments", mining_com
+  "A closer look at Troilus and Hitachi's C$455 million deal", and three
+  gulf_news lifestyle rows (Modi in Prague, Angelina Jolie in Varanasi,
+  Guggenheim first look). The other 3 unlisted rows are cluster-folded
+  copies the header does not count, membership checked after the mark:
+  forexlive jobless claims "193K vs 191K expected. Jobs market is solid."
+  (re-titled copy of a sibling read at the 15:00Z scan), gold_eagle
+  "Gold's Rebound Now Matches 2013's …" (sibling read at the 13:00Z scan)
+  and one NEW edition folded onto a prior cluster (actionforex "Sunset
+  Market Commentary", n=7 sunrise/sunset cluster; title seen, body NOT
+  read). 35 + 7 + 3 = 45. No archive rows in the delta (todo 209: paging
+  paused, last archive row fetched 14:31Z).
