@@ -1567,3 +1567,16 @@ and read the rows the listing did not show before exiting.
   already read ("Hafeet Rail passes 60% completion …", sibling read at the
   11:00Z scan; "Abu Dhabi UN Water Conference: Why safe childbirth …",
   sibling read at the 03:37Z brief). 120 + 34 + 13 = 167.
+
+- **Scan 2026-12-10 15:00Z:** 64 listed (15:00:07Z; header "64 unread",
+  under the cap) / 68 marked (15:00:49Z). No race rows: the unread ids
+  saved just before the mark matched the marked set exactly (0
+  marked-unseen, 0 saved-unmarked; newest `fetched_at` 14:31:18Z). The 4
+  unlisted rows are cluster-folded copies the header does not count,
+  membership checked after the mark: three re-titled copies of siblings
+  read at the 11:00Z scan (marketwatch_top Adobe "… sends the stock
+  lower", marketwatch_top Broadcom "… analysts weigh in on mystery
+  client", mining_weekly "Gold's upside potential outweighs downside risks
+  – World Gold Council") and one NEW edition folded onto yesterday's
+  cluster (northern_miner "Spotlight: On the cusp in 2027 – Part 2";
+  title seen, body NOT read, not alert-class by title). 64 + 4 = 68.

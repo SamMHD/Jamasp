@@ -161,3 +161,15 @@ rows were marked read with the rest.
   were 2012 noise on the scan that sits 30 minutes before CPI. 10 Dec now
   279 archive rows; running total 2,302 by this log's tally (`items` holds
   2,303 `national_business` rows dated before 2020 — still one row off).
+
+- **Scan 2026-12-10 15:00Z:** paging slowed to a trickle. 15 archive rows
+  in the delta (`published_at` 2012-04-29 → 2012-05-01; fetched 13:01Z 13,
+  13:31Z 1, 14:31Z 1) against 49 listed rows of today's news; under the
+  cap, all 15 listed, nothing cut. New observation on the same rows: 7 of
+  the 15 carry a doubled host in `url`
+  (`https://www.thenationalnews.comhttps://www.thenationalnews.com/business/…`)
+  — the feed is now mixing absolute and relative links and the parser
+  prefixes the host onto both; not checked whether earlier archive batches
+  or any current `national_business` row has it. 10 Dec now 294 archive
+  rows; running total 2,317 by this log's tally (`items` holds 2,318
+  `national_business` rows dated before 2020 — still one row off).
