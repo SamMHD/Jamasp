@@ -126,3 +126,7 @@ rows were marked read with the rest.
   the cap. Still not established whether the feed has stopped paging or
   only paused. 9 Dec stays at 477 archive rows; running total 2,023 by this
   log's tally (`items` holds 2,024 — still one row off).
+
+- **Scan 2026-12-10 05:00Z:** no archive rows in the delta (19 unread, all
+  gulf_news / actionforex / forexlive, oldest `published_at` 8 Dec 03:00Z;
+  the listing was 17 lines, far under the cap).

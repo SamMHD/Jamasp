@@ -1500,3 +1500,18 @@ and read the rows the listing did not show before exiting.
   MarketWatch filler), not race rows from a later ingest. The decision and PBOC
   rows had been read in-run through an `items` query ignoring `read_at`; none
   was alert-class. No archive rows in the delta. 114 + 24 + 0 = 138.
+
+- **Recurrence, scan 2026-12-10 05:00Z** — 17 listed (three listings,
+  05:00:08Z / :22Z / :32Z, identical) / 19 marked at 05:01:16Z. No race
+  rows: the unread ids saved just before the mark matched the marked set
+  exactly (0 marked-unseen). Two unlisted rows, both fetched 04:31:49Z and
+  both cluster-folded onto already-read siblings (membership checked):
+  gulf_news "Middle East war: 7 things UAE residents need to know today,
+  December 10" (cluster `f25272c6d7dccd58`, folded onto the 8–9 Dec
+  editions) and a duplicate "Kapil Dev announces new chapter at 67". The
+  roundup is a NEW day's edition, not a duplicate — extracted and read
+  before the mark (13 wounded at Kingdom Tower in Gulf News' own narrative,
+  still no Saudi text; Eisenkot submits his government Thursday; nothing
+  alert-class). Daily-edition roundups folding onto the previous day's
+  cluster is the same shape as the FOMC rows on 9 Dec. No archive rows in
+  the delta. 17 + 2 + 0 = 19.
