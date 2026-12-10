@@ -1492,3 +1492,11 @@ and read the rows the listing did not show before exiting.
   decision row had landed by the mark (print 19:00Z), so none was marked
   unread-unseen — deepdive #87 queries `items` ignoring `read_at`. No
   archive rows in the delta. 35 + 0 + 6 + 4 = 45.
+
+- **Recurrence, brief 2026-12-10 03:30Z** — 114 listed / 138 marked. All 24
+  extra rows were published 9 Dec 12:21Z – 10 Dec 01:17Z, i.e. before the
+  listing: cluster-folded or unlisted rows (FOMC decision / statement / dot-plot
+  posts, the PBOC fix pair, The National's Fed and UAE-rate rows, mining and
+  MarketWatch filler), not race rows from a later ingest. The decision and PBOC
+  rows had been read in-run through an `items` query ignoring `read_at`; none
+  was alert-class. No archive rows in the delta. 114 + 24 + 0 = 138.
