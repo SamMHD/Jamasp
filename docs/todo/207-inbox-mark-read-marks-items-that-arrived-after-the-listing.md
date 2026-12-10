@@ -1602,3 +1602,24 @@ and read the rows the listing did not show before exiting.
   Market Commentary", n=7 sunrise/sunset cluster; title seen, body NOT
   read). 35 + 7 + 3 = 45. No archive rows in the delta (todo 209: paging
   paused, last archive row fetched 14:31Z).
+- **Scan 2026-12-10 19:00Z:** 32 listed (19:00:07Z), re-listed 38
+  (19:02:17Z, immediately before the mark), **41 marked** (19:02:18Z).
+  7 race rows fetched 19:00:35–38Z, between the first listing and the
+  mark. Six were surfaced by the re-listing, so title and lede were read
+  BEFORE the mark (0 marked-unseen), bodies NOT read, none alert-class:
+  mehr_en "Iran seizes second U.S. REMUS 600 UUV" (an Iranian claim — the
+  held-claims class, not carried into the stance by this scan; the Fri
+  brief will not see it in its delta), national_business "Jensen Huang
+  'takes responsibility' for controversy surrounding Nvidia and export
+  laws", fxempire_forecasts "Oil Pulls Back As Traders Bet On Supply Glut"
+  and "Less than Half as Much Silver Left China This October",
+  northern_miner "Aquitaine targets $100M IPO for French gold", gulf_news
+  Guggenheim Abu Dhabi. The seventh race row is a cluster-folded re-title
+  (marketwatch_top Caterpillar, folded onto listed `b6ab1a1dd941287e`).
+  The other 2 unlisted rows are cluster-folded copies the header does not
+  count, membership checked after the mark: gulf_news "Dubai Police, HPE
+  join forces …" (onto listed `8feb01debca994bc`) and marketwatch_top
+  "'I work full time': I'm 69 …" (cluster `1c93228278cb963d`, sibling read
+  at an earlier scan). 38 + 3 = 41. No archive rows in the delta (todo
+  209). This scan ALERTED (gold −1.6% since the stance snapshot), so the
+  re-list-then-mark order held under a longer run (~2 min list-to-mark).
