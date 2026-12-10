@@ -1523,3 +1523,19 @@ and read the rows the listing did not show before exiting.
   `7749aeec46caac87` (its `also` field showed them; same URL, same
   `published_at`, membership checked after the mark). No gold relevance,
   nothing unseen. No archive rows in the delta. 25 + 2 + 0 = 27.
+
+- **Scan 2026-12-10 09:00Z:** 120 listed (09:00:07Z; header "208 unread",
+  "+88 more unread: {regional: 88}") / 215 marked (09:01:19Z). No race
+  rows: the unread ids saved just before the mark matched the marked set
+  exactly (0 marked-unseen, 0 saved-unmarked; newest `fetched_at`
+  08:46:48Z). The 95 unlisted rows: 88 cut by the listing cap — every one a
+  2012 `national_business` archive row (todo 209), headlines read from the
+  `items` table before the mark — and 7 cluster-folded rows the header does
+  not count, membership checked after the mark: two re-titled
+  national_business copies and one gulf_news duplicate folded onto
+  listed / already-read siblings; fxempire "Fed Hikes Rates & Signals More
+  to Come" folded onto the already-read actionforex Fed review; and three
+  NEW daily editions folded onto prior days' clusters (forexlive "What are
+  the main events for today?", forexlive FX option expiries, actionforex
+  "Sunrise Market Commentary") — titles seen, bodies NOT read (market
+  dailies, none alert-class by title). 120 + 88 + 7 = 215.

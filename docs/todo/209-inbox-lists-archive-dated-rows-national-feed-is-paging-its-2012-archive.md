@@ -133,3 +133,15 @@ rows were marked read with the rest.
 
 - **Scan 2026-12-10 07:00Z:** no archive rows in the delta (25 listed, oldest
   `published_at` 10 Dec 03:30Z; far under the cap).
+
+- **Scan 2026-12-10 09:00Z:** paging RESUMED — it had paused, not stopped
+  (last archive row 9 Dec 14:46Z, first new one 10 Dec 07:16Z, ~16.5 h
+  gap). 163 archive rows in the delta (`published_at` 2012-04-02 →
+  2012-04-20; fetched 07:16Z 61, 07:46Z 40, 08:16Z 56, 08:46Z 6) against
+  45 listed rows of today's news. The listing hit the cap: 120 lines shown,
+  "+88 more unread: {regional: 88}" — 75 archive rows listed, 88 cut. The
+  cut fell only on archive rows this time (they sort last by
+  `published_at`; all 88 checked by id in `items`), so no current row was
+  hidden — but 75 of the 120 lines a scan reads were 2012 noise. 10 Dec now
+  163 archive rows; running total 2,186 by this log's tally (`items` holds
+  2,187 `national_business` rows dated before 2020 — still one row off).
