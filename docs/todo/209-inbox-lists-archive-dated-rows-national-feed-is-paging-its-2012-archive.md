@@ -240,3 +240,12 @@ rows were marked read with the rest.
   this log's tally (`items` holds 2,834 `national_business` rows dated
   before 2020 — still one row off). Not checked: whether the paging has
   stopped or the feed is erroring.
+
+- **Scan 2026-12-11 19:00Z:** none. Zero archive rows in the delta; the
+  feed is not erroring — it delivered one current row at 18:16:01Z ("'Can
+  my UAE employer hold on to my passport?'", published 17:46Z), its first
+  since 14:00Z, and no archive row since 13:30:50Z. 31 lines listed, all
+  today's news. 11 Dec stays at 516 archive rows; running total 2,833 by
+  this log's tally (`items` holds 2,834 `national_business` rows dated
+  before 2020 — still one row off). The paging has been quiet for five and
+  a half hours; whether it has stopped is the next days' read.

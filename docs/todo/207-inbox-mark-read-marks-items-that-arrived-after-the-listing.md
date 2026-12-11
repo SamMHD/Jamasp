@@ -1752,3 +1752,22 @@ and read the rows the listing did not show before exiting.
   stance marker rather than noise, and Saturday's `inbox` will not list it —
   the Sat 12 Dec brief has to pull it from `items` by headline. Silent
   scan, no alert.
+
+- **Recurrence — scan 2026-12-11 19:00Z:** 31 unread reported, 31 lines
+  listed (19:00:05Z, cap not hit) / 38 marked (19:00:47Z); no re-list. **No
+  race rows:** the 19:00Z ingest had not landed by the mark (latest
+  `fetched_at` in the marked set 18:46:04Z; nothing fetched after it by
+  19:02Z), and no marked row was absent from the pre-mark `items` query,
+  run in the same process immediately before the mark. The gap of seven is
+  all folded copies that had landed before the listing and were not shown
+  in it (31 + 7 = 38): one fxempire copy of a row the listing did show
+  (December seasonality `a47e168e`); four copies or re-titles of rows an
+  earlier scan read (farm bill `c84bd947`, gold_eagle "Brief Pullback"
+  `166ddac3`, MarketWatch Principal Financial `8ed490de`, MarketWatch
+  Eisenkot / oil `7737997f` — the third title of that cluster); and two
+  fxempire daily pieces folded into YESTERDAY's clusters under new titles
+  ("U.S. Dollar Pulls Back From Yearly Highs" `9be11b44` into "Tests Yearly
+  Highs After CPI"; "Gold Rebounds As Oil Dives 5%" `9030f1ea` into "Gold
+  Dives 2.5%") — opposite-direction headlines a day apart sharing a cluster,
+  hidden from the listing as duplicates. All seven were read before the
+  mark; none alert-class. Silent scan, no alert.
