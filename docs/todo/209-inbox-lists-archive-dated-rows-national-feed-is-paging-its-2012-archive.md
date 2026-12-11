@@ -188,3 +188,19 @@ rows were marked read with the rest.
   confined to the 10 Dec batch. 11 Dec now 135 archive rows; running total
   2,452 by this log's tally (`items` holds 2,453 `national_business` rows
   dated before 2020 — still one row off).
+
+- **Scan 2026-12-11 09:00Z:** paging continued at every half-hour ingest.
+  118 archive rows in the delta (`published_at` 2012-05-15 → 2012-05-31;
+  fetched 07:31Z 27, 08:01Z 36, 08:31Z 41, 09:00Z 14) against 56 rows of
+  today's news. Both listings hit the cap: the first showed 120 lines (84
+  archive, 36 current) with "+20 more unread: {regional: 20}"; the re-list
+  85 s later showed 79 archive and 41 current with "+39 more". The cut fell
+  only on archive rows (checked by `published_at` in `items`), so no current
+  row was hidden — but for the first time 20 archive rows (2012-05-15 →
+  05-18) were cut in both listings and marked without being shown at all.
+  With ~40 archive rows per half hour, a 2-hourly scan's delta now starts
+  above the cap before any of today's news is counted; the cut stays on
+  archive rows only because the listing sorts newest-first. 65 of the 118
+  carry the doubled host in `url`. 11 Dec now 253 archive rows; running
+  total 2,570 by this log's tally (`items` holds 2,571 `national_business`
+  rows dated before 2020 — still one row off).

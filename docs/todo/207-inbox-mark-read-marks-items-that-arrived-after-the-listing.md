@@ -1654,3 +1654,31 @@ and read the rows the listing did not show before exiting.
   the 120-line cap ("+48 more unread: {regional: 48}"); all 48 cut rows are
   archive rows already shown in the first listing (checked by id). Silent
   scan, no alert.
+
+- **Recurrence — scan 2026-12-11 09:00Z:** 140 listed (09:00:06Z) / 159
+  re-listed (09:01:31Z) / 174 marked (09:01:52Z). The ingest landed 20 rows
+  at 09:00:44–46Z, 38 s after the first listing: 14 archive rows (todo 209),
+  5 race rows of today's news read in the re-listing before the mark
+  (mining_weekly Glencore / New Caledonia nickel and MinRes / Posco, three
+  gulf_news local rows — none market-relevant), and ONE cluster-folded
+  re-title that no listing shows: investing_commodities "Oil falls 5% after
+  US House vote to curb Iran war, Netanyahu ouster" (`553350d55681fcaa`,
+  onto cluster `370dda213f63821d`, the "Oil falls after US House vote …"
+  original read at the 03:37Z brief). Same story, new figure — a form-B
+  marker, not alert-class (The National's "Oil prices slide 4%" was in the
+  first listing), but it was read only in the post-mark query: the re-list
+  cannot surface a folded copy, so a folded re-title that lands in the race
+  window is marked before any run reads it. Nothing arrived between the
+  re-list and the mark (latest `fetched_at` in the mark set 09:00:46Z).
+  The other 14 unlisted rows are folded copies whose titles were read in a
+  pre-mark `items` query: eleven actionforex pair outlooks and "Sunrise
+  Market Commentary" (folded onto each other / onto "Sunset Market
+  Commentary" — the standing technical-note mis-cluster, nothing hidden by
+  it today), forexlive "FX option expiries for 11 December" (onto the 10
+  December post) and "What are the main events for today?" (onto the prior
+  same-title post). 159 + 15 = 174. Both listings hit the 120-line cap
+  ("+20 more" then "+39 more", all `regional`); every cut row is an archive
+  row by `published_at`, but 20 of them (2012-05-15 → 05-18, fetched 07:31Z
+  / 08:01Z) were cut in BOTH listings and so were marked without being
+  shown in either — at 07:00Z every cut row had at least been shown once.
+  No current row was hidden. Silent scan, no alert.
