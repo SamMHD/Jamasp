@@ -1704,3 +1704,24 @@ and read the rows the listing did not show before exiting.
   arrived between the re-list and the mark (latest `fetched_at` in the mark
   set 11:00:13Z; no marked row absent from the pre-mark query). Neither
   listing hit the 120-line cap. Silent scan, no alert.
+
+- **Recurrence — scan 2026-12-11 13:00Z:** 174 unread reported, 120 lines
+  listed (13:00:07Z, cap hit: 27 of today's news + 93 archive, 54 archive
+  cut) / 227 marked (13:01:47Z); no re-list. The ingest landed 45 rows at
+  13:00:32–34Z, 25–27 s after the listing: 28 archive rows (todo 209) and 17
+  race rows of today's news, all read before the mark in an `items` query
+  for unread ids absent from the listing (the only market ones:
+  investing_commodities "Oil falls over 5% after US House vote to curb Iran
+  war, Netanyahu ouster", actionforex's ECB preview, fxempire silver; none
+  alert-class). Eight folded copies had landed before the listing and were
+  not shown in it — they are also outside the header's 174 (174 + 8 + 45 =
+  227). Three matter: Mehr "Two more violating tankers explode in Hormuz:
+  IRGC Navy" (`b7bac60e`, onto `772fa969891589e8`, the typo'd "Teo more"
+  row read at 11:00Z), Mehr "IRGC Navy seizes 3rd US unmanned underwater
+  vehicle" (`4043446b`, re-title of the 09:00Z row) and national_business
+  "Oil prices fall below $85 for the first time since August" (`f99e7e28`,
+  third title on `cbbff0fb7a3b462a`). All three are re-titles of rows an
+  earlier scan read, so nothing new was hidden, and all were read before
+  the mark by the same `items` query. Latest `fetched_at` in the mark set
+  13:00:34Z; no marked row absent from the pre-mark query. Silent scan, no
+  alert.
