@@ -1725,3 +1725,16 @@ and read the rows the listing did not show before exiting.
   the mark by the same `items` query. Latest `fetched_at` in the mark set
   13:00:34Z; no marked row absent from the pre-mark query. Silent scan, no
   alert.
+
+- **Recurrence — scan 2026-12-11 15:00Z:** 72 unread reported, 72 lines
+  listed (15:00:06Z, cap not hit) / 77 marked (15:00:53Z); no re-list. No
+  race rows this time: the 15:00Z ingest had not landed by the mark (latest
+  `fetched_at` in the mark set 14:46:45Z), and no marked row was absent from
+  the pre-mark `items` query. The gap of five is all folded copies that had
+  landed before the listing and were not shown in it (72 + 5 = 77): two
+  MarketWatch re-titles of rows the listing did show (Eisenkot / oil
+  `df13a76e`, Texas data centres `7bac553d`), and three copies of rows an
+  earlier scan read (MarketWatch personal-finance `7b44a315`, mining_com
+  "Norway finds higher copper grades" `c38ec371`, Gulf News Global Village
+  fireworks `f66c3ed3`). All five were read before the mark; none
+  alert-class. Silent scan, no alert.

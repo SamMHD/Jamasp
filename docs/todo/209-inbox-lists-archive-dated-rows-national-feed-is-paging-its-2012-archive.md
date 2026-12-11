@@ -224,3 +224,11 @@ rows were marked read with the rest.
   `url`. 11 Dec now 488 archive rows; running total 2,805 by this log's
   tally (`items` holds 2,806 `national_business` rows dated before 2020 —
   still one row off).
+
+- **Scan 2026-12-11 15:00Z:** lighter. 28 archive rows in the delta
+  (`published_at` 2012-06-20 → 2012-06-29; all fetched at 13:30Z — nothing
+  from the 14:00Z–14:46Z ingests) against 49 rows of today's news. The
+  listing did not hit the cap (72 lines), so every archive row was shown and
+  nothing was cut. 16 of the 28 carry the doubled host in `url`. 11 Dec now
+  516 archive rows; running total 2,833 by this log's tally (`items` holds
+  2,834 `national_business` rows dated before 2020 — still one row off).
