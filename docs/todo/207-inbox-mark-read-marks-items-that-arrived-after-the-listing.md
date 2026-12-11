@@ -1738,3 +1738,17 @@ and read the rows the listing did not show before exiting.
   "Norway finds higher copper grades" `c38ec371`, Gulf News Global Village
   fireworks `f66c3ed3`). All five were read before the mark; none
   alert-class. Silent scan, no alert.
+
+- **Recurrence — scan 2026-12-11 17:00Z:** 37 unread reported, 37 lines
+  listed (17:00:08Z, cap not hit) / 38 marked (17:00:58Z); no re-list. The
+  pre-mark `items` query (17:00:49Z) matched the listing exactly — 37 rows,
+  no folded copies, latest `fetched_at` 16:45:29Z. **One race row, marked
+  unseen:** the 17:00Z ingest landed at 17:00:49Z, between that query and
+  the mark — cnbc_finance "Chicago Fed President Goolsbee worries that
+  inflation is 'getting worse'" (`b392e132`, published 16:23:44Z). Found
+  only by the post-mark query; headline and lede read then, article not
+  extracted. It is a named no-alert marker in the stance (Goolsbee 14:40Z),
+  not alert-class, but it is the first race row in this log that is a
+  stance marker rather than noise, and Saturday's `inbox` will not list it —
+  the Sat 12 Dec brief has to pull it from `items` by headline. Silent
+  scan, no alert.

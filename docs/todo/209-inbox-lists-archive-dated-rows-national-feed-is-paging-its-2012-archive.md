@@ -232,3 +232,11 @@ rows were marked read with the rest.
   nothing was cut. 16 of the 28 carry the doubled host in `url`. 11 Dec now
   516 archive rows; running total 2,833 by this log's tally (`items` holds
   2,834 `national_business` rows dated before 2020 — still one row off).
+
+- **Scan 2026-12-11 17:00Z:** none. Zero archive rows in the delta — no
+  `national_business` row of any date fetched since 13:30:50Z (the 14:00Z
+  through 17:00Z ingests brought nothing from the feed). 37 lines listed,
+  all today's news. 11 Dec stays at 516 archive rows; running total 2,833 by
+  this log's tally (`items` holds 2,834 `national_business` rows dated
+  before 2020 — still one row off). Not checked: whether the paging has
+  stopped or the feed is erroring.
