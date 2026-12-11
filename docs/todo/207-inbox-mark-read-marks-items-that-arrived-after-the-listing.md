@@ -1633,3 +1633,24 @@ and read the rows the listing did not show before exiting.
   Resistance" (`d3a22386e8152c47`) — a gold headline hidden behind an
   FX-cross sibling because the two share a template title. Not read by the
   brief before the mark (title only, technical note; no stance impact).
+
+- **Recurrence — scan 2026-12-11 07:00Z:** 101 listed (07:00:06Z) / 168
+  re-listed (07:00:32Z) / 169 marked (07:01:01Z). The ingest landed 67 rows
+  at 07:00:29–31Z, 25 s after the first listing: 56 archive rows (todo 209)
+  and 11 race rows of today's news, all read in the re-listing before the
+  mark — investing_commodities "Oil slides more than 3% as Netanyahu exit,
+  supply outlook weigh" (a form-B marker, not alert-class, but the one
+  market headline a list-then-mark scan would have marked unseen),
+  actionforex "Elliott Wave View: Gold (Xauusd) Turning Lower in Wave 5",
+  fxempire_forecasts "US Dollar Price Forecast: DXY Clears 105.43 …",
+  mining_weekly South Africa / US minerals deal, seven gulf_news lifestyle
+  rows. A pre-mark query of `items` at 07:01:00Z matched the mark set
+  exactly — nothing arrived between the re-list and the mark. The one
+  unlisted row is a cluster-folded copy the header does not count,
+  membership checked: gold_eagle "The Dollar and Gold Face a Crucial Test
+  at the Close" (`fe446d0508386b9c`, onto cluster `2570ef3890f9a2b5`, the
+  fxempire_forecasts original read at the 10 Dec 19:00Z scan) — a true
+  syndicated duplicate, not a mis-cluster. 168 + 1 = 169. The re-list hit
+  the 120-line cap ("+48 more unread: {regional: 48}"); all 48 cut rows are
+  archive rows already shown in the first listing (checked by id). Silent
+  scan, no alert.

@@ -173,3 +173,18 @@ rows were marked read with the rest.
   or any current `national_business` row has it. 10 Dec now 294 archive
   rows; running total 2,317 by this log's tally (`items` holds 2,318
   `national_business` rows dated before 2020 — still one row off).
+
+- **Scan 2026-12-11 07:00Z:** paging RESUMED after a ~15 h pause (last
+  archive row 14:31Z 10 Dec, first new one 05:46Z 11 Dec — none in the
+  03:30Z brief's or the 05:00Z scan's delta). 135 archive rows in the delta
+  (`published_at` 2012-05-02 → 2012-05-20; fetched 05:46Z 20, 06:31Z 59,
+  07:00Z 56) against 34 rows of today's news. The first listing was under
+  the cap (101 lines, 79 of them archive); the re-list 26 s later hit it:
+  120 lines shown, "+48 more unread: {regional: 48}" — 87 archive rows
+  listed, 48 cut. The cut fell only on archive rows (all 48 checked by id
+  in `items`, and all 48 had been shown in the first listing), so no
+  current row was hidden. 61 of the 135 carry the doubled host in `url`
+  (`…thenationalnews.comhttps://www.thenationalnews.com/…`) — it is not
+  confined to the 10 Dec batch. 11 Dec now 135 archive rows; running total
+  2,452 by this log's tally (`items` holds 2,453 `national_business` rows
+  dated before 2020 — still one row off).
