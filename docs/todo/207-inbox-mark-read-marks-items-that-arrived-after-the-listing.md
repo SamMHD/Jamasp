@@ -1682,3 +1682,25 @@ and read the rows the listing did not show before exiting.
   / 08:01Z) were cut in BOTH listings and so were marked without being
   shown in either — at 07:00Z every cut row had at least been shown once.
   No current row was hidden. Silent scan, no alert.
+
+- **Recurrence — scan 2026-12-11 11:00Z:** 83 listed (11:00:06Z) / 116
+  re-listed (11:01:54Z) / 119 marked (11:01:56Z). The ingest landed 34 rows
+  at 11:00:11–13Z, 5–7 s after the first listing: 18 archive rows (todo 209),
+  15 race rows of today's news read in the re-listing before the mark
+  (marketwatch Principal Financial cyber incident; fourteen gulf_news rows,
+  the only political one "Sheikh Abdullah congratulates Israel's new foreign
+  minister, invites him to UAE"; none alert-class), and one folded copy —
+  national_business "Oil prices slide sharply after Netanyahu departs as
+  Israeli PM" (`c7935dc3fc7a2cc9`, onto cluster `cbbff0fb7a3b462a`, a
+  re-title of the "slide 4%" row read at 09:00Z). Two more folded copies had
+  landed before the listing and were not shown in either: national_business
+  "Gulf attacks wipe out October's oil supply recovery, IEA says"
+  (`ca9968131702653c`, fetched 10:00:29Z, onto `fdf6a17e6334a4ad` — shown
+  under its other title) and mining_weekly's corrected Kropz headline
+  (`8c1c3adadb0078de`, fetched 10:30:53Z). 116 + 3 = 119. Unlike 09:00Z the
+  three folded titles were read BEFORE the mark, by an `items` query for
+  unread ids absent from the first listing run ahead of the re-list — that
+  query, not the re-list, is what closes the folded-copy hole. Nothing
+  arrived between the re-list and the mark (latest `fetched_at` in the mark
+  set 11:00:13Z; no marked row absent from the pre-mark query). Neither
+  listing hit the 120-line cap. Silent scan, no alert.
