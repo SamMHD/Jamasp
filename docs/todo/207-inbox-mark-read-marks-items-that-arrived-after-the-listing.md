@@ -1623,3 +1623,13 @@ and read the rows the listing did not show before exiting.
   at an earlier scan). 38 + 3 = 41. No archive rows in the delta (todo
   209). This scan ALERTED (gold −1.6% since the stance snapshot), so the
   re-list-then-mark order held under a longer run (~2 min list-to-mark).
+
+- **Recurrence — brief 2026-12-11 (03:30Z):** 89 listed / 100 marked. No
+  race rows (all eleven extras were fetched before the 03:30:30Z listing);
+  all eleven are cluster-folded copies, membership checked, none
+  alert-class, no archive rows (todo 209). One fold is a MIS-CLUSTER worth
+  its own look: actionforex "Gold Turns Lower from $3,860 Resistance"
+  (`462ca8f8c588be45`) folded onto "EURJPY Turns Lower from 175.30
+  Resistance" (`d3a22386e8152c47`) — a gold headline hidden behind an
+  FX-cross sibling because the two share a template title. Not read by the
+  brief before the mark (title only, technical note; no stance impact).
