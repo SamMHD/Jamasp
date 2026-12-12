@@ -13,6 +13,39 @@
 # (wakeup #30 cancelled → #32 at 19 Aug 18:45Z). Trust-but-verify the
 # hand-built entries below against the feed for another week.
 events:
+  - date: 2026-12-18
+    time_dubai: "Thu 17 Dec 16:00 (12:00Z) BoE; 17:15 (13:15Z) ECB, press conference 17:45 (13:45Z); Fri 18 Dec ~09:00 (~05:00Z, tentative) BoJ, Ueda 10:30 (06:30Z)"
+    title: BoE, ECB and BoJ - times read 12 Dec; three hikes expected against a dollar at its 52-week high
+    why: >
+      TIMES READ 12 Dec (Sat brief, by subagent; supersedes the 2026-12-17 entry's 'times not printed'): actionforex
+      calendar Summary 12/14-12/18 and the investinglive week-ahead agree on BoE 12:00Z (Bank Rate 4.25% from 4.00%;
+      vote 6-0-3 on one, 8-0-1 on the other; the actionforex Economics Week Ahead expects a HOLD and calls it close),
+      ECB 13:15Z (deposit 2.75% from 2.50%, MRO 2.90%) with the press conference 13:45Z, BoJ Fri 18 Dec 05:00Z
+      'tentative' (1.50% from 1.25%; Goldman agrees) and Ueda 06:30Z. The BoJ has no fixed slot (#76 printed 03:02Z
+      against a 05:30Z row) - rule 16: booked off the latest reading +60. DXY 105.493 at Friday's close (52-week high
+      105.76 on 10 Dec), USDJPY 161.37, intervention words only. The stance's foreign-CB leg needs DXY >=0.3 lower
+      with gold UP (rule 22); the yen line needs an intervention text.
+    action: >
+      BoE - 13:00Z scan; ECB - 15:00Z scan (decision, the between-decision-and-presser odds piece, DXY's move, gold's
+      sign); no deepdive for either. BoJ - deepdive wakeup Fri 18 Dec 07:30Z (presser +60), reading Thursday's two
+      decisions with it; the Thu 17 Dec brief re-verifies the BoJ time and rebooks if it moved; the Fri 18 Dec brief
+      reads an early print.
+  - date: 2026-12-15
+    time_dubai: "Tue 15 Dec 17:30 (13:30Z) US PPI (Nov) + Empire State; Wed 16 Dec 17:30 (13:30Z) US retail sales (Nov), 18:15 industrial production, 18:45 flash PMIs"
+    title: PPI and retail sales - the two dated sessions of the rates re-earn test after a hawkish Fed chorus
+    why: >
+      Added 12 Dec (Sat brief). Dates, times and consensus from the actionforex calendar Summary 12/14-12/18 and the
+      investinglive week-ahead (two relays; Trading Economics extracted no rows, MarketWatch 401, BLS 403s) - the Mon
+      14 Dec brief re-verifies (rule 16). PPI -0.2% m/m (prior 0.3), core 0.2 (prior 0.3); retail sales 0.0% (prior
+      0.2), ex-autos -0.1 (prior 0.6). No PCE in the week. Waller called a January hike the second half of a 50bp
+      move and Cook wants 'at least two or three more' with January at 73.5% (CME via CNBC) / 80% (investinglive) -
+      only a print moves that figure now. The stance names Tue 15 and Wed 16 Dec as the bearish-rates re-earn /
+      setter-failure sessions (2y >=2bp at the CNBC 5:05pm line, gold inverse >=0.5 ATR on the row).
+    action: >
+      No deepdive (tier-2 handling, as 17 Nov). The 15:00Z scans read the print post body, then CNBC's print article,
+      then the actionforex front (rule 14) for the January figure in both units and any path figure, and mark the
+      2y's sign with gold on the CNBC field - 'in progress', never an increment. The Wed and Thu briefs count the
+      sessions.
   - date: 2026-12-10
     time_dubai: "Thu 10 Dec 17:30 (13:30Z) - US CPI (Nov); jobless claims; SNB 12:30 (08:30Z)"
     title: November CPI - the morning after the FOMC; the first print the new dots are tested against
