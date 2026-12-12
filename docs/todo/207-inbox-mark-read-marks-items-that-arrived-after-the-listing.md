@@ -1774,12 +1774,15 @@ and read the rows the listing did not show before exiting.
 
 - **Recurrence — brief 2026-12-12 03:30Z: 69 listed / 82 marked.** No race
   rows: nothing was fetched between the 03:30:46Z listing and the 03:39Z
-  mark. All 13 extra rows are cluster-folded copies fetched before the
-  listing and read by headline in a pre-mark `items` query: nine copies or
-  re-titles of rows an earlier scan read (Texas gold buy, Iamgold, two
-  fxempire oil / gas dailies, fxempire gold, investing.com "Oil plummets 6%"
-  and "Oil falls on US House vote", two off-topic), and one current row the
-  brief needed and found only through the `items` query — Gulf News "US
-  Congress passes funding bill to avert Christmas shutdown" (fetched 02:16Z,
-  folded under an earlier cluster). The Texas row was first missed in the
-  report and added in an addendum after this check. None alert-class.
+  mark. All 13 extra rows were fetched before the listing (19:16Z Fri –
+  02:16Z Sat) and hidden from it, i.e. cluster-folded; all 13 were read by
+  headline in a pre-mark `items` query. Not checked: which cluster each one
+  folded into, or whether that cluster's head was in today's listing or
+  read by an earlier scan. Two mattered: Gulf News "US Congress passes
+  funding bill to avert Christmas shutdown" (fetched 02:16Z) — the funding
+  outcome reached the brief only through an `items` keyword query, never
+  through `inbox`; and mining.com "Texas taps rainy-day fund for $500M gold
+  buy" — missed in the first draft of the report, added in an addendum after
+  this check. The other eleven: investing.com "Oil plummets 6%" and "Oil
+  falls on US House vote", three fxempire dailies, Iamgold, and five
+  off-topic rows. None alert-class.
