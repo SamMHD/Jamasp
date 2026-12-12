@@ -1786,3 +1786,14 @@ and read the rows the listing did not show before exiting.
   this check. The other eleven: investing.com "Oil plummets 6%" and "Oil
   falls on US House vote", three fxempire dailies, Iamgold, and five
   off-topic rows. None alert-class.
+
+- **scan 2026-12-12 09:00Z:** 18 listed at 09:00:06Z / 28 marked at
+  09:00:48Z. All ten extras are race rows (fetched 09:00:28–29Z, the
+  ingest that fired between the listing and the mark), read by headline
+  after the mark via an `items` query: Gulf News "Russian bus strikes kill
+  25 in Ukraine, as holiday truce takes shape", an Abu Dhabi cardiac
+  network item, the Serbia blasts update (700 injured); Mehr "Trump raises
+  voice at Zelensky in tense phone call: report" and a Serbia video row;
+  five actionforex weekly cross outlooks (GBP/JPY, EUR/JPY, EUR/GBP,
+  EUR/AUD, EUR/CHF). None alert-class. A scan on the :00 mark runs
+  straight into the 15-minute ingest.

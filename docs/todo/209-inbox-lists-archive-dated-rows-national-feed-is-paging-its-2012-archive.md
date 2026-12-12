@@ -253,3 +253,8 @@ rows were marked read with the rest.
 - **brief 2026-12-12 03:30Z:** zero archive rows in the 69-line listing or
   among the 13 folded copies; the national feed's paging has been quiet
   since 13:30Z Fri 11 Dec.
+
+- **scan 2026-12-12 09:00Z:** one archive row in the 18-line listing —
+  "Revenues rise for Oman Air" (`published_at` 2012-06-19, fetched
+  07:00:31Z Sat, doubled host in `url`). The paging has not stopped: a
+  single row after ~17.5 h quiet. Nothing was hidden at this volume.
