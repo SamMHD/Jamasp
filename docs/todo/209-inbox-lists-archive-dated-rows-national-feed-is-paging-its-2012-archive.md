@@ -249,3 +249,7 @@ rows were marked read with the rest.
   this log's tally (`items` holds 2,834 `national_business` rows dated
   before 2020 — still one row off). The paging has been quiet for five and
   a half hours; whether it has stopped is the next days' read.
+
+- **brief 2026-12-12 03:30Z:** zero archive rows in the 69-line listing or
+  among the 13 folded copies; the national feed's paging has been quiet
+  since 13:30Z Fri 11 Dec.
