@@ -1797,3 +1797,14 @@ and read the rows the listing did not show before exiting.
   five actionforex weekly cross outlooks (GBP/JPY, EUR/JPY, EUR/GBP,
   EUR/AUD, EUR/CHF). None alert-class. A scan on the :00 mark runs
   straight into the 15-minute ingest.
+
+- **scan 2026-12-12 19:00Z:** 15 listed at 19:00:07Z / 22 marked at
+  19:00:20Z. The seven extras were read by headline after the mark via an
+  `items` query (`read_at = 2026-12-12T19:00:20Z`, ids not in the listing):
+  Mehr "Iran air defense hunts 59th US MQ-9 drone over Bushehr" and "Iran
+  has replaced air defense systems lost in previous wars"; Gulf News
+  "War-hit Iran battles worsening energy crisis as winter cold grips the
+  country", the Serbia blasts row (11 killed, 1700+ injured) and "Middle
+  East war intensifies: Houthis threaten Saudi sites, Israeli strikes hit
+  Gaza" (published 02:42Z); a gold_eagle daily; one MarketWatch off-topic
+  row. None alert-class.
