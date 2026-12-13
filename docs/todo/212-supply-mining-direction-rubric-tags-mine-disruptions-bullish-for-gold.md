@@ -55,3 +55,5 @@ vocabularies).
 
 
 **Recurrence — retro 6 Dec 2026.** The theme fit still carries `negative:supply_mining`. β path from `weight_fits`: −0.0294 (29–30 Nov, se 0.0141, 2.1σ) → −0.0242 (1 Dec) → −0.0198 (2 Dec) → −0.0226 (3 Dec) → −0.0253 (4–5 Dec, se 0.0143, 1.77σ), 490 observations. Under 2σ since 1 Dec but the sign has not moved; multiplier on the 0.25 floor. Rubric unchanged, so nothing to re-test yet.
+
+**Recurrence — retro 13 Dec 2026.** The theme fit still carries `negative:supply_mining`, the only negative theme column. β path from `weight_fits`: −0.0253 (5–6 Dec, se 0.0143) → −0.0254 (7 Dec) → −0.0251 (8 Dec) → −0.0243 (9 Dec) → −0.0223 (10 Dec) → −0.0208 (11–12 Dec, se 0.0137, 1.52σ), 532 observations, multiplier at the 0.25 floor throughout. The sign holds while the size drifts toward zero; the rubric is unchanged.

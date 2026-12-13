@@ -112,3 +112,5 @@ on this shape; the bot 3/3.
 
 
 **Recurrence — retro 6 Dec 2026.** Two more paired alerts reached the desk chat: authd + bot at 2 Dec 06:11:52Z (notify_log 611, 612) and at 5 Dec 06:34:53Z (619, 620), each reading `result: success`, `state: active/running` — both units restarted in the same second, the deliberate-restart shape again. Four alerts for two restarts; authd now 12/12 lifetime on this shape, the bot 5/5 (carried count from this file + 2). All three services `active` at 6 Dec 16:03Z.
+
+**Recurrence — retro 13 Dec 2026.** Three more paired alerts reached the desk chat: authd + bot at 9 Dec 06:51:59Z (notify_log 626, 627), 10 Dec 06:23:07Z (629, 630) and 13 Dec 06:23:13Z (635, 636), each reading `result: success`, `state: active/running`. `systemctl is-active jamasp-bot jamasp-authd jamasp-panel` printed active for all three at 16:07Z on 13 Dec. Seven pairs in two weeks, always 06:1x-06:5xZ: whatever restarts both units in the same second each morning is still unidentified, and the desk chat keeps receiving "service failed" for services that are up.

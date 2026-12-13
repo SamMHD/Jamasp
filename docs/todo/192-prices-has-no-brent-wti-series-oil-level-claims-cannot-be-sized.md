@@ -104,3 +104,5 @@ settles are in no table and no relay wrap ran over the US holiday. Catch-up
 wrong; the backlog read corrected it from intraday levels in press copy
 (91.41 → 94.61 → 95.3–97). Playbook rules 18 and 23 now say "not applied"
 and "name both contracts"; a series would remove the need.
+
+**Recurrence — retro 13 Dec 2026.** A second cost of having no oil series: the CNBC `@LCO.1` field's roll time is not stable. At the 03:30Z Saturday read on 12 Dec it HAD rolled (Last = Prev Close = 84.77, Open/High/Low 0.00) while `@GC.1` had not, contrary to the note in claim `7684fada`. Playbook rule 17 now carries a clause for it ("Last, else Prev Close when the session fields are zero"); a stored Brent settle row would remove the clause. See also todo-216 (the same gap for the US 2y close).

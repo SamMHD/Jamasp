@@ -39,3 +39,5 @@ can be dead for months and only a hand query notices.
 Find a working Treasury endpoint or retire the source in
 `config/sources.yaml`; give a feed that fails N ticks running (or yields
 no item for N days) a watchdog line, as todo-203 asks for `fed_press`.
+
+**Recurrence — retro 13 Dec 2026.** `source_errors` holds 682 rows for `treasury_press` between 6 Dec 16:00Z and 13 Dec 16:00Z — one 404 on `https://home.treasury.gov/rss.xml` per ingest tick, no item delivered. Nothing has changed since this was filed.
