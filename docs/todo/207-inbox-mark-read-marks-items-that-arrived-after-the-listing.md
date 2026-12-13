@@ -1808,3 +1808,11 @@ and read the rows the listing did not show before exiting.
   East war intensifies: Houthis threaten Saudi sites, Israeli strikes hit
   Gaza" (published 02:42Z); a gold_eagle daily; one MarketWatch off-topic
   row. None alert-class.
+
+- **scan 2026-12-13 05:00Z:** 11 listed at 05:00:07Z and again at
+  05:01:04Z / 12 marked at 05:01:11Z — a re-list seven seconds before the
+  mark did not close the window. The extra, found by an `items` query
+  (`read_at >= 2026-12-13T05:00`, ids not in the listing) and read in full
+  after the mark: Gulf News "Middle East war: 5 things UAE residents need
+  to know today" (published 03:41Z) — the Houthi five-operation claim with
+  "Saudi authorities had not immediately commented". Not alert-class.
