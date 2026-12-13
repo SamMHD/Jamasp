@@ -123,3 +123,7 @@ firing. A real second source (options 1–3) remains the fix.
 ## Update 2026-10-04 (retro)
 
 The feed refreshed at 06:32Z Sun 4 Oct to cover 5–9 Oct (9 events), after the 03:50Z Sunday brief had written "`jamasp calendar` returns 0 events for 14 days" — a Saturday/early-Sunday "feed ends" status is stale by the Monday brief. The two-to-three-week horizon the brief needs for CPI dates and Fed slots is covered by two pages that extract: `tradingeconomics.com/united-states/calendar` (UTC, consensus, ~3 weeks) and `marketwatch.com/economy-politics/calendar` (ET, venues, two weeks); playbook rule 16 now reads them before declaring a date unverified. Still the workaround, not the fix.
+
+## Update 2026-12-13 (brief)
+
+Recurrence, with the fallbacks gone too. `jamasp calendar` printed 0 events / 14d at the Sat 12 and Sun 13 Dec briefs (feed ends 11 Dec) ahead of a week holding PPI, retail sales, BoE, ECB and BoJ. The documented fallbacks failed three days running: Trading Economics extracts the intro only (no rows), MarketWatch calendar 401, ForexFactory 403, the Board `calendar.htm` extracts the .gov banner only. Result: Fed speaker slots for 14–18 Dec unread at three consecutive briefs and the week's data times carried from two relay previews read on 12 Dec. If the Sunday ~06:30Z refresh lands as on 4 Oct the Monday brief recovers the rows; the gap is the Saturday/Sunday brief having no source at all.

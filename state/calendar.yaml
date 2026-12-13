@@ -13,6 +13,20 @@
 # (wakeup #30 cancelled → #32 at 19 Aug 18:45Z). Trust-but-verify the
 # hand-built entries below against the feed for another week.
 events:
+  - date: 2026-12-14
+    time_dubai: "week of 14 Dec - G20 summit, Florida; Trump-Xi dinner at its end (days and hour UNVERIFIED)"
+    title: G20 summit and a Trump-Xi dinner - the drain channel's next venue
+    why: >
+      Added 13 Dec (Sun brief). Gulf News (senior Saudi official, Thu 10 Dec, extracted): MBS 'will not attend next
+      week's Group of 20 (G20) summit in Florida', staying to oversee security after the Riyadh tower strikes; the
+      foreign minister leads the delegation. Reuters headline via investing.com (Sat 12 Dec, 403 - unextracted):
+      'Trump to host Xi for dinner at end of G20 summit'. No host-published schedule read (rule 16: a summit venue is
+      not a schedule; timing claims cap at 0.5). An Iran / Hormuz sentence from it would extend Friday's oil drain
+      (Brent -6.0% on the House vote and Eisenkot) - the stance's drain channel; 50de64ea's successor needs both halves.
+    action: >
+      No wakeup. The Mon 14 Dec brief verifies the days and the dinner slot; scans mark any on-record Iran sentence
+      (Trump, Rubio, Bessent; Beijing's readout) with Brent vs 85.19 / 84.35 and gold's sign - no alert, no
+      directional claim on one half.
   - date: 2026-12-18
     time_dubai: "Thu 17 Dec 16:00 (12:00Z) BoE; 17:15 (13:15Z) ECB, press conference 17:45 (13:45Z); Fri 18 Dec ~09:00 (~05:00Z, tentative) BoJ, Ueda 10:30 (06:30Z)"
     title: BoE, ECB and BoJ - times read 12 Dec; three hikes expected against a dollar at its 52-week high
