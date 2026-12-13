@@ -258,3 +258,10 @@ rows were marked read with the rest.
   "Revenues rise for Oman Air" (`published_at` 2012-06-19, fetched
   07:00:31Z Sat, doubled host in `url`). The paging has not stopped: a
   single row after ~17.5 h quiet. Nothing was hidden at this volume.
+
+- **scan 2026-12-13 13:00Z:** ten archive rows in the 30-line listing
+  (`published_at` 2012-06-08 → 2012-06-17, fetched 11:46:05Z–12:15:51Z
+  Sun, four with the doubled host in `url`) — a third of the delta, the
+  first burst since Fri 11 Dec. `items` now holds 2,847
+  `national_business` rows dated before 2020. All 30 lines were read;
+  nothing alert-class was displaced.
