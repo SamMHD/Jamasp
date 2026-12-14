@@ -1829,3 +1829,22 @@ and read the rows the listing did not show before exiting.
   more Houthi attacks" (07:42Z); two Gulf News off-topic rows. Not
   alert-class, but the Mehr row is the nearest miss so far: a headline
   one sourcing step from an alert condition was marked read unseen.
+
+- **scan 2026-12-14 17:00Z:** 27 listed at 17:00:03Z / 36 marked at
+  17:00:37Z. The nine extras, found by the `items` query after the mark,
+  fall in two groups. Four were fetched at 17:00:10–11Z, after the listing
+  (three northern_miner rows, one fxempire "The Fed Does the Dollar's
+  Heavy Lifting, Pressing S&P 500 as Bitcoin Melts Below $47K"). **Five
+  were fetched BEFORE the listing (15:16Z and 16:30Z) and still not
+  printed** — presumably cluster duplicates hidden by the pre-dedup, so
+  the mark's scope is wider than the listing's even with no race:
+  investing_commodities "Oil rises after hitting 4-month lows amid
+  disruption fears, supply glut worries" (14:35Z); actionforex "Sunset
+  Market Commentary"; mining_com Rio Tinto; Gulf News Aldar; Gulf News
+  "Middle East conflict: 8 key updates UAE residents need to know this
+  evening, December 14" (14:19Z; extracted after the mark — Trump intent,
+  unconfirmed IRGC claims on Ali Al Salem and Hengam, and an Indian
+  Embassy text naming the vessel MSV Emirates 5 near Khasab on 13 Dec,
+  six rescued, two missing). Not alert-class, but a roundup row is where
+  a Saudi damage text or an on-record strike would sit, and it was
+  hidden from the listing and marked read in the same run.
