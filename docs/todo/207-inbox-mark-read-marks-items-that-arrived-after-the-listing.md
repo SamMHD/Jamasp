@@ -1816,3 +1816,16 @@ and read the rows the listing did not show before exiting.
   after the mark: Gulf News "Middle East war: 5 things UAE residents need
   to know today" (published 03:41Z) — the Houthi five-operation claim with
   "Saudi authorities had not immediately commented". Not alert-class.
+
+- **scan 2026-12-14 09:00Z:** 198 unread at 09:00:07Z (120 rows printed —
+  the 78 not printed were all 2012 `national_business` archive rows,
+  todo 209) / 203 marked at 09:00:58Z. The five extras, found by the
+  `items` query after the mark: Mehr "3 violating oil tankers catch fire
+  in Hormuz after mines hit" (published 07:03Z; extracted — an IRGC
+  Public Relations statement only, no UKMTO / operator text, so a claim
+  and not the MINE-hull alert class); investing_commodities "Dozens
+  killed in Saudi strike on detention facility in Yemen, Houthi-run
+  agency says" (07:36Z) and "Oil rebounds from 4-month lows on fear of
+  more Houthi attacks" (07:42Z); two Gulf News off-topic rows. Not
+  alert-class, but the Mehr row is the nearest miss so far: a headline
+  one sourcing step from an alert condition was marked read unseen.
