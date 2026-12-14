@@ -85,3 +85,12 @@ per brief). Both are still read whole by every brief.
   report and the stance's delta owed. The prune cannot be done inside the
   brief's 900 s cap at this size; it needs a CLI pass (`jamasp watchlist
   prune --older-than 28d`, say) or a dedicated dev session.
+
+- 14 Dec (Mon brief): prune done for the first time in two weeks, but by a
+  proxy — a script took the latest "DD Mon" each entry mentions and removed
+  the four with nothing dated after 15 Nov (`us-unannounced-strike-campaign`,
+  `post-midterm-strike-window`, `us-land-interdiction-iron-gate`,
+  `iraqi-energy-nodes-under-fire`), verified by reloading the YAML. File
+  271 KB -> 258 KB; three entries (`fed-rate-path`, `middle-east-risk-premium`,
+  `kinetic-transmission-inverted`) hold 156 KB and were still not read. The
+  CLI pass is still needed.
