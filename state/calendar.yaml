@@ -79,7 +79,7 @@ events:
       sessions.
     update_2026_12_15: >
       Tue brief (event-pending). Time confirmed on the events feed (Core PPI / PPI m/m 13:30Z, High; Empire State
-      13:30Z). Consensus NOT re-read - no preview in the delta; -0.2 / core 0.2 carried from the 12 Dec relays.
+      13:30Z). Consensus re-read on the actionforex Eco Data 12/15/26 row (fetched 03:40Z Tue): PPI -0.2% m/m (prior 0.3), 5.9% y/y (6.5); core 0.2% m/m (0.3), 5.1% y/y (5.0); Empire State 10.3 (7.8).
       Comparators going in: 2y 4.736 (Mon close), gold row 3686.5 / field 3689.6, January 85% (CME FedWatch via
       fxempire, Mon ~20:00Z), path 59bp (10 Dec). Lines as of this brief: HOT January >=95% or 'fully priced' / path
       >=66.5bp with gold DOWN >=5 on both; SOFT <=72.5% / <=51.5bp with gold UP >=5. Registered: de06ca67 (Tuesday

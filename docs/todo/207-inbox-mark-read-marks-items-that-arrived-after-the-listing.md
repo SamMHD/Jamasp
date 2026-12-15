@@ -1848,3 +1848,16 @@ and read the rows the listing did not show before exiting.
   six rescued, two missing). Not alert-class, but a roundup row is where
   a Saudi damage text or an on-record strike would sit, and it was
   hidden from the listing and marked read in the same run.
+
+## Recurrence — 2026-12-15 brief (03:30Z)
+
+`inbox` listed 124 unread at 03:30:32Z; `inbox --mark-read` at 03:39Z
+marked 141. 21 marked rows were not in the listing, and they were not late
+arrivals — most were fetched hours earlier (19:01Z Mon – 03:30Z Tue), i.e.
+hidden by the listing's dedupe and then marked read. None was alert-class,
+but one was actionforex "Eco Data 12/15/26" (00:00Z), the only row in the
+delta carrying the day's PPI consensus: the brief wrote "consensus not
+re-read" and found the row only by diffing the marked ids against the saved
+listing. Others: investing.com "Trump says US working on deal to send oil to
+China" (19:12Z), forexlive's PBOC fix estimate, CNBC's China data piece
+(a duplicate of a listed cnbc_economy row).
