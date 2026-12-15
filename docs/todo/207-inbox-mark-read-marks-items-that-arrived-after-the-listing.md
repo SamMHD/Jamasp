@@ -1913,3 +1913,15 @@ and investing_commodities "Oil prices edge lower on surplus concerns,
 even as Saudi Arabia cuts output" (09:30Z). All 196 were read from
 `items` (`read_at is null`) BEFORE the mark — unseen after it: 0. None
 alert-class.
+
+## Recurrence — 2026-12-15 scan (15:00Z)
+
+`inbox` counted 173 unread at 15:00:07Z; `inbox --mark-read` marked 178
+at 15:01:28Z. Of the five uncounted rows, three were late arrivals
+(fetched 15:00:38Z: investing_commodities "Oil slips as supply glut
+fears outweigh Middle East risks" and "European Commission proposes new
+recycling rules to boost industry, security", marketwatch_top "AI boom
+adds to stubborn U.S. inflation, wholesale-price report shows") and two
+were clustered duplicates already in `items` at the listing. All 178
+were read from `items` (`read_at is null`) BEFORE the mark — unseen
+after it: 0. None alert-class.
