@@ -1884,3 +1884,17 @@ dhow; both already in the stance) and "UK warns over Iran chemical
 weapons reports as Gulf attacks escalate" (a Streeting interview, no
 act). None alert-class; found only by querying `items` on the max
 `read_at`.
+
+## Recurrence — 2026-12-15 scan (09:00Z)
+
+`inbox` counted 224 unread at 09:00:05Z (120 printed, 104 behind the
+display cap); `inbox --mark-read` at 09:00:57Z marked 258. Of the 34
+uncounted rows, 28 were late arrivals (fetched 09:00:30Z–09:00:32Z: 19
+`national_business` 2012 archive rows — todo 209 — eight gulf_news, one
+marketwatch_top) and six were not (published 06:27Z–08:00Z, fetched by
+08:16Z): investing_commodities "Oil little changed on surplus concerns,
+even as Saudi Arabia cuts output" (08:00Z, topic `gold`), actionforex
+"Sunrise Market Commentary", forexlive "What are the main events for
+today?" and "FX option expiries…", a mehr_en duplicate and one gulf_news
+row. This time all 258 were read from `items` (`read_at is null`) BEFORE
+the mark — unseen after it: 0. None alert-class.
