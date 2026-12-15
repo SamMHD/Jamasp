@@ -1861,3 +1861,12 @@ re-read" and found the row only by diffing the marked ids against the saved
 listing. Others: investing.com "Trump says US working on deal to send oil to
 China" (19:12Z), forexlive's PBOC fix estimate, CNBC's China data piece
 (a duplicate of a listed cnbc_economy row).
+
+## Recurrence — 2026-12-15 scan (05:00Z)
+
+`inbox` listed 6 unread at 05:00:05Z; `inbox --mark-read` at 05:00:14Z
+marked 12. The six unlisted rows were not late arrivals (published
+04:21Z–04:48Z, one gulf_news row dated 2025-07-05): actionforex "China
+Industrial Output Slows to 4.6%…" (04:33Z) and "GBP/USD Sinks Below
+Support…" (04:39Z), plus four gulf_news rows. None alert-class; found only
+by querying `items` on the max `read_at`.
