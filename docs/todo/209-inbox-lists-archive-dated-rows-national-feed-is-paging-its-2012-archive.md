@@ -265,3 +265,12 @@ rows were marked read with the rest.
   first burst since Fri 11 Dec. `items` now holds 2,847
   `national_business` rows dated before 2020. All 30 lines were read;
   nothing alert-class was displaced.
+
+- **scan 2026-12-15 07:00Z:** the largest burst so far — 86 archive rows
+  in the 113-line listing (76% of the delta; `published_at` 2012-08-21 →
+  2012-08-31), and 33 more arrived unlisted in the 07:00:12Z ingest
+  (through 2012-09-01), so the close-out marked **119** archive rows
+  (fetched 06:00:34Z–07:00:12Z Tue; 59 of the 159 marked rows carry the
+  doubled host in `url`). `items` now holds 3,591 `national_business`
+  rows dated before 2020 (2,847 on 13 Dec). All 113 lines were read;
+  the 27 live rows held nothing alert-class.

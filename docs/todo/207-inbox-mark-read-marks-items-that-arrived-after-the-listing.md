@@ -1870,3 +1870,17 @@ marked 12. The six unlisted rows were not late arrivals (published
 Industrial Output Slows to 4.6%…" (04:33Z) and "GBP/USD Sinks Below
 Support…" (04:39Z), plus four gulf_news rows. None alert-class; found only
 by querying `items` on the max `read_at`.
+
+## Recurrence — 2026-12-15 scan (07:00Z)
+
+`inbox` listed 113 unread at 07:00:05Z; `inbox --mark-read` at 07:00:44Z
+marked 159. Of the 46 unlisted rows, 45 were late arrivals (fetched
+07:00:11Z–07:00:12Z: 33 `national_business` 2012 archive rows — todo 209 —
+four mining_weekly, seven gulf_news, one fxempire DXY forecast) and one
+was not: gulf_news "US/Israel-Iran war: What UAE residents need to know
+today (Dec. 15, 2026)", fetched 05:31:03Z. Two were read by `extract`
+after the mark — that digest (Riyadh intercept, the *MSV Emirates 5*
+dhow; both already in the stance) and "UK warns over Iran chemical
+weapons reports as Gulf attacks escalate" (a Streeting interview, no
+act). None alert-class; found only by querying `items` on the max
+`read_at`.
