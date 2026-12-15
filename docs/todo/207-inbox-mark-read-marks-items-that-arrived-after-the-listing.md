@@ -1898,3 +1898,18 @@ even as Saudi Arabia cuts output" (08:00Z, topic `gold`), actionforex
 today?" and "FX option expiries…", a mehr_en duplicate and one gulf_news
 row. This time all 258 were read from `items` (`read_at is null`) BEFORE
 the mark — unseen after it: 0. None alert-class.
+
+## Recurrence — 2026-12-15 scan (11:00Z)
+
+`inbox` counted 148 unread at 11:00:06Z (120 printed, 28 behind the
+display cap); `inbox --mark-read` marked 196. Of the 48 uncounted rows,
+36 were late arrivals (fetched 11:00:28Z: 27 `national_business` 2012
+archive rows — todo 209 — seven gulf_news, investing_commodities "Oil
+holds near 4-month lows as supply glut fears outweigh Middle East risks",
+fxempire "Brent Crude Oil Falls to $85 as War Risk Fades and Supply
+Returns") and 12 were not (published 09:30Z–10:08Z, already in `items`
+at the listing): eleven actionforex "Daily Outlook / Daily Report" rows
+and investing_commodities "Oil prices edge lower on surplus concerns,
+even as Saudi Arabia cuts output" (09:30Z). All 196 were read from
+`items` (`read_at is null`) BEFORE the mark — unseen after it: 0. None
+alert-class.
