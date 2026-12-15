@@ -35,6 +35,15 @@ events:
       Sun 13 Dec: he would veto a defence bill with Iran restrictions - 'we may go offensive and just finish it all
       off' (intent, half of Friday's drain reversed). Also Mon 14 Dec: a White House panel hears the DoJ case for
       removing Governor Cook (CNBC; no time) - Fed-independence channel, marker only.
+    update_2026_12_15: >
+      Tue brief. Day one produced no Iran arrangement sentence. Trump (Gulf News, extracted by subagent; the article
+      does not date each remark): 'All wars must end ... Sometimes you have to go to war to end a war, as in the case
+      of Iran ... We hit them very hard', 'we're doing very well with respect to Iran' - retrospective, and the
+      article says it is 'not an announcement that the Iran war is over'; no Beijing sentence on Iran read; a US-India
+      interim trade deal was signed; 'Xi, Trump split on tariffs ahead of trade talks' (investing.com headline, 403).
+      Tehran's half moved away: Rezaei (national TV, Mon evening) wants seven conditions accepted 'clearly and in
+      writing' before talks. Brent settled flat (84.78). Day two is 'G20 Meetings' Tue 15 Dec 16:15Z - 17:00Z scan
+      marker; the Trump-Xi slot is still undated. The Cook panel's outcome was in no text read.
   - date: 2026-12-18
     time_dubai: "Thu 17 Dec 16:00 (12:00Z) BoE; 17:15 (13:15Z) ECB, press conference 17:45 (13:45Z); Fri 18 Dec ~09:00 (~05:00Z, tentative) BoJ, Ueda 10:30 (06:30Z)"
     title: BoE, ECB and BoJ - times read 12 Dec; three hikes expected against a dollar at its 52-week high
@@ -68,6 +77,14 @@ events:
       then the actionforex front (rule 14) for the January figure in both units and any path figure, and mark the
       2y's sign with gold on the CNBC field - 'in progress', never an increment. The Wed and Thu briefs count the
       sessions.
+    update_2026_12_15: >
+      Tue brief (event-pending). Time confirmed on the events feed (Core PPI / PPI m/m 13:30Z, High; Empire State
+      13:30Z). Consensus NOT re-read - no preview in the delta; -0.2 / core 0.2 carried from the 12 Dec relays.
+      Comparators going in: 2y 4.736 (Mon close), gold row 3686.5 / field 3689.6, January 85% (CME FedWatch via
+      fxempire, Mon ~20:00Z), path 59bp (10 Dec). Lines as of this brief: HOT January >=95% or 'fully priced' / path
+      >=66.5bp with gold DOWN >=5 on both; SOFT <=72.5% / <=51.5bp with gold UP >=5. Registered: de06ca67 (Tuesday
+      not a FOR session, 0.5) and the band 50553eae (row inside 3570-3815, 0.6). Williams 18:15Z the same day,
+      venue unverified.
   - date: 2026-12-10
     time_dubai: "Thu 10 Dec 17:30 (13:30Z) - US CPI (Nov); jobless claims; SNB 12:30 (08:30Z)"
     title: November CPI - the morning after the FOMC; the first print the new dots are tested against
