@@ -294,3 +294,13 @@ rows were marked read with the rest.
   rows dated before 2020 (3,800 two hours earlier). The 51 live rows —
   30 printed, 21 uncounted (todo 207) — were read from `items`; nothing
   alert-class.
+
+- **scan 2026-12-15 13:00Z:** still paging — **140** archive rows in a
+  180-row count (80 of the 120 printed lines, and all 60 rows behind the
+  "+60 more unread" display cap), `published_at` 2012-10-02 →
+  2012-10-20, fetched 11:30:55Z → 12:31:16Z (61 with the doubled host in
+  `url`). `items` now holds 4,085 `national_business` rows dated before
+  2020 (3,945 two hours earlier). No ingest landed between the listing
+  and the mark, so todo 207 did not recur (181 marked = 180 listed + one
+  clustered duplicate). The 41 live rows were read from `items`; nothing
+  alert-class.
