@@ -1925,3 +1925,14 @@ adds to stubborn U.S. inflation, wholesale-price report shows") and two
 were clustered duplicates already in `items` at the listing. All 178
 were read from `items` (`read_at is null`) BEFORE the mark — unseen
 after it: 0. None alert-class.
+
+- **16 Dec 03:39Z (Wed brief) — recurrence.** Listing printed 114, `--mark-read`
+  marked 126. No ingest tick fell between the two (0 rows with `fetched_at`
+  after the 03:30:47Z listing): all 12 extra rows were already in `items` at
+  the listing and hidden from it (fetched 15 Dec 21:30Z – 16 Dec 02:16Z; among
+  them investing_commodities "Oil settles at over four-month low as supply glut
+  fears outweigh Middle East risks", forexlive "South Korea buys gold for first
+  time in 13 years…", the two PBOC fixing rows, actionforex "Eco Data
+  12/16/26"). Read from `items` after the mark; none alert-class, none changes
+  the brief. So the count gap here is listing-side filtering, not late
+  arrivals.
