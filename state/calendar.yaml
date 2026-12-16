@@ -2753,3 +2753,14 @@ events:
       and the regional pages for venue and title; a policy venue gets a deepdive at speaking time +60, otherwise the
       15:00Z and 19:00Z scans mark the relay lines. Waller and Cook land at or after the last scan slot (todo-189) -
       the Sat 12 Dec brief reads them.
+  - date: 2026-12-21
+    time_dubai: "week of Mon 21 Dec - undated (Trump: Eisenkot 'expected to visit the US next week'; investinglive wrap + Gulf News, 15 Dec) - a participant's announcement, not a schedule (rule 16)"
+    title: Eisenkot's US visit - Trump's stated gate for the Iran decision
+    why: >
+      Added 16 Dec by the Wed brief. Trump (G20, Tue 15 Dec) said he will decide how to deal with Iran after meeting
+      Israel's new prime minister. The gate sits just after the two weekly negatives (bffbf800, f671c9d9) close on
+      Sun 20 Dec; their successors must quote it. No wakeup booked on an undated visit.
+    action: >
+      Mon 21 Dec brief: find the visit date from a White House / PMO text or a wire relay; book a deepdive at the
+      meeting readout +60 only once a host-published time exists; write the week-seven successors with the gate
+      named as breaker.
