@@ -312,3 +312,12 @@ rows were marked read with the rest.
   `url`). `items` now holds 4,198 `national_business` rows dated before
   2020 (4,085 two hours earlier). The 65 live rows were read from
   `items` before the mark; nothing alert-class.
+
+- **scan 2026-12-16 07:00Z:** still paging — **101** archive rows in a
+  133-row unread count (92 of the 120 printed lines, all 9 behind the
+  display cap), `published_at` 2012-10-24 → 2012-11-10, fetched
+  05:30:52Z → 06:31:29Z (48 with the doubled host in `url`). `items` now
+  holds 4,299 `national_business` rows dated before 2020. The 32 live
+  rows were read from `items` (two landed at 07:00:26Z after the 07:00:06Z
+  listing, two were listing-hidden — todo 207 both ways); nothing
+  alert-class.
