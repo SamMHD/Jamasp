@@ -1936,3 +1936,12 @@ after it: 0. None alert-class.
   12/16/26"). Read from `items` after the mark; none alert-class, none changes
   the brief. So the count gap here is listing-side filtering, not late
   arrivals.
+- **16 Dec 11:00Z (scan) — recurrence, same cause.** Listing printed 65 at
+  11:00:07Z, `--mark-read` marked 73 at 11:00:26Z. All 8 extra rows were
+  fetched 09:15Z–10:31Z (before the listing) and every one carries a
+  `cluster_id` different from its own `id` — i.e. they are non-lead cluster
+  members the listing dedupes away (five actionforex daily FX outlooks, two
+  Gulf News IPL live-blog revisions, investing_commodities "Gold prices slip
+  amid firmer dollar, Fed rate hike expectations"). Read from `items` after
+  the mark; none alert-class. The 5 rows unread after the mark arrived on the
+  next ingest tick and stay for the 13:00Z scan.
