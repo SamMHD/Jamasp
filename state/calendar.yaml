@@ -61,6 +61,18 @@ events:
       sign); no deepdive for either. BoJ - deepdive wakeup Fri 18 Dec 07:30Z (presser +60), reading Thursday's two
       decisions with it; the Thu 17 Dec brief re-verifies the BoJ time and rebooks if it moved; the Fri 18 Dec brief
       reads an early print.
+    update_2026_12_17: >
+      Thu brief (event-pending). Feed re-read: BoE 12:00Z, ECB 13:15Z / presser 13:45Z, BoJ Policy Rate Fri 18 Dec
+      03:30Z with the press conference 06:30Z - the BoJ decision slot still disagrees with the relays' ~05:00Z
+      (no BoJ time sentence in any page read today), so #89 at 07:30Z (after both, presser +60) stands. Pricing as
+      read: BoE hike ~74% (investinglive, Wed, from above 80%) / 'close to 80%' (CNBC), Goldman and Deutsche 5-4,
+      ING 6-3, Reuters poll 34 of 60 for a hike, a hold 'the surprise'; UK CPI 3.6% vs 3.7%, services 3.7%,
+      unemployment 4.7%. ECB 97.3% for 2.75% (LSEG via CNBC), ~50% for another in early 2027; 38 of 73 economists
+      see a March hike, 34 call this the last; the first 2029 inflation forecast is the tell. Comparators going in:
+      DXY 106.618 (Wed close, +0.85%, highest since March 2025), EURUSD 1.0667, sterling under 1.28, USDJPY 162.22,
+      gold row 3676.5 / field 3638.8. Gold was signed by the dollar on Mon, Tue and Wed with Fed pricing unmoved, so
+      both decisions reach gold through DXY: foreign-CB leg needs Friday's DXY close <=106.318 with gold up >=5 on
+      both bases.
   - date: 2026-12-15
     time_dubai: "Tue 15 Dec 17:30 (13:30Z) US PPI (Nov) + Empire State; Wed 16 Dec 17:30 (13:30Z) US retail sales (Nov), 18:15 industrial production, 18:45 flash PMIs"
     title: PPI and retail sales - the two dated sessions of the rates re-earn test after a hawkish Fed chorus
