@@ -1945,3 +1945,13 @@ after it: 0. None alert-class.
   amid firmer dollar, Fed rate hike expectations"). Read from `items` after
   the mark; none alert-class. The 5 rows unread after the mark arrived on the
   next ingest tick and stay for the 13:00Z scan.
+- **17 Dec 03:38Z (Thu brief) — recurrence, same cause.** Listing printed 103
+  (03:30:24Z, and 103 again on a re-list at 03:38:43Z with no new ids);
+  `--mark-read` marked 118. All 15 extra rows are non-lead cluster members
+  (`cluster_id` ≠ `id`), fetched 16 Dec 19:16Z – 17 Dec 03:30Z. Read from
+  `items` after the mark: Mehr "Four tankers explode in east and west of Strait
+  of Hormuz" (the IRGC claim the brief already carries as a claim, via the oil
+  settle piece), investing_commodities "Oil settles 3% higher…", two revised
+  Maritime Executive titles, actionforex "Eco Data 12/17/26". None alert-class,
+  none changes the brief. A re-list immediately before the mark is a cheap
+  check that the gap is dedupe, not late arrivals.
