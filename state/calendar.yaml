@@ -13,6 +13,20 @@
 # (wakeup #30 cancelled → #32 at 19 Aug 18:45Z). Trust-but-verify the
 # hand-built entries below against the feed for another week.
 events:
+  - date: 2026-12-22
+    time_dubai: "Tue 22 Dec - Eisenkot-Trump meeting, Mar-a-Lago (hour UNREAD; a US-afternoon slot lands Wed 23 Dec early morning Dubai)"
+    title: Israeli PM Eisenkot meets Trump - the stated decision point on Iran
+    why: >
+      Added 18 Dec (Fri brief). Israeli prime minister's office via Gulf News (extracted by subagent): Eisenkot meets
+      Trump at Mar-a-Lago on Tuesday 22 Dec, invited by phone last week. The stance carries 'Trump decides after
+      meeting Eisenkot' as the intent marker for the major-combat class (bffbf800's successor) and for the drain. A
+      participant's announcement, not a host schedule (rule 16) - no hour, timing claims cap at 0.5. It lands in a
+      holiday-thinned week with the tanker count at its wartime daily high (Reuters: at least eight on 16-17 Dec).
+    action: >
+      No wakeup - no hour to book off, and a US-afternoon meeting falls in the 19:00Z-03:30Z blind window: the Wed
+      23 Dec brief reads the readout (White House / PMO on record first, then officials to the wires) before any
+      level is written. The Mon 21 Dec brief checks for a published hour and books a deepdive only if one prints
+      inside scan hours. Scans alert only on the stance's listed classes.
   - date: 2026-12-14
     time_dubai: "week of 14 Dec - G20 summit, Florida; Trump-Xi dinner at its end (days and hour UNVERIFIED)"
     title: G20 summit and a Trump-Xi dinner - the drain channel's next venue
@@ -73,6 +87,16 @@ events:
       gold row 3676.5 / field 3638.8. Gold was signed by the dollar on Mon, Tue and Wed with Fed pricing unmoved, so
       both decisions reach gold through DXY: foreign-CB leg needs Friday's DXY close <=106.318 with gold up >=5 on
       both bases.
+    outcome: >
+      18 Dec (Fri brief). BoE HELD at 4.00% on a 4-5 vote (Greene, Lombardelli, Mann, Pill for a hike; Bailey with the
+      hold) against ~74-84% priced - 'a further increase as soon as February is possible'; pricing through June ~43bp
+      from 53bp; sterling 1.2783 -> 1.2720-30. ECB +25bp to 2.75% with projections revised up in every year (2027
+      headline 3.1%, core above 2% through 2029), no pre-commitment; a sources story names March as the first
+      opportunity; ~one more hike priced by June. BoJ +25bp to 1.50% on a 7-2 vote (Asada, Sato for a hold), first relay
+      post 02:53Z Fri against the feed's 03:30Z and the relays' ~05:00Z; 'will continue to raise rates', no timetable.
+      Tape: DXY 106.045 Thu (-0.54%) with Nasdaq +4.14% - the wrap: 'the FX market followed the risk trade' - gold
+      +37.7 row / +95.8 field. The foreign-CB leg needed all three hikes: CLOSED, no step. 'Intervention talk' on
+      USDJPY in the wrap, no text. #89 (07:30Z) reads Ueda.
   - date: 2026-12-15
     time_dubai: "Tue 15 Dec 17:30 (13:30Z) US PPI (Nov) + Empire State; Wed 16 Dec 17:30 (13:30Z) US retail sales (Nov), 18:15 industrial production, 18:45 flash PMIs"
     title: PPI and retail sales - the two dated sessions of the rates re-earn test after a hawkish Fed chorus
