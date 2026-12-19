@@ -1,8 +1,8 @@
 {
- "fitted_at": "2026-12-17T23:35:34Z",
+ "fitted_at": "2026-12-18T23:37:42Z",
  "fits": {
   "technical": {
-   "n": 7227,
+   "n": 7249,
    "horizon_hours": 24,
    "ridge_alpha": 1.0,
    "flags": [
@@ -33,42 +33,42 @@
    ],
    "coefficients": {
     "sma50@1d": {
-     "beta": 0.1537377895493035,
-     "se": 0.04771219651752716,
-     "multiplier": 1.9879598546779096,
-     "observations": 7227,
+     "beta": 0.15331111971105724,
+     "se": 0.04766172412482017,
+     "multiplier": 1.979100629718365,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "sma50@4h": {
-     "beta": -0.009808960775193276,
-     "se": 0.031233851706137402,
+     "beta": -0.013274890096589397,
+     "se": 0.03085696022357958,
      "multiplier": 0.25,
-     "observations": 7106,
+     "observations": 7128,
      "fitted": true,
      "pinned": false
     },
     "sma50@1w": {
-     "beta": -0.26827839050609087,
-     "se": 0.07128300736769515,
+     "beta": -0.2687806896991112,
+     "se": 0.0713759575428314,
      "multiplier": 0.25,
-     "observations": 7227,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "sma200@1d": {
-     "beta": 0.4285585949188976,
-     "se": 0.05058552114427485,
+     "beta": 0.4289795778238867,
+     "se": 0.05058355251646445,
      "multiplier": 3.0,
-     "observations": 7227,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "sma200@4h": {
-     "beta": 0.020589041757197595,
-     "se": 0.02377116679182347,
-     "multiplier": 0.26623375150369055,
-     "observations": 6704,
+     "beta": 0.01927309445753997,
+     "se": 0.023663400666263948,
+     "multiplier": 0.25,
+     "observations": 6726,
      "fitted": true,
      "pinned": false
     },
@@ -76,255 +76,255 @@
      "beta": 0.0,
      "se": 0.0,
      "multiplier": 0.25,
-     "observations": 7227,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "macd@1d": {
-     "beta": -0.1865717908210175,
-     "se": 0.025588129426939235,
+     "beta": -0.18691073652426318,
+     "se": 0.02552321032899224,
      "multiplier": 0.25,
-     "observations": 7227,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "macd@4h": {
-     "beta": -0.1398949469631646,
-     "se": 0.020048105428183048,
+     "beta": -0.13973390312765466,
+     "se": 0.01999222874436331,
      "multiplier": 0.25,
-     "observations": 7139,
+     "observations": 7161,
      "fitted": true,
      "pinned": false
     },
     "macd@1w": {
-     "beta": -0.324026048041396,
-     "se": 0.033598145680822346,
+     "beta": -0.32351175088725515,
+     "se": 0.0335282968950542,
      "multiplier": 0.25,
-     "observations": 7227,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "adx@1d": {
-     "beta": -0.0972855603992348,
-     "se": 0.0455321168315085,
+     "beta": -0.09681047770775109,
+     "se": 0.045461609935816494,
      "multiplier": 0.25,
-     "observations": 7227,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "adx@4h": {
-     "beta": -0.04463980758446156,
-     "se": 0.031687104872962515,
+     "beta": -0.042029416162991794,
+     "se": 0.03147740993971422,
      "multiplier": 0.25,
-     "observations": 7106,
+     "observations": 7128,
      "fitted": true,
      "pinned": false
     },
     "adx@1w": {
-     "beta": -0.13676893095878428,
-     "se": 0.04209191110598348,
+     "beta": -0.1359163922417863,
+     "se": 0.042071381663068126,
      "multiplier": 0.25,
-     "observations": 7227,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "rsi14@1d": {
-     "beta": -0.27658427631145094,
-     "se": 0.0541679820924701,
+     "beta": -0.27831135369304033,
+     "se": 0.05398079993074862,
      "multiplier": 0.25,
-     "observations": 7227,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "rsi14@4h": {
-     "beta": -0.10977777630010946,
-     "se": 0.035363254585927636,
+     "beta": -0.10987848966335846,
+     "se": 0.03526097867802811,
      "multiplier": 0.25,
-     "observations": 7202,
+     "observations": 7224,
      "fitted": true,
      "pinned": false
     },
     "rsi14@1w": {
-     "beta": -0.1944762639157875,
-     "se": 0.07261394195441143,
+     "beta": -0.1926851793171682,
+     "se": 0.0725079545600313,
      "multiplier": 0.25,
-     "observations": 7227,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "stoch@1d": {
-     "beta": 0.02139374498447922,
-     "se": 0.016071909072953947,
-     "multiplier": 0.276639245920225,
-     "observations": 7227,
+     "beta": 0.02305061581737486,
+     "se": 0.01583375955691619,
+     "multiplier": 0.2975615099905404,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "stoch@4h": {
-     "beta": -0.044223218273539894,
-     "se": 0.01373212936350182,
+     "beta": -0.04481097137312092,
+     "se": 0.013674738431888626,
      "multiplier": 0.25,
-     "observations": 7206,
+     "observations": 7228,
      "fitted": true,
      "pinned": false
     },
     "stoch@1w": {
-     "beta": -0.01586891399761724,
-     "se": 0.02305720722086653,
+     "beta": -0.015580263558228655,
+     "se": 0.02302884718697749,
      "multiplier": 0.25,
-     "observations": 7227,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "willr@1d": {
-     "beta": 0.021393744985614502,
-     "se": 0.016071909072951095,
-     "multiplier": 0.27663924593490513,
-     "observations": 7227,
+     "beta": 0.023050615816609304,
+     "se": 0.015833759556944334,
+     "multiplier": 0.29756150998065783,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "willr@4h": {
-     "beta": -0.044223218273299406,
-     "se": 0.013732129363492314,
+     "beta": -0.0448109713730379,
+     "se": 0.01367473843187368,
+     "multiplier": 0.25,
+     "observations": 7228,
+     "fitted": true,
+     "pinned": false
+    },
+    "willr@1w": {
+     "beta": -0.015580263560641282,
+     "se": 0.023028847186994057,
+     "multiplier": 0.25,
+     "observations": 7249,
+     "fitted": true,
+     "pinned": false
+    },
+    "fib618@1d": {
+     "beta": 0.026352472016327268,
+     "se": 0.035638258506290786,
+     "multiplier": 0.34018533072123525,
+     "observations": 7249,
+     "fitted": true,
+     "pinned": false
+    },
+    "fib618@4h": {
+     "beta": -0.08221635090460959,
+     "se": 0.019387320113984585,
+     "multiplier": 0.25,
+     "observations": 6976,
+     "fitted": true,
+     "pinned": false
+    },
+    "fib618@1w": {
+     "beta": 0.013213677204949871,
+     "se": 0.016734939023019903,
+     "multiplier": 0.25,
+     "observations": 7249,
+     "fitted": true,
+     "pinned": false
+    },
+    "fib50@1d": {
+     "beta": -0.18952911371536138,
+     "se": 0.032911007092408025,
+     "multiplier": 0.25,
+     "observations": 7249,
+     "fitted": true,
+     "pinned": false
+    },
+    "fib50@4h": {
+     "beta": -0.031858868356616915,
+     "se": 0.023553410531508428,
+     "multiplier": 0.25,
+     "observations": 6976,
+     "fitted": true,
+     "pinned": false
+    },
+    "fib50@1w": {
+     "beta": 0.049154932932064875,
+     "se": 0.028432845893257525,
+     "multiplier": 0.6345433971323171,
+     "observations": 7249,
+     "fitted": true,
+     "pinned": false
+    },
+    "pivot@1d": {
+     "beta": -0.022619517531922942,
+     "se": 0.014581605112660233,
+     "multiplier": 0.25,
+     "observations": 7249,
+     "fitted": true,
+     "pinned": false
+    },
+    "pivot@4h": {
+     "beta": -0.014902738514410183,
+     "se": 0.010221059791795955,
+     "multiplier": 0.25,
+     "observations": 7244,
+     "fitted": true,
+     "pinned": false
+    },
+    "pivot@1w": {
+     "beta": -0.0289510123207807,
+     "se": 0.016134317892614203,
+     "multiplier": 0.25,
+     "observations": 7249,
+     "fitted": true,
+     "pinned": false
+    },
+    "bollinger@1d": {
+     "beta": -0.022708082378560635,
+     "se": 0.03495339992946263,
+     "multiplier": 0.25,
+     "observations": 7249,
+     "fitted": true,
+     "pinned": false
+    },
+    "bollinger@4h": {
+     "beta": 0.009394075414443964,
+     "se": 0.02888275140060368,
      "multiplier": 0.25,
      "observations": 7206,
      "fitted": true,
      "pinned": false
     },
-    "willr@1w": {
-     "beta": -0.015868913997402728,
-     "se": 0.02305720722085314,
-     "multiplier": 0.25,
-     "observations": 7227,
-     "fitted": true,
-     "pinned": false
-    },
-    "fib618@1d": {
-     "beta": 0.02679055971219939,
-     "se": 0.035650801159613,
-     "multiplier": 0.3464246321502093,
-     "observations": 7227,
-     "fitted": true,
-     "pinned": false
-    },
-    "fib618@4h": {
-     "beta": -0.08323363630285223,
-     "se": 0.019446304441019947,
-     "multiplier": 0.25,
-     "observations": 6954,
-     "fitted": true,
-     "pinned": false
-    },
-    "fib618@1w": {
-     "beta": 0.014127910062490987,
-     "se": 0.016572895739566468,
-     "multiplier": 0.25,
-     "observations": 7227,
-     "fitted": true,
-     "pinned": false
-    },
-    "fib50@1d": {
-     "beta": -0.19030701566666436,
-     "se": 0.032978160045344,
-     "multiplier": 0.25,
-     "observations": 7227,
-     "fitted": true,
-     "pinned": false
-    },
-    "fib50@4h": {
-     "beta": -0.03335523103473461,
-     "se": 0.023763335426832292,
-     "multiplier": 0.25,
-     "observations": 6954,
-     "fitted": true,
-     "pinned": false
-    },
-    "fib50@1w": {
-     "beta": 0.04880439104515394,
-     "se": 0.028161105439470445,
-     "multiplier": 0.6310821198496127,
-     "observations": 7227,
-     "fitted": true,
-     "pinned": false
-    },
-    "pivot@1d": {
-     "beta": -0.022215919005512456,
-     "se": 0.01463758265902878,
-     "multiplier": 0.25,
-     "observations": 7227,
-     "fitted": true,
-     "pinned": false
-    },
-    "pivot@4h": {
-     "beta": -0.015529532524196143,
-     "se": 0.010253370706834313,
-     "multiplier": 0.25,
-     "observations": 7222,
-     "fitted": true,
-     "pinned": false
-    },
-    "pivot@1w": {
-     "beta": -0.02916049963392737,
-     "se": 0.016187257541938303,
-     "multiplier": 0.25,
-     "observations": 7227,
-     "fitted": true,
-     "pinned": false
-    },
-    "bollinger@1d": {
-     "beta": -0.019996802150355635,
-     "se": 0.035259548683328215,
-     "multiplier": 0.25,
-     "observations": 7227,
-     "fitted": true,
-     "pinned": false
-    },
-    "bollinger@4h": {
-     "beta": 0.007680583839153653,
-     "se": 0.028978711467004186,
-     "multiplier": 0.25,
-     "observations": 7184,
-     "fitted": true,
-     "pinned": false
-    },
     "bollinger@1w": {
-     "beta": -0.024950783202840596,
-     "se": 0.0655369305359506,
+     "beta": -0.024812612513988908,
+     "se": 0.06553980705205076,
      "multiplier": 0.25,
-     "observations": 7227,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "atr14@1d": {
-     "beta": 0.0791503506157556,
-     "se": 0.01590685999045499,
-     "multiplier": 1.0234810840528046,
-     "observations": 7227,
+     "beta": 0.07930718675284669,
+     "se": 0.015875247691846908,
+     "multiplier": 1.0237802942119578,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "atr14@4h": {
-     "beta": 0.07798051457486674,
-     "se": 0.010163081623878968,
-     "multiplier": 1.0083541130415778,
-     "observations": 7069,
+     "beta": 0.07730415874458134,
+     "se": 0.010092078799840143,
+     "multiplier": 0.9979231091625451,
+     "observations": 7091,
      "fitted": true,
      "pinned": false
     },
     "atr14@1w": {
-     "beta": -0.13942420026611826,
-     "se": 0.020903132031761206,
+     "beta": -0.1395860223764133,
+     "se": 0.020909081096575608,
      "multiplier": 0.25,
-     "observations": 7227,
+     "observations": 7249,
      "fitted": true,
      "pinned": false
     },
     "gvz@1d": {
-     "beta": 0.027806219624063724,
-     "se": 0.01045593294267658,
-     "multiplier": 0.3595579752060133,
-     "observations": 1786,
+     "beta": 0.027189015554160798,
+     "se": 0.010336339054065493,
+     "multiplier": 0.35098431154945864,
+     "observations": 1808,
      "fitted": true,
      "pinned": false
     },
@@ -339,7 +339,7 @@
    }
   },
   "theme": {
-   "n": 1671,
+   "n": 1693,
    "horizon_hours": 24,
    "ridge_alpha": 1.0,
    "flags": [
@@ -347,50 +347,50 @@
    ],
    "coefficients": {
     "rates_dollar": {
-     "beta": 0.019687153499274725,
-     "se": 0.013653266578296547,
-     "multiplier": 0.8668866976703085,
-     "observations": 1486,
+     "beta": 0.017553657475081093,
+     "se": 0.013498114358061324,
+     "multiplier": 0.7849335440064251,
+     "observations": 1506,
      "fitted": true,
      "pinned": false
     },
     "geopolitics": {
-     "beta": 0.05627541222752375,
-     "se": 0.014584181452233402,
-     "multiplier": 2.4779817086177833,
-     "observations": 1470,
+     "beta": 0.055726430732989524,
+     "se": 0.014405030254676177,
+     "multiplier": 2.4918763985322645,
+     "observations": 1490,
      "fitted": true,
      "pinned": false
     },
     "physical_cb": {
-     "beta": 0.025993228948819037,
-     "se": 0.013515648008019722,
+     "beta": 0.02670474043904889,
+     "se": 0.013334598001077329,
      "multiplier": 1.0,
-     "observations": 91,
+     "observations": 92,
      "fitted": true,
      "pinned": true
     },
     "etf_flows": {
-     "beta": 0.0030541512358108025,
-     "se": 0.013504310838308678,
+     "beta": 0.0030865787589128366,
+     "se": 0.013347139313423628,
      "multiplier": 1.0,
      "observations": 48,
      "fitted": false,
      "pinned": false
     },
     "supply_mining": {
-     "beta": -0.018034639147587416,
-     "se": 0.013514501478871562,
+     "beta": -0.01781994916867026,
+     "se": 0.01335429664526176,
      "multiplier": 0.25,
-     "observations": 560,
+     "observations": 565,
      "fitted": true,
      "pinned": false
     },
     "other": {
-     "beta": 0.00854095729300683,
-     "se": 0.013813711654343514,
-     "multiplier": 0.37608495626097466,
-     "observations": 1185,
+     "beta": 0.008744794163621847,
+     "se": 0.013641174489162444,
+     "multiplier": 0.3910343063377274,
+     "observations": 1202,
      "fitted": true,
      "pinned": false
     }

@@ -13,6 +13,27 @@
 # (wakeup #30 cancelled → #32 at 19 Aug 18:45Z). Trust-but-verify the
 # hand-built entries below against the feed for another week.
 events:
+  - date: 2026-12-23
+    time_dubai: "Wed 23 Dec 17:30 (13:30Z) - US core PCE (Nov), Q3 GDP third estimate, durable goods, income/spending; new home sales 19:00 (15:00Z); Thu 24 Dec 17:30 jobless claims; Fri 25 Dec Christmas"
+    title: Core PCE in a holiday-thinned week - the only tier-1 print before the January FOMC pricing is dated again
+    why: >
+      Added 19 Dec (Sat brief). Date, time and consensus from the actionforex calendar Summary 12/21-12/25 and its
+      Economics Week Ahead (one relay, two pages; Trading Economics extracted no rows and MarketWatch returned 401 for
+      the second Saturday running; the events feed ended 18 Dec) - SINGLE-SOURCE until the Sun 20 Dec brief re-runs
+      `jamasp calendar` after the ~06:30Z refresh (rule 16). Consensus as read: core PCE 0.2% m/m (prior 0.3) / 3.3% y/y,
+      headline 0.3% / 3.8%, GDP Q3 third estimate 4.3% (prior 4.3), durable goods -0.5% (prior 0.2), income 0.3 /
+      spending 0.3, new home sales 655K; the week-ahead's own estimate is core +0.23% m/m, 3.34% y/y. Claims Thu 24 Dec
+      13:30Z (190K, prior 181K; no holiday shift noted). FOMC minutes Wed 30 Dec (one weekly only, no time). The stance
+      has had no dated January or path sentence since 14-16 Dec (85% / 'exactly 50 bps through June'), and the rates
+      re-earn line closed at 1 of 2 on Fri 18 Dec with no step - this print is the next thing that can move the HOT /
+      SOFT lines, on a tape the dollar has signed four sessions in five. US early-close and Globex hours for 24-25 Dec
+      were on no page read.
+    action: >
+      Deepdive #90 at print+45 (Wed 23 Dec 14:15Z): investinglive print post body -> CNBC PCE article --fresh ->
+      actionforex front; January odds in both units and any path figure (first dated level = comparator); the stance's
+      flip lines as of the run on the CNBC @GC.1 field and the 21:59Z row; retained-fraction claim if the 2y's print+45
+      move is >=4bp, else a settle band, scored by the Thu 24 Dec brief. The Sun 20 Dec brief re-verifies the slot and
+      the holiday hours and cancels / rebooks #90 if the date moved.
   - date: 2026-12-22
     time_dubai: "Tue 22 Dec - Eisenkot-Trump meeting, Mar-a-Lago (hour UNREAD; a US-afternoon slot lands Wed 23 Dec early morning Dubai)"
     title: Israeli PM Eisenkot meets Trump - the stated decision point on Iran
