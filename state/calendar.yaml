@@ -34,6 +34,17 @@ events:
       flip lines as of the run on the CNBC @GC.1 field and the 21:59Z row; retained-fraction claim if the 2y's print+45
       move is >=4bp, else a settle band, scored by the Thu 24 Dec brief. The Sun 20 Dec brief re-verifies the slot and
       the holiday hours and cancels / rebooks #90 if the date moved.
+    update_2026_12_20: >
+      Sun brief. PRIMARY-VERIFIED for PCE and GDP: the BEA release schedule (extracted by subagent 03:32Z, page modified
+      12/19/26) lists 'December 23, 8:30 AM' for both 'Personal Income and Outlays, November 2026' and 'GDP (Third
+      Estimate) ... 3rd Quarter 2026' = 13:30Z; #90 stands. Durable goods, new home sales and Thu 24 Dec claims remain
+      single-relay (plus an undated gold-eagle list); Conference Board consumer confidence 'Tue 22 Dec' on that list
+      only, hour not printed. Holiday hours as read: NYSE closes 1:00 pm ET Thu 24 Dec (18:00Z), US bond market 2:00 pm
+      ET (19:00Z, SIFMA), both closed Fri 25 Dec; bonds also close 2:00 pm ET Thu 31 Dec, closed Fri 1 Jan; UK closed
+      Mon 28 Dec. COMEX / Globex metals hours for 24-25 Dec NOT read (CME holiday calendar 403) - the Mon 21 Dec brief
+      tries the relays. FOMC minutes 30 Dec: the Board's calendar page stops at the October meeting; its three-week rule
+      gives 30 Dec. The events feed still ended 18 Dec at 03:30Z Sun (refresh ~06:30Z) - the retro or the first scan
+      after it re-runs `jamasp calendar`. January pricing going in: 'around 21bps' (actionforex weekly, Sat 19 Dec).
   - date: 2026-12-22
     time_dubai: "Tue 22 Dec - Eisenkot-Trump meeting, Mar-a-Lago (hour UNREAD; a US-afternoon slot lands Wed 23 Dec early morning Dubai)"
     title: Israeli PM Eisenkot meets Trump - the stated decision point on Iran
