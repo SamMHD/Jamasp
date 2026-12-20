@@ -20,7 +20,7 @@
 
 ## Delta owed
 
-Today's retro or the first scan after ~06:30Z: re-run `jamasp calendar` — claims Thu 24 Dec, consumer confidence's hour (Tue 22 Dec on one list), durables / new home sales, Fed speakers (`events` Low rows), the 30 Dec minutes (the Board page lists no December meeting). Mon 21 Dec brief: score the three negatives and the reopen band; name the carried settle; register the nearest line on oil's reopen; write successors; a published hour for Eisenkot–Trump; **COMEX / Globex hours for 24–25 Dec (CME 403 — try the relays)**; first-of-week watchlist prune. Still owed: the Williams text; State's Friday sanctions targets; the name of the commander in Mehr 250214; a UKMTO number for the 17 Dec hull; the watchlist's size (todo 196).
+Calendar re-run DONE (retro, 16:02Z Sun; feed now to 25 Dec): core PCE + final GDP Wed 23 Dec 13:30Z confirmed (#90 stands), durables 13:30Z and new home sales 15:00Z the same day, CB consumer confidence Tue 22 Dec 15:00Z, claims Thu 24 Dec 13:30Z, Ueda Thu 24 Dec 01:05Z; no Fed-speaker row in `events` through 25 Dec. Still owed: the 30 Dec minutes (beyond the feed; the Board page lists no December meeting). Mon 21 Dec brief: score the three negatives and the reopen band; name the carried settle; register the nearest line on oil's reopen; write successors; a published hour for Eisenkot–Trump; **COMEX / Globex hours for 24–25 Dec (CME 403 — try the relays)**; first-of-week watchlist prune. Still owed: the Williams text; State's Friday sanctions targets; the name of the commander in Mehr 250214; a UKMTO number for the 17 Dec hull; the watchlist's size (todo 196).
 
 ## Wakeups and scan markers
 

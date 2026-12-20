@@ -127,3 +127,8 @@ The feed refreshed at 06:32Z Sun 4 Oct to cover 5–9 Oct (9 events), after the 
 ## Update 2026-12-13 (brief)
 
 Recurrence, with the fallbacks gone too. `jamasp calendar` printed 0 events / 14d at the Sat 12 and Sun 13 Dec briefs (feed ends 11 Dec) ahead of a week holding PPI, retail sales, BoE, ECB and BoJ. The documented fallbacks failed three days running: Trading Economics extracts the intro only (no rows), MarketWatch calendar 401, ForexFactory 403, the Board `calendar.htm` extracts the .gov banner only. Result: Fed speaker slots for 14–18 Dec unread at three consecutive briefs and the week's data times carried from two relay previews read on 12 Dec. If the Sunday ~06:30Z refresh lands as on 4 Oct the Monday brief recovers the rows; the gap is the Saturday/Sunday brief having no source at all.
+
+
+## Update 2026-12-20 (retro)
+
+Recurrence, third weekend, plus a scheduling fact. At the Sat 19 and Sun 20 Dec briefs the feed ended 18 Dec; Trading Economics returned no rows and MarketWatch 401'd again. The Sunday brief runs at 03:30Z, about three hours BEFORE the feed's ~06:30Z Sunday refresh, so the brief can never see the new week on the feed however the skill is worded. Workaround that held: the agency primary (`bea.gov/news/schedule` extracts and printed "December 23, 8:30 AM" for PCE and GDP). The retro re-ran `jamasp calendar` at 16:02Z Sun: 7 events, feed to 25 Dec, core PCE / final GDP Wed 23 Dec 13:30Z confirmed. Playbook rule 16 now assigns the post-refresh re-run to the Sunday retro or the 07:00Z scan. A code-side fix would be either a second weekly feed pull before the Sunday brief's slot is moved past 06:30Z, or a next-week source.
