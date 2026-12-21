@@ -45,6 +45,15 @@ events:
       tries the relays. FOMC minutes 30 Dec: the Board's calendar page stops at the October meeting; its three-week rule
       gives 30 Dec. The events feed still ended 18 Dec at 03:30Z Sun (refresh ~06:30Z) - the retro or the first scan
       after it re-runs `jamasp calendar`. January pricing going in: 'around 21bps' (actionforex weekly, Sat 19 Dec).
+    update_2026_12_21: >
+      Mon brief. Feed re-read 03:30Z: core PCE / final GDP Wed 23 Dec 13:30Z (High), durables, income/spending 13:30Z,
+      new home sales 15:00Z, claims Thu 24 Dec 13:30Z, Ueda Thu 24 Dec 01:05Z; no Fed-speaker row through 25 Dec. #90
+      stands. CONSENSUS DISCREPANCY for #90: the investinglive PCE preview (extracted 03:32Z, no post date, no odds
+      sentence) has core +0.2% m/m, core y/y split 3.3% (Reuters poll) / 3.2% (FactSet), headline 'roughly flat' m/m
+      and ~3.7% y/y from 3.8% - against the actionforex table's headline 0.3% / 3.8%; it also lists housing starts in
+      the slot where the feed has durables and new home sales. Read the print against both. COMEX / Globex metals
+      hours for 24-25 Dec STILL unread (cmegroup trading-hours 403, Kitco none); SIFMA and NYSE as before (bonds
+      2:00 pm ET, NYSE 1:00 pm ET Thu 24 Dec; both closed Fri 25 Dec). The Tue 22 Dec brief marks event-pending.
   - date: 2026-12-22
     time_dubai: "Tue 22 Dec - Eisenkot-Trump meeting, Mar-a-Lago (hour UNREAD; a US-afternoon slot lands Wed 23 Dec early morning Dubai)"
     title: Israeli PM Eisenkot meets Trump - the stated decision point on Iran
@@ -59,6 +68,13 @@ events:
       23 Dec brief reads the readout (White House / PMO on record first, then officials to the wires) before any
       level is written. The Mon 21 Dec brief checks for a published hour and books a deepdive only if one prints
       inside scan hours. Scans alert only on the stance's listed classes.
+    update_2026_12_21: >
+      Mon brief. No published hour in any text read (Gulf News live blog to day 286, items table by name) - no
+      wakeup; the Wed 23 Dec brief reads the readout. Going in: Rubio calls Hormuz 'restored to a great extent,
+      80%' (assessment; UKMTO data has transits ~80% below pre-war), UKMTO logged two projectile hull hits Sun
+      20 Dec (advisory 256-26), and the coalition reports a Houthi attack on Jazan's industrial port. Successors
+      written across the meeting: the major-combat negative (0.6) and the co-confirmed-arrangement negative (0.7),
+      both through Sun 27 Dec.
   - date: 2026-12-14
     time_dubai: "week of 14 Dec - G20 summit, Florida; Trump-Xi dinner at its end (days and hour UNVERIFIED)"
     title: G20 summit and a Trump-Xi dinner - the drain channel's next venue
