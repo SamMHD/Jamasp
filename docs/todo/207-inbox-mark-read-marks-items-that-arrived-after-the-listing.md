@@ -1955,3 +1955,16 @@ after it: 0. None alert-class.
   Maritime Executive titles, actionforex "Eco Data 12/17/26". None alert-class,
   none changes the brief. A re-list immediately before the mark is a cheap
   check that the gap is dedupe, not late arrivals.
+
+- **Scan 2026-12-22 07:00Z — hidden-member variant again, gold-relevant.**
+  Listing printed 107 (07:00:05Z; 107 again on a re-list at 07:01:03Z, no
+  new ids); `--mark-read` marked 110. No row was fetched after 06:59Z, so
+  the gap is dedupe, not late arrivals. The three extra rows are non-lead
+  cluster members: Mehr "2 more violating tankers catch fire in Hormuz after
+  mines hit" (fetched 05:46:31Z; the fifth IRGC Navy mine statement merged
+  into cluster `e5a00d80` since 19 Dec, behind a head read days ago), and two
+  re-cased actionforex titles. Read from `items` after the mark: the Mehr
+  text is an IRGC Navy statement — two unnamed tankers, east and west of the
+  Strait, no UKMTO / operator text — an Iranian claim alone, not alert-class.
+  The serial-statement merge keeps hiding each day's new instalment from the
+  scan listing.
