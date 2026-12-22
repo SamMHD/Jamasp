@@ -54,6 +54,19 @@ events:
       the slot where the feed has durables and new home sales. Read the print against both. COMEX / Globex metals
       hours for 24-25 Dec STILL unread (cmegroup trading-hours 403, Kitco none); SIFMA and NYSE as before (bonds
       2:00 pm ET, NYSE 1:00 pm ET Thu 24 Dec; both closed Fri 25 Dec). The Tue 22 Dec brief marks event-pending.
+    update_2026_12_22: >
+      Tue brief - EVENT-PENDING (print inside ~34h). Feed unchanged: core PCE / final GDP Wed 23 Dec 13:30Z; #90 stands.
+      Consensus as read Tue: core +0.2% m/m in every text; core y/y 3.3% (investinglive 21 Dec wrap, the GSAM post;
+      Reuters) vs 'toward 3.4%' (fxempire, Mon) vs 3.2% (FactSet) - three figures, read the print against 3.3;
+      headline still unresolved. January going in: 'an approximately 85% probability ... at the January 27 meeting'
+      (fxempire, Mon 21 Dec), 'above 80% late last week' (investinglive), the actionforex front still 'around 21bps' -
+      operative 80-85%, no path figure. Comparators going in: 2y 4.852 (CNBC prev-close field) / 4.860 (wrap), gold
+      row 3634.6 / field 3,635.90, DXY 106.156-106.174. HOLIDAY HOURS FOUND (one relay, not a CME notice -
+      investinglive education post citing a NinjaTrader schedule 'checked against other published calendars'): gold,
+      silver, oil and FX futures close 1:45 pm ET (18:45Z) Thu 24 Dec, closed Fri 25 Dec, reopen Sun 27 Dec 6:00 pm ET
+      (23:00Z); Thu 31 Dec normal 5:00 pm ET close with no evening session, closed Fri 1 Jan, reopen Sun 3 Jan 23:00Z;
+      index and rates futures close 1:15 pm ET (18:15Z) on 24 Dec. So Thu 24 Dec has no 21:59Z GC row - a claim on
+      that session names the last GC row <=18:45Z (rule 23). Consumer confidence Tue 15:00Z: consensus in no text read.
   - date: 2026-12-22
     time_dubai: "Tue 22 Dec - Eisenkot-Trump meeting, Mar-a-Lago (hour UNREAD; a US-afternoon slot lands Wed 23 Dec early morning Dubai)"
     title: Israeli PM Eisenkot meets Trump - the stated decision point on Iran
@@ -75,6 +88,15 @@ events:
       20 Dec (advisory 256-26), and the coalition reports a Houthi attack on Jazan's industrial port. Successors
       written across the meeting: the major-combat negative (0.6) and the co-confirmed-arrangement negative (0.7),
       both through Sun 27 Dec.
+    update_2026_12_22: >
+      Tue brief (meeting day). Still no hour: Gulf News/AFP (extracted 03:32Z) - Eisenkot 'will meet for the first
+      time on Tuesday' with Trump on 'a lightning visit to Trump's Mar-a-Lago estate'; before departure he said 'the
+      main issue on the agenda is Iran' and that there are 'many steps that still need to be taken'; he met the
+      Board of Peace on Monday. Going in: Kuwait's air defences engaged 'hostile missile and drone attacks' (KUNA,
+      early Tue) with an IRGC claim of a hit on a US Patriot installation at Ali Al Salem Air Base, said to answer a
+      'failed' US incursion near Jask - no US text on either; Axios (one US official) reports a US strike on Iranian
+      personnel in southern Iraq on Monday; Baghaei promises a 'decisive response' to any attack on Pickaxe Mountain.
+      No wakeup - #90 (Wed 14:15Z) and the Wed 23 Dec brief read the readout before any level.
   - date: 2026-12-14
     time_dubai: "week of 14 Dec - G20 summit, Florida; Trump-Xi dinner at its end (days and hour UNVERIFIED)"
     title: G20 summit and a Trump-Xi dinner - the drain channel's next venue
