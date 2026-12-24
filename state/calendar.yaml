@@ -67,6 +67,14 @@ events:
       (23:00Z); Thu 31 Dec normal 5:00 pm ET close with no evening session, closed Fri 1 Jan, reopen Sun 3 Jan 23:00Z;
       index and rates futures close 1:15 pm ET (18:15Z) on 24 Dec. So Thu 24 Dec has no 21:59Z GC row - a claim on
       that session names the last GC row <=18:45Z (rule 23). Consumer confidence Tue 15:00Z: consensus in no text read.
+    outcome: >
+      24 Dec (Thu brief). Core PCE +0.2% m/m (0.246% unrounded), 3.4% y/y; headline 3.8%; durables -1.6%. January held
+      at 85% - 'after the reports, unchanged from before their release' (CME FedWatch via fxempire, Wed ~18:54Z); no
+      post-print path figure in any relay, comparator stays 57bp through June. No rates line fired (d628b808 HIT), the
+      2y closed 4.861 (4247fb4b HIT), gold -26 at the 15:21Z low then +25.6 on the 21:59Z row (3641.4) / +11.3 on the
+      field (3,618.60) with Brent -3.46% - weights 40/30/30 unchanged. Thu 24 Dec is a half session (futures halt
+      18:45Z, single relay); the feed still lists claims Thu 13:30Z although Wednesday's post carried 181K - unresolved.
+      Next carrier: FOMC minutes Wed 30 Dec, slot to be verified by the Sat 26 Dec brief.
   - date: 2026-12-22
     time_dubai: "Tue 22 Dec - Eisenkot-Trump meeting, Mar-a-Lago (hour UNREAD; a US-afternoon slot lands Wed 23 Dec early morning Dubai)"
     title: Israeli PM Eisenkot meets Trump - the stated decision point on Iran
@@ -97,6 +105,12 @@ events:
       'failed' US incursion near Jask - no US text on either; Axios (one US official) reports a US strike on Iranian
       personnel in southern Iraq on Monday; Baghaei promises a 'decisive response' to any attack on Pickaxe Mountain.
       No wakeup - #90 (Wed 14:15Z) and the Wed 23 Dec brief read the readout before any level.
+    outcome: >
+      24 Dec (Thu brief). No White House or PMO readout was ever published. Trump's own words are the record: Tue -
+      'There's no immediate plan'; Wed 23 Dec to Israel's Channel 12 - 'There is no rush, and I do not intend to strike
+      Iran in the very near future'; the same day at Mar-a-Lago - 'Hopefully, they'll behave. Otherwise, we'll just
+      finish it off. They are at the end of the line.' Brent fell 3.46% on Wednesday and gold rose: the drain leg, not
+      a decision. e13ec7e7 and bc1c94b9 stay open to Mon 28 Dec.
   - date: 2026-12-14
     time_dubai: "week of 14 Dec - G20 summit, Florida; Trump-Xi dinner at its end (days and hour UNVERIFIED)"
     title: G20 summit and a Trump-Xi dinner - the drain channel's next venue
