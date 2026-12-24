@@ -1968,3 +1968,22 @@ after it: 0. None alert-class.
   Strait, no UKMTO / operator text — an Iranian claim alone, not alert-class.
   The serial-statement merge keeps hiding each day's new instalment from the
   scan listing.
+
+- **Scan 2026-12-24 09:00Z — hidden-member variant, two kinetic-class
+  claims in one listing.** Listing printed 35 (09:00:05Z); `--mark-read`
+  marked 39 (09:00:17Z). Newest `fetched_at` in `items` is 08:31:29Z, so the
+  gap is dedupe, not late arrivals. The four extra rows are non-lead cluster
+  members: Mehr "Four more violating tankers explode in Strait of Hormuz"
+  (`b31a7e26`, fetched 07:15Z; seventh instalment merged into cluster
+  `e5a00d80`, head read 19 Dec), Mehr "Iran destroys US GARC USV in Strait of
+  Hormuz" (`995a25b1`, merged under the 23 Dec "destroys US MQ-1 drone" head
+  `26908ce1` — a different act, a different day), Gulf News "Oil prices slide
+  despite Gulf tensions: What UAE residents need to know today — Dec. 24"
+  (the serial digest again, `e26140c3`) and a Gulf News XRG/Browse rewrite (a
+  true duplicate). Read from `items` after the mark and extracted: the tanker
+  text is Iran's Army PR office (four hulls overnight, cumulative claim 11 in
+  two days, no names, no UKMTO / operator text), the USV text is the IRGC
+  Navy PR office (no CENTCOM text) — Iranian claims alone, not alert-class;
+  Brent 90.19 (−0.51%) at 08:50Z. Both rows were fetched after the 07:00Z
+  scan, so no listing ever showed them: the only two Hormuz items in this
+  delta were the two the listing dropped.
