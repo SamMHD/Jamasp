@@ -48,3 +48,14 @@ cluster around the 03:30Z brief.
 
 Not todo-186 (the end-of-run commit racing timer DB writes): that one is
 about the git commit, this one is about which rows get `read_at`.
+
+## Recurrence 2026-12-26 (scan 07:00Z)
+
+`inbox` listed 6 at 07:00:06Z; `--mark-read` closed 10 at 07:00:19Z. One
+row (`mehr_en` `02f75261a5514034`, `fetched_at` 07:00:18Z) landed between
+the two calls — the race itself, with the scan firing on the same minute
+as the ingest timer. The other three were cluster `e5a00d801c4769f1`
+duplicates the listing suppresses by design, among them a new-count Mehr
+headline ("4 non-compliant oil tankers explode in Hormuz after mines hit",
+`709eb3a1b34c7730`) — that half is todo-184's loss, not this one's. Manual
+diff done in-run; none of the four met an alert class.
