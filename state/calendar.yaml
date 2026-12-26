@@ -13,6 +13,27 @@
 # (wakeup #30 cancelled → #32 at 19 Aug 18:45Z). Trust-but-verify the
 # hand-built entries below against the feed for another week.
 events:
+  - date: 2026-12-30
+    time_dubai: "Wed 30 Dec 23:00 (19:00Z) - FOMC minutes of the 8-9 Dec meeting; Chicago PMI 18:45 (14:45Z); Thu 31 Dec 05:30 (01:30Z) China NBS PMIs, 17:30 (13:30Z) US jobless claims; Fri 1 Jan closed"
+    title: FOMC minutes - the only Fed-pricing carrier of a holiday week, with January held at 85% for three dated readings
+    why: >
+      Added 26 Dec (Sat brief). Date and hour from the actionforex calendar Summary 12/28-1/1 (extracted by subagent
+      03:31Z; row 'Wed 19:00 USD FOMC Meeting Minutes') - SINGLE RELAY: the Board's calendar page was sampled only
+      through the October meeting row and no 'Released December 30, 2026' note was captured; the events feed ends
+      25 Dec. The Board's three-week rule gives 30 Dec. Other rows as read: Mon 28 Dec 13:30Z goods trade balance
+      (-145.7B vs -150.3B) and wholesale inventories; Wed 30 Dec 14:45Z Chicago PMI (56.1 vs 57.4), 15:30Z EIA crude;
+      Thu 31 Dec 01:30Z NBS manufacturing PMI (49.3 vs 49.4), 13:30Z jobless claims (189K vs 181K); Fri 1 Jan 'New
+      Year Holiday'. BoJ Summary of Opinions is listed 23:50 GMT under Monday - Sunday or Monday night unresolved.
+      No Fed speaker, consumer confidence or ISM row on the page; first-week-of-January dates (ISM, payrolls) are
+      NOT verified - the BEA schedule page returned no dated rows and points to a 2027 schedule. The minutes land
+      at 19:00Z, after the last scan slot (rule 13), in a thinned tape with the HOT / SOFT lines dormant since the
+      PCE print and the path comparator (57bp through June) a week old.
+    action: >
+      Deepdive wakeup Wed 30 Dec 19:45Z (print+45): investinglive minutes post body -> CNBC minutes article --fresh
+      -> actionforex front; January odds in both units and any through-June figure (first dated level = comparator);
+      the stance's flip lines as of the run; comparator = the last GC row before 19:00Z; the Thu 31 Dec brief owns
+      the odds level and the tape verdict (rule 14). The Mon 28 Dec brief re-verifies the slot on the refreshed feed
+      and cancels / rebooks the wakeup if it moved.
   - date: 2026-12-23
     time_dubai: "Wed 23 Dec 17:30 (13:30Z) - US core PCE (Nov), Q3 GDP third estimate, durable goods, income/spending; new home sales 19:00 (15:00Z); Thu 24 Dec 17:30 jobless claims; Fri 25 Dec Christmas"
     title: Core PCE in a holiday-thinned week - the only tier-1 print before the January FOMC pricing is dated again
