@@ -41,3 +41,6 @@ Find a working Treasury endpoint or retire the source in
 no item for N days) a watchdog line, as todo-203 asks for `fed_press`.
 
 **Recurrence — retro 13 Dec 2026.** `source_errors` holds 682 rows for `treasury_press` between 6 Dec 16:00Z and 13 Dec 16:00Z — one 404 on `https://home.treasury.gov/rss.xml` per ingest tick, no item delivered. Nothing has changed since this was filed.
+
+
+**Recurrence — retro 27 Dec 2026.** `source_errors` holds 680 `treasury_press` rows for 20 Dec 16:00Z – 27 Dec 15:45Z, every one `404 Not Found` on `https://home.treasury.gov/rss.xml`. Still no item, still no alert.

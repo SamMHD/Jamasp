@@ -51,3 +51,6 @@ or a silent exception per symbol are all possible.
   each claim's window, so a run can see that `window_high` is blind.
 - Backfill intraday `GC` rows from the bars the `bars backfill` command
   already fetches, when a hole is detected.
+
+
+**Addendum — retro 27 Dec 2026: a GC row landed after the run that scored on "the last row".** `select ts, value from prices where symbol='GC' and ts>='2026-12-24T17:30'` at 16:02Z Sun returns 17:36:11Z 3646.6, 18:00:00Z 3647.5 **and 18:44:57Z 3646.7**. The Fri 25 Dec brief scored `87ceadf4` on "last GC row <=18:45Z = 18:00:00Z 3647.5" and the stance carried 3647.5 as Monday's row comparator through the closure; the 18:44:57Z row was not in the table at that read. The score is unaffected (band 3499–3784) and the gap is 0.8 pt, but a run cannot tell a late-landed row from one it overlooked. `DX-Y.NYB` likewise has a 23:04:34Z row (106.124) after the 18:00Z 106.064. Ask: record an ingest timestamp on `prices` rows (or log backfilled rows) so a scorer can say "last row as of <read time>" and a later run can see what arrived afterwards.

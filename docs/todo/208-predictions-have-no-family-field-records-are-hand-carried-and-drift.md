@@ -54,3 +54,6 @@ report and playbook state "class negatives 45/48", "skeptic's edge
 120/126", "GC bands 32/32" and "reopen 11/12" as the 22 Nov figures plus
 this period's rows counted by hand from `predictions.jsonl` (labelled
 "carried base" where used).
+
+
+**Recurrence — retro 27 Dec 2026.** Family bases were again carried by hand ("GC row bands 47/47", "registrations 17/22", "class negatives 58/61", "skeptic's floor 138/144" = the 20 Dec figures plus this week's rows). A keyword count over the first 160 characters of each claim in `predictions.jsonl` does not reproduce them: `row band` 20 hit / 0 miss, `registration` 11 / 4, `class negative` 40 / 3, `arrangement` 14 / 0, `status negative` 5 / 0. The carried figures and the file disagree by more than the week's rows, and nothing in the file can say which is right.
