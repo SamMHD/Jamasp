@@ -34,6 +34,15 @@ events:
       the stance's flip lines as of the run; comparator = the last GC row before 19:00Z; the Thu 31 Dec brief owns
       the odds level and the tape verdict (rule 14). The Mon 28 Dec brief re-verifies the slot on the refreshed feed
       and cancels / rebooks the wakeup if it moved.
+    update_2026_12_28: >
+      Mon brief. Slot RE-VERIFIED: the events feed (refreshed Sun) lists 'FOMC Meeting Minutes' Wed 30 Dec 19:00Z, High;
+      the fxempire week-ahead has 19:00 GMT Wednesday and actionforex's Monday overview says 'Wednesday's FOMC minutes'.
+      One older actionforex weekly lists Thursday - treated as the outlier (three readings and the Board's three-week
+      rule give 30 Dec). #91 stands. Going in: January 85%, 'the same as a week ago', 'around 39bps of cumulative
+      tightening by March' (CME FedWatch via actionforex, Mon 28 Dec) - a March horizon, not the through-June comparator
+      (57bp, 23 Dec). Feed rows: Mon 13:30Z goods trade balance, Tue 14:00Z Case-Shiller, Wed 14:45Z Chicago PMI and
+      15:30Z EIA, Thu 31 Dec 01:30Z NBS PMIs and 13:30Z claims, Fri 1 Jan holidays. First-week-of-January US dates
+      (ISM, payrolls) were in no text read - still unverified. Brent Feb'27 expires Wed 30 Dec.
   - date: 2026-12-23
     time_dubai: "Wed 23 Dec 17:30 (13:30Z) - US core PCE (Nov), Q3 GDP third estimate, durable goods, income/spending; new home sales 19:00 (15:00Z); Thu 24 Dec 17:30 jobless claims; Fri 25 Dec Christmas"
     title: Core PCE in a holiday-thinned week - the only tier-1 print before the January FOMC pricing is dated again
