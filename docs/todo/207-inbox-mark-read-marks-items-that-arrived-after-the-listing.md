@@ -2006,3 +2006,12 @@ after it: 0. None alert-class.
   se[a mines]"), no names, no UKMTO / operator text — an Iranian claim alone,
   not alert-class. Same shape as 24 Dec: the one Hormuz claim in the delta
   was a row the listing dropped.
+- **Scan 2026-12-29 17:00Z — dedupe, six rows.** Listing 30 (17:01:16Z),
+  `--mark-read` marked 36 (17:01:19Z); newest extra `fetched_at` 16:46:05Z,
+  so dedupe again, not late arrivals. Read from `items` after the mark:
+  investing_commodities "Gold prices fall as firm dollar, Fed rate hike
+  expectations weigh on bullion" (the only gold-driver headline of the
+  delta, hidden on a day gold fell ~1.5% from the morning read), Mehr
+  "Iran, UAE FMs discuss regional developments", a gold_eagle commentary,
+  an fxempire watch-list, a MarketWatch advice column and a National
+  re-title. None alert-class.
