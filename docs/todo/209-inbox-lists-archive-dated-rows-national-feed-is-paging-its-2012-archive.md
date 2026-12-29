@@ -328,3 +328,9 @@ rows were marked read with the rest.
   `national_business` rows dated before 2020. The 33 live rows were read
   from `items` before the mark (7 listing-hidden — todo 207; none landed
   after the listing); nothing alert-class.
+- **scan 2026-12-29 13:00Z:** still paging — **112** archive rows in a
+  162-row unread count (158 in the listing header, 120 printed, 38 behind
+  the display cap), `published_at` 2013-09-27 → 2013-10-05, last fetch
+  12:30:11Z. `items` now holds 7,614 `national_business` rows dated before
+  2020. The 50 live rows were read from `items` before the mark (4 not in
+  the listing — todo 207); nothing alert-class.
