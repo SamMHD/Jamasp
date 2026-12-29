@@ -1987,3 +1987,22 @@ after it: 0. None alert-class.
   Brent 90.19 (−0.51%) at 08:50Z. Both rows were fetched after the 07:00Z
   scan, so no listing ever showed them: the only two Hormuz items in this
   delta were the two the listing dropped.
+- **Scan 2026-12-29 07:00Z — dedupe again, and again the Hormuz row.**
+  Listing 96 (07:00:05Z), `--mark-read` marked 103 (07:00:28Z). Newest
+  `fetched_at` in `items` is 06:45:40Z, so the gap is dedupe, not late
+  arrivals. All seven extra rows are NEW-day items folded behind a sibling
+  read on a prior day (membership checked): Mehr "3 violating oil tankers
+  explode in north Khasab, west Hormuz" (published 05:06Z Tue, cluster
+  `e5d148ca`, behind Monday's "2 violating oil tankers exploded…" read
+  28 Dec 13:01Z — a different count, a different day), Mehr "Iran, Oman FMs
+  discuss latest reg. developments over phone" (behind Monday's call),
+  Gulf News "US/Israel-Iran War: 9 things UAE residents need to know today
+  (Dec. 29)" (the serial digest, five prior days in `082d8090`), forexlive
+  "FX option expiries for 29 December", investing_commodities "Oil prices
+  rise as Hormuz tanker attacks revive supply concern", a Gulf News
+  speed-limit re-title and a Mehr Cuba-protest video. Read from `items`
+  after the mark; the Mehr tanker row extracted: an IRGC PR-office statement
+  (tankers in a "prohibited zone" with radar off; slug "…after hitting
+  se[a mines]"), no names, no UKMTO / operator text — an Iranian claim alone,
+  not alert-class. Same shape as 24 Dec: the one Hormuz claim in the delta
+  was a row the listing dropped.
