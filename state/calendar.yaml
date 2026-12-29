@@ -43,6 +43,33 @@ events:
       (57bp, 23 Dec). Feed rows: Mon 13:30Z goods trade balance, Tue 14:00Z Case-Shiller, Wed 14:45Z Chicago PMI and
       15:30Z EIA, Thu 31 Dec 01:30Z NBS PMIs and 13:30Z claims, Fri 1 Jan holidays. First-week-of-January US dates
       (ISM, payrolls) were in no text read - still unverified. Brent Feb'27 expires Wed 30 Dec.
+    update_2026_12_29: >
+      Tue brief. Hour confirmed by a second relay: fxempire (Mon 28 Dec) - 'scheduled to publish the minutes of its
+      December 8 and 9 meeting on Wednesday, December 30, at 2 p.m. Eastern Time' (19:00Z); the investinglive Americas
+      wrap has 'minutes ... on Wednesday and weekly jobless claims on Thursday'. #91 stands. No new dated FedWatch
+      sentence in seven market pieces read - operative January stays 85% (actionforex, Mon 28 Dec), path comparator
+      57bp through June (23 Dec, a week old at the minutes). Context only: Goldman (Mericle, 27 Dec note) - one more
+      25bp hike in January to 4.25-4.50%, first cut November 2027, against 'about two and a half more hikes' priced;
+      Reuters via fxempire - 'at least 2 further' increases in 2027. Monday's data: advance goods trade balance -162.7B
+      vs -147.2B est, Dallas Fed -1.9 vs +5.0. The Wed 30 Dec brief marks event-pending. First-week-of-January US dates
+      and the 31 Dec futures hours were in no text read - still unverified.
+  - date: 2027-01-10
+    time_dubai: "Sun 10 Jan 2027 (no hour) - China's published pause on its broader rare-earth export controls ends; the US chip-export law takes effect 'around January 1'"
+    title: Rare-earth pause expiry - the first dated test of Beijing's 'resolute countermeasures' to the chip law
+    why: >
+      Added 29 Dec (Tue brief). investinglive (extracted by subagent, 03:31Z Tue): Trump said Sunday he would let the
+      Export Controls Modernization Act become law without his signature, due 'around January 1'; Mao Ning (foreign
+      ministry, Mon 28 Dec) - the law departs from the two presidents' understanding and China would take 'resolute
+      countermeasures' if Washington goes ahead; no measure announced. Reuters (people familiar, last week): officials
+      are CONSIDERING broad new rare-earth export restrictions - a report, not a text. China's pause on the broader
+      rare-earth controls ends 10 Jan, with commerce-ministry notices on an extension expected; the trade truce itself
+      runs to 10 Jul 2027 (Bessent 23 Dec, MOFCOM 24 Dec). For gold this is the equity margin leg (rule 22): Monday's
+      chip-led dip was -0.38% on the Composite with the dollar, not gold, taking the defensive flow. It overlaps the
+      8-14 Jan index rebalance window.
+    action: >
+      No wakeup - a ministry notice has no hour (rule 16). Scans mark a MOFCOM notice on the pause (extended / lapsed /
+      new restrictions) with Nasdaq's sign and gold's - 'in progress', no alert. The Sat 9 Jan brief re-reads the date
+      and writes the margin-leg comparators (Composite close, gold row and field).
   - date: 2026-12-23
     time_dubai: "Wed 23 Dec 17:30 (13:30Z) - US core PCE (Nov), Q3 GDP third estimate, durable goods, income/spending; new home sales 19:00 (15:00Z); Thu 24 Dec 17:30 jobless claims; Fri 25 Dec Christmas"
     title: Core PCE in a holiday-thinned week - the only tier-1 print before the January FOMC pricing is dated again
