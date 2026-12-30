@@ -53,6 +53,32 @@ events:
       Reuters via fxempire - 'at least 2 further' increases in 2027. Monday's data: advance goods trade balance -162.7B
       vs -147.2B est, Dallas Fed -1.9 vs +5.0. The Wed 30 Dec brief marks event-pending. First-week-of-January US dates
       and the 31 Dec futures hours were in no text read - still unverified.
+    update_2026_12_30: >
+      Wed brief - EVENT-PENDING (minutes inside ~15h). Feed: 'FOMC Meeting Minutes' Wed 30 Dec 19:00Z, High; the
+      investinglive minutes preview (Tue 21:27Z): 'Wednesday, December 30 at 1900 GMT (2 pm US Eastern time)'. #91
+      stands. Going in: January 85% and 'a 64% probability of another in March' (investinglive, Tue 29 Dec pre-market),
+      'around an 83% chance' (its preview, late Tue), fxempire 'previously ... 85%, up from 82.7% the previous day';
+      no through-June figure - comparator still 57bp (23 Dec). The preview's three questions: how united (did several
+      consider a larger move - 'Waller had argued for a half-point move'), what would make them stop, how worried
+      about jobs (November payrolls -6,000). Vote 12-0; dots nine for two 2027 hikes, eight for three. Comparators
+      going in: gold row 3556.2 / field 3,564.20, DXY 106.806 (52-week high 106.84), 2y 4.868 (wrap), 10y 5.068.
+      The dollar set Mon and Tue with Fed pricing unmoved - the minutes test whether rates take the wheel back.
+  - date: 2027-01-08
+    time_dubai: "Fri 8 Jan 2027 17:30 (13:30Z) - US employment report (Dec); Wed 13 Jan 17:30 (13:30Z) US CPI (Dec) - both dates from one relay, UNVERIFIED"
+    title: December payrolls - the first tier-1 print of 2027, after a negative November (-6K) and before the 26-27 Jan FOMC
+    why: >
+      Added 30 Dec (Wed brief). investinglive minutes preview (extracted by subagent 03:31Z Wed): 'The December jobs
+      report is due on January 8' and 'consumer inflation on January 13'; 'US payrolls fell by 6,000 in November'.
+      SINGLE RELAY - no primary read (BLS 403s, the BEA page has no rows, the events feed ends 1 Jan); 8 Jan is a
+      Friday, the usual slot. January hike odds are 83-85% with the dollar, not rates, setting gold for two sessions;
+      a second weak payrolls is the SOFT line's first real carrier, a rebound the HOT line's. Lands on the first day
+      of the 8-14 Jan index rebalance window and two days before China's rare-earth pause ends.
+    action: >
+      Deepdive #92 at print+45 (Fri 8 Jan 14:15Z): investinglive print post body -> CNBC jobs article --fresh ->
+      actionforex front; payrolls vs consensus, UR, AHE, revisions; January odds in both units and any through-June
+      figure; the stance's flip lines as of the run; retained-fraction claim if the 2y's print+45 move is >=4bp, else
+      the settle band, scored by the Sat 9 Jan brief. The Sat 2 Jan brief re-verifies both dates (feed after the
+      refresh, then primaries) and cancels / rebooks #92; CPI 13 Jan gets its wakeup only once verified.
   - date: 2027-01-10
     time_dubai: "Sun 10 Jan 2027 (no hour) - China's published pause on its broader rare-earth export controls ends; the US chip-export law takes effect 'around January 1'"
     title: Rare-earth pause expiry - the first dated test of Beijing's 'resolute countermeasures' to the chip law
